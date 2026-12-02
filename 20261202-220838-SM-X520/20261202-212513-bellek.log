@@ -1,0 +1,25 @@
+zaman | boş bellek (MB) | toplam (MB) | wine/box64 süreç sayısı | wine/box64 RSS (MB) | en büyük 3 süreç
+21:25:18 | 3444 | 7656 | 10 | 933 | 125MB:explorer.exe 120MB:svchost.exe 104MB:start.exe
+21:25:24 | 2051 | 7656 | 13 | 2362 | 956MB:msedgewebview2.exe 250MB:kiyamet-launcher.exe 211MB:msedgewebview2.exe
+21:25:30 | 1080 | 7656 | 15 | 3991 | 1046MB:msedgewebview2.exe 1039MB:msedgewebview2.exe 1006MB:msedgewebview2.exe
+21:25:36 | 1206 | 7656 | 15 | 3756 | 1122MB:msedgewebview2.exe 1046MB:msedgewebview2.exe 1006MB:msedgewebview2.exe
+21:25:42 | 1698 | 7656 | 15 | 2871 | 1091MB:msedgewebview2.exe 976MB:msedgewebview2.exe 597MB:msedgewebview2.exe
+21:25:48 | 2615 | 7656 | 14 | 1905 | 1090MB:msedgewebview2.exe 597MB:msedgewebview2.exe 85MB:msedgewebview2.exe
+21:25:55 | 2523 | 7656 | 14 | 1911 | 1090MB:msedgewebview2.exe 597MB:msedgewebview2.exe 90MB:msedgewebview2.exe
+21:26:01 | 2318 | 7656 | 15 | 2102 | 1091MB:msedgewebview2.exe 597MB:msedgewebview2.exe 181MB:kiyamet-launcher.exe
+21:26:07 | 2286 | 7656 | 15 | 2102 | 1091MB:msedgewebview2.exe 597MB:msedgewebview2.exe 181MB:kiyamet-launcher.exe
+21:26:13 | 2295 | 7656 | 15 | 2102 | 1091MB:msedgewebview2.exe 597MB:msedgewebview2.exe 181MB:kiyamet-launcher.exe
+21:26:20 | 2298 | 7656 | 15 | 2102 | 1091MB:msedgewebview2.exe 597MB:msedgewebview2.exe 181MB:kiyamet-launcher.exe
+21:26:26 | 2305 | 7656 | 15 | 2102 | 1091MB:msedgewebview2.exe 598MB:msedgewebview2.exe 181MB:kiyamet-launcher.exe
+21:26:32 | 1538 | 7656 | 17 | 3070 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:26:39 | 1526 | 7656 | 17 | 3069 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:26:45 | 1438 | 7656 | 17 | 3068 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:26:52 | 1413 | 7656 | 17 | 3068 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:26:58 | 1408 | 7656 | 17 | 3068 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:04 | 1401 | 7656 | 17 | 3069 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:11 | 1397 | 7656 | 17 | 3069 | 1090MB:msedgewebview2.exe 807MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:17 | 1404 | 7656 | 17 | 3067 | 1089MB:msedgewebview2.exe 806MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:24 | 1322 | 7656 | 18 | 3194 | 1080MB:msedgewebview2.exe 806MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:30 | 1377 | 7656 | 17 | 3061 | 1079MB:msedgewebview2.exe 806MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:36 | 1370 | 7656 | 17 | 3066 | 1079MB:msedgewebview2.exe 806MB:msedgewebview2.exe 520MB:msedgewebview2.exe
+21:27:42 | 1429 | 7656 | 15 | 3039 | 1079MB:msedgewebview2.exe 806MB:msedgewebview2.exe 520MB:msedgewebview2.exe
