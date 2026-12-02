@@ -204,17 +204,39 @@ cmd_inspect() {
     python3 "$KIYAMET_SRC/lib/inspect.py" "$1"
 }
 
+# Kurulum dosyası değil, zaten kurulmuş launcher mı? (kiyamet-launcher.exe + yanında uninstall.exe)
+is_installed_launcher() {
+    local f="$1" b; b="$(basename "${1,,}")"
+    case "$b" in *setup*) return 1 ;; esac
+    [ "$b" = "kiyamet-launcher.exe" ] || return 1
+    compgen -G "$(dirname "$f")/[Uu]ninstall*.exe" >/dev/null
+}
+
+# Kurulu launcher klasörünü prefix'te kurulumun koyacağı yere kopyalar ve kaydeder.
+install_launcher_folder() {
+    local src; src="$(dirname "$1")"
+    local user; user="$(find "$WINEPREFIX_DIR/drive_c/users" -mindepth 1 -maxdepth 1 -type d ! -iname public -printf '%f\n' | head -n 1)"
+    [ -n "$user" ] || die "Wine kullanıcı klasörü bulunamadı."
+    local dest="$WINEPREFIX_DIR/drive_c/users/$user/AppData/Local/Kiyamet Launcher"
+    msg "Kurulu launcher klasörü kopyalanıyor: $(basename "$src") → C:\\users\\$user\\AppData\\Local\\Kiyamet Launcher"
+    if ! { mkdir -p "$dest" && cp -a "$src/." "$dest/"; }; then die "Kopyalanamadı."; fi
+    echo "$dest/kiyamet-launcher.exe" > "$KIYAMET_HOME/launcher.path"
+    msg "Launcher hazır ($(du -sh "$dest" | cut -f1)). Açmak için: kiyamet"
+}
+
 # İndirilenler'de (alt klasörler dahil) oyunun kurulum dosyasını bulur.
 # "Kıyamet Launcher" gibi oyun adlı klasördekiler önce gelir; WebView2 kurulumu hariç tutulur.
 find_setup_files() {
     local dl="$HOME/storage/downloads"
     find "$dl/" -maxdepth 3 -type f \( -iname '*.exe' -o -iname '*.msi' \) \
-         ! -iname 'MicrosoftEdgeWebview2*' ! -ipath '*/KiyametLoglari/*' -printf '%T@\t%p\n' 2>/dev/null \
+         ! -iname 'MicrosoftEdgeWebview2*' ! -iname 'unins*' ! -ipath '*/KiyametLoglari/*' -printf '%T@\t%p\n' 2>/dev/null \
     | while IFS=$'\t' read -r t p; do
         local n; n="${p,,}"; n="$(printf '%s' "$n" | sed 's/[İIı]/i/g;s/[Öö]/o/g;s/[Üü]/u/g;s/[Şş]/s/g;s/[Çç]/c/g;s/[Ğğ]/g/g')"
         local score=0
         case "$n" in *kiyamet*launcher*/*) score=$((score+2)) ;; esac   # oyun adlı klasörde
         case "$(basename "$n")" in *kiyamet*|*setup*|*launcher*) score=$((score+1)) ;; esac
+        # Kurulu launcher klasörü (yanında uninstall.exe var): en başa
+        [ "$score" -gt 0 ] && is_installed_launcher "$p" && score=$((score+5))
         [ "$score" -gt 0 ] && printf '%s\t%s\t%s\n' "$score" "$t" "$p"
       done | sort -t$'\t' -k1,1rn -k2,2rn | cut -f3-
 }
@@ -228,7 +250,9 @@ cmd_setup() {
         file="${found[0]}"
         if [ ${#found[@]} -gt 1 ]; then
             echo "Bulunan kurulum dosyaları:"
-            local i; for i in "${!found[@]}"; do echo "  $((i+1))) ${found[$i]#"$HOME"/storage/downloads/}"; done
+            local i tag; for i in "${!found[@]}"; do
+                tag=""; is_installed_launcher "${found[$i]}" && tag="  (kurulu launcher klasörü – kopyalanır)"
+                echo "  $((i+1))) ${found[$i]#"$HOME"/storage/downloads/}$tag"; done
             read -r -p "Hangisi kurulsun? [1] " i
             [[ "$i" =~ ^[0-9]+$ ]] && [ "$i" -ge 1 ] && [ "$i" -le ${#found[@]} ] && file="${found[$((i-1))]}"
         fi
@@ -236,6 +260,16 @@ cmd_setup() {
     [ -f "$file" ] || die "Kurulum dosyası bulunamadı: $file
 İpucu: Önce 'termux-setup-storage' çalıştırın; İndirilenler klasörü ~/storage/downloads altındadır."
     check_wine
+    if is_installed_launcher "$file"; then
+        echo
+        echo "Bu, zaten kurulmuş launcher klasörü: $(dirname "$file")"
+        echo "Kurulum sihirbazı çalıştırılmaz; klasör Wine'ın içine olduğu gibi kopyalanır."
+        read -r -p "Devam edilsin mi? [e/H] " ans
+        case "$ans" in e|E|evet|Evet) ;; *) die "İptal edildi." ;; esac
+        ensure_prefix
+        install_launcher_folder "$file"
+        return 0
+    fi
     echo
     echo "Şu dosya Wine içinde çalıştırılacak:"
     echo "  $file"
