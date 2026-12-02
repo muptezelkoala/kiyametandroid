@@ -40,7 +40,7 @@ Kurulum sırasında depolama izni istenir. İzin verin; İndirilenler klasörün
 | `kiyamet test-gl` | X11 + VirGL grafik testi (`glxinfo`) |
 | `kiyamet test-wine` | Wine testi (sürüm + `winecfg` penceresi) |
 | `kiyamet inspect <dosya>` | Kurulum dosyasını inceler; hiçbir şeyi değiştirmez |
-| `kiyamet setup <dosya>` | Resmi kurulum dosyasını onayınızla Wine'da çalıştırır |
+| `kiyamet setup [dosya]` | Resmi kurulum dosyasını onayınızla Wine'da çalıştırır; dosya verilmezse İndirilenler ve alt klasörlerinde (ör. `Kıyamet Launcher`) arar |
 | `kiyamet` | Launcher'ı açar (oyna) |
 | `kiyamet logs` | Logları zip'leyip `İndirilenler/KiyametLoglari` klasörüne koyar |
 | `kiyamet stop` | Wine, X11, VirGL ve sesi kapatır |

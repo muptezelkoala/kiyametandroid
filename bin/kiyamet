@@ -13,7 +13,8 @@ Kullanım: kiyamet [komut]
 
   (komutsuz)          Launcher'ı aç (oyna)
   inspect <dosya>     Kurulum dosyasını incele (hiçbir şeyi değiştirmez)
-  setup <dosya>       Resmi kurulum dosyasını Wine'da çalıştır (onay ister)
+  setup [dosya]       Resmi kurulum dosyasını Wine'da çalıştır (onay ister; dosya verilmezse
+                      İndirilenler ve alt klasörlerinde, ör. "Kıyamet Launcher", aranır)
   run <dosya> [arg]   Herhangi bir .exe/.msi/.lnk dosyasını çalıştır
   winecfg             Wine ayarlarını aç
   prefix-init         Wine prefix'ini (yeniden) hazırla: win10, fontlar, Türkçe
@@ -203,8 +204,35 @@ cmd_inspect() {
     python3 "$KIYAMET_SRC/lib/inspect.py" "$1"
 }
 
+# İndirilenler'de (alt klasörler dahil) oyunun kurulum dosyasını bulur.
+# "Kıyamet Launcher" gibi oyun adlı klasördekiler önce gelir; WebView2 kurulumu hariç tutulur.
+find_setup_files() {
+    local dl="$HOME/storage/downloads"
+    find "$dl/" -maxdepth 3 -type f \( -iname '*.exe' -o -iname '*.msi' \) \
+         ! -iname 'MicrosoftEdgeWebview2*' ! -ipath '*/KiyametLoglari/*' -printf '%T@\t%p\n' 2>/dev/null \
+    | while IFS=$'\t' read -r t p; do
+        local n; n="${p,,}"; n="$(printf '%s' "$n" | sed 's/[İIı]/i/g;s/[Öö]/o/g;s/[Üü]/u/g;s/[Şş]/s/g;s/[Çç]/c/g;s/[Ğğ]/g/g')"
+        local score=0
+        case "$n" in *kiyamet*launcher*/*) score=$((score+2)) ;; esac   # oyun adlı klasörde
+        case "$(basename "$n")" in *kiyamet*|*setup*|*launcher*) score=$((score+1)) ;; esac
+        [ "$score" -gt 0 ] && printf '%s\t%s\t%s\n' "$score" "$t" "$p"
+      done | sort -t$'\t' -k1,1rn -k2,2rn | cut -f3-
+}
+
 cmd_setup() {
     local file="$1"
+    if [ -z "$file" ]; then
+        local -a found=()
+        mapfile -t found < <(find_setup_files)
+        [ ${#found[@]} -gt 0 ] || die "İndirilenler'de (alt klasörler dahil) kurulum dosyası bulunamadı."
+        file="${found[0]}"
+        if [ ${#found[@]} -gt 1 ]; then
+            echo "Bulunan kurulum dosyaları:"
+            local i; for i in "${!found[@]}"; do echo "  $((i+1))) ${found[$i]#"$HOME"/storage/downloads/}"; done
+            read -r -p "Hangisi kurulsun? [1] " i
+            [[ "$i" =~ ^[0-9]+$ ]] && [ "$i" -ge 1 ] && [ "$i" -le ${#found[@]} ] && file="${found[$((i-1))]}"
+        fi
+    fi
     [ -f "$file" ] || die "Kurulum dosyası bulunamadı: $file
 İpucu: Önce 'termux-setup-storage' çalıştırın; İndirilenler klasörü ~/storage/downloads altındadır."
     check_wine
@@ -218,6 +246,11 @@ cmd_setup() {
 
     start_services
     ensure_prefix
+    # Yolda Türkçe karakter/boşluk olabilir ("Kıyamet Launcher"): dosyayı C: sürücüsünde ASCII bir
+    # klasöre kopyalayıp oradan çalıştır. Dosyanın kendisi değiştirilmez.
+    local stage="$WINEPREFIX_DIR/drive_c/KiyametKurulum"
+    if ! { mkdir -p "$stage" && cp -f "$file" "$stage/"; }; then die "Kurulum dosyası kopyalanamadı."; fi
+    file="$stage/$(basename "$file")"
     msg "Kurulum sihirbazı açılıyor. Termux:X11 ekranında adımları tamamlayın."
     wine_run_file "$file"   # .exe ve .msi için "start /unix" doğru programı seçer
     ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -w )
@@ -382,10 +415,10 @@ cmd_test_all() {
     ) || { ok=1; warn "Adım 3 başarısız"; }
     msg "[4/5] İndirilenler'deki kurulum dosyalarının incelenmesi"
     local f seen=0
-    for f in "$HOME"/storage/downloads/*.exe "$HOME"/storage/downloads/*.msi; do
+    while IFS= read -r f; do
         [ -f "$f" ] || continue
         seen=1; python3 "$KIYAMET_SRC/lib/inspect.py" "$f"
-    done
+    done < <(find "$HOME/storage/downloads/" -maxdepth 3 -type f \( -iname '*.exe' -o -iname '*.msi' \) 2>/dev/null)
     [ "$seen" = 1 ] || warn "İndirilenler'de .exe/.msi bulunamadı (depolama izni verildi mi?)"
     stop_all
     msg "[5/5] Loglar paketleniyor ve GitHub'a gönderiliyor"
