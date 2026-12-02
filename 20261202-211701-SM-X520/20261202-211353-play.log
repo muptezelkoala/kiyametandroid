@@ -1,0 +1,2227 @@
+=== kiyamet play – 2026-12-02 21:13:53 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m VirGL sunucusu başlatılıyor…
+[1;36m[kiyamet][0m Ses (PulseAudio) başlatılıyor…
+[1;36m[kiyamet][0m Başlatılıyor: /data/data/com.termux/files/home/.kiyamet/prefix/drive_c/users/u0_a307/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Kiyamet Launcher.lnk
+sh: warning: setlocale: LC_ALL: cannot change locale (tr_TR.UTF-8): No such file or directory
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE=""
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] Detected running wine with "explorer"
+[BOX64] Counted 72 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="explorer"
+[BOX64] argv[2]="/desktop=Kiyamet,1280x720"
+[BOX64] argv[3]="start"
+[BOX64] argv[4]="/wait"
+[BOX64] argv[5]="/unix"
+[BOX64] argv[6]="/data/data/com.termux/files/home/.kiyamet/prefix/drive_c/users/u0_a307/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Kiyamet Launcher.lnk"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] posix_spawn(0x75427adeec, "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", (nil), (nil), 0x75427adef0["/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", "", ...], 0x75427ae2d8), IsX64=1, IsX86=0 IsScript=0 IsPython=0 envp is context->envv
+[BOX64]  => posix_spawn(0x75427adeec, "/data/data/com.termux/files/usr/glibc/bin/box64", (nil), (nil), 0x7fe6c220c0 ["/data/data/com.termux/files/usr/glibc/bin/box64", "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", ""...:1], 0x53ad4a80)
+[BOX64] posix_spawn returned 0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] Counted 73 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] Rename process to "wineserver"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020f93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000074f5, TRAPNO=0, ERR=0, RIP=0x60020f93, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140034000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140034000 done
+[BOX64] Detected running wine with "wineboot.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\wineboot.exe"
+[BOX64] argv[2]="--init"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000074fa, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+002c:err:wineboot:process_run_key Error running cmd L"C:\\windows\\system32\\winemenubuilder.exe -a -r" (2).
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14001a000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14001a000 done
+[BOX64] Detected running wine with "services.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\services.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000074fc, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000074ff, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007502, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007503, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007504, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007505, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007506, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007507, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/mountmgr.so
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007508, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007509, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libdbus-1.so.3
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "svchost.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\svchost.exe"
+[BOX64] argv[2]="-k"
+[BOX64] argv[3]="LocalServiceNetworkRestricted"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000750b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000750c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000750d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000750e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "svchost.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\svchost.exe"
+[BOX64] argv[2]="-k"
+[BOX64] argv[3]="netsvcs"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007510, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007511, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007512, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007513, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007514, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007516, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "plugplay.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\plugplay.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007517, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007518, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007519, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000751a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000751b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/nsiproxy.so
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000751c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000751d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+00ac:err:nsi:poll_netlink bind failed, errno 13.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[[31mBOX64[0m] 29958|SIGSEGV @0x7e731441b8 (???(0x7e731441b8)) (x64pc=0x3f03006ca3/"/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/nsiproxy.so/update_if_table + 0x13", rsp=0x14030fa20, stack=0x140210000:0x140310000 own=(nil) fp=0x80e3bc34), for accessing (nil) (code=1/prot=0), db=0x7e73144348(0x7e731441b8:0x7e73144414/0x3f03006ca3:0x3f03006cf9//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/nsiproxy.so/update_if_table + 0x13:clean, hash:ffcc8ea/ffcc8ea) handler=0x3f0003dc10
+RAX:0x0000000000000000 RCX:0x0000003f0320c490 RDX:0x0000000000000000 RBX:0x0000000080e3ba34 
+RSP:0x000000014030fa20 RBP:0x0000000080e3bc34 RSI:0x0000007e784253e0 RDI:0x0000003f0320cf20 
+ R8:0x0000000080e3ba34  R9:0x0000000000000008 R10:0x0000000000000008 R11:0x0000000080e50334 
+R12:0x0000000080bef938 R13:0x0000000080e4cd34 R14:0x0000000000000001 R15:0x0000000000000038 
+ES:0x002b CS:0x0033 SS:0x002b DS:0x002b FS:0x0000 GS:0x0000 FSBASE=0x7e64010880 GSBASE=0x7ffa0000
+RSP-0x20:0x0000000e0000001c RSP-0x18:0x0000000080befb70 RSP-0x10:0x000000014030faa0 RSP-0x08:0x0000003f03006ca3
+RSP+0x00:0x0000000080bef938 RSP+0x08:0x0000003f0300741d RSP+0x10:0x0000000080e3bc34 RSP+0x18:0x0000000080e3ba34 x64opcode=8B 18 49 89 C4 85 DB 0F (opcode=b940014d)
+[[31mBOX64[0m] Signal 11: si_addr=(nil), TRAPNO=14, ERR=4, RIP=0x3f03006ca3, prot=0, mmapped:0
+[[31mBOX64[0m] Context has been changed in Sigactionhanlder, jumping to native_next from DynaBlock at 0x3f00039f04, RSP=0x14030fa20
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000751f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007520, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007521, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007522, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007523, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winebus.so
+[[31mBOX64[0m] Error initializing native libudev.so.1 (last dlerror is libudev.so.0: cannot open shared object file: No such file or directory)
+[BOX64] Error loading needed lib libudev.so.1
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winebus.so
+00bc:err:ntoskrnl:ZwLoadDriver failed to create driver L"\\Registry\\Machine\\System\\CurrentControlSet\\Services\\winebus": c0000135
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007524, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007525, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29987|sigaction handler for sig 3, pc=0x7069a129a4, x64pc=0x60030b73, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x2843000074f8, TRAPNO=0, ERR=0, RIP=0x60030b73, prot=0, mmapped:0
+[BOX64] 29986|sigaction handler for sig 3, pc=0x70699b446c, x64pc=0x60030af3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x2843000074f8, TRAPNO=0, ERR=0, RIP=0x60030af3, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007528, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007529, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000752a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000752b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000752c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/wineusb.so
+[[31mBOX64[0m] Error initializing native libusb-1.0.so.0 (last dlerror is libusb-1.0.so: cannot open shared object file: No such file or directory)
+[BOX64] Error loading needed lib libusb-1.0.so.0
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/wineusb.so
+00dc:err:wineusb:DriverEntry Failed to initialize Unix library, status 0xc0000135.
+00dc:err:ntoskrnl:ZwLoadDriver failed to create driver L"\\Registry\\Machine\\System\\CurrentControlSet\\Services\\wineusb": c0000135
+[BOX64] 29996|sigaction handler for sig 3, pc=0x7a6d6029a4, x64pc=0x60030b73, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x2843000074f8, TRAPNO=0, ERR=0, RIP=0x60030b73, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000d000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000d000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000752f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007530, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007531, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007532, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007533, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winebth.so
+[BOX64] Using native(wrapped) libdbus-1.so.3
+00f4:err:ntoskrnl:ZwLoadDriver failed to create driver L"\\Registry\\Machine\\System\\CurrentControlSet\\Services\\winebth": c00000e5
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007534, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007535, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 30002|sigaction handler for sig 3, pc=0x765513446c, x64pc=0x60030af3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x2843000074f8, TRAPNO=0, ERR=0, RIP=0x60030af3, prot=0, mmapped:0
+[BOX64] 30003|sigaction handler for sig 3, pc=0x76551929a4, x64pc=0x60030b73, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x2843000074f8, TRAPNO=0, ERR=0, RIP=0x60030b73, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000f000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000f000 done
+[BOX64] Detected running wine with "rpcss.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\rpcss.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007538, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007539, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000753a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000753b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000753c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000753d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000753e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000753f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007540, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007541, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007542, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140042000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140042000 done
+[BOX64] Detected running wine with "conhost.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\conhost.exe"
+[BOX64] argv[2]="--unix"
+[BOX64] argv[3]="--width"
+[BOX64] argv[4]="0"
+[BOX64] argv[5]="--height"
+[BOX64] argv[6]="0"
+[BOX64] argv[7]="--server"
+[BOX64] argv[8]="0x30"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007545, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140028000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140028000 done
+[BOX64] Detected running wine with "explorer.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=0
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\explorer.exe"
+[BOX64] argv[2]="/desktop=Kiyamet,1280x720"
+[BOX64] argv[3]="start"
+[BOX64] argv[4]="/wait"
+[BOX64] argv[5]="/unix"
+[BOX64] argv[6]="/data/data/com.termux/files/home/.kiyamet/prefix/drive_c/users/u0_a307/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Kiyamet Launcher.lnk"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007548, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libvulkan.so.1
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007549, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000754b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Parsing volatile metadata of file kiyamet-launcher.exe loaded at 0x81660000
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000754c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14002e000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14002e000 done
+[BOX64] Detected running wine with "start"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="start"
+[BOX64] argv[2]="/wait"
+[BOX64] argv[3]="/unix"
+[BOX64] argv[4]="/data/data/com.termux/files/home/.kiyamet/prefix/drive_c/users/u0_a307/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Kiyamet Launcher.lnk"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000754e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000754f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007550, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140042000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140042000 done
+[BOX64] Detected running wine with "conhost.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\conhost.exe"
+[BOX64] argv[2]="--server"
+[BOX64] argv[3]="0x34"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007552, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1407d0000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1407d0000 done
+[BOX64] Detected running wine with "kiyamet-launcher.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\users\u0_a307\AppData\Local\Kiyamet Launcher\kiyamet-launcher.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007554, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Parsing volatile metadata of file kiyamet-launcher.exe loaded at 0x140000000
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/secur32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/kerberos.so
+[BOX64] Using native(wrapped) libkrb5.so.3
+[BOX64] Using native(wrapped) libgssapi_krb5.so.2
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/netapi32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/msv1_0.so
+[BOX64] posix_spawnp(0x1408cf844, "ntlm_auth", 0x1408cf620, (nil), 0x1408cf6a0, 0x7fac75e2b0), IsX86=0 IsScript=0 IsPython=0 / fullpath="ntlm_auth"
+0170:err:winediag:ntlm_check_version ntlm_auth was not found. Make sure that ntlm_auth >= 3.0.25 is in your path. Usually, you can find it in the winbind package of your distribution.
+0170:err:ntlm:ntlm_LsaApInitializePackage no NTLM support, expect problems
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000755b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000755d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000755e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000755f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007560, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007561, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007562, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007563, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007564, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007566, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007567, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007568, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007569, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000756a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000756b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--embedded-browser-webview=1"
+[BOX64] argv[3]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[4]="--webview-exe-version=2.0.11"
+[BOX64] argv[5]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[6]="--noerrdialogs"
+[BOX64] argv[7]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[8]="--autoplay-policy=no-user-gesture-required"
+[BOX64] argv[9]="--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection"
+[BOX64] argv[10]="--lang=tr-TR"
+[BOX64] argv[11]="--mojo-named-platform-channel-pipe=364.384.15112530949348280442"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000756d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000756e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000756f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] [BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+Using native(wrapped) libXcomposite.so.1
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] [BOX64] Using native(wrapped) libXi.so.6
+WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--type=crashpad-handler"
+[BOX64] argv[3]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[4]="/prefetch:4"
+[BOX64] argv[5]="--monitor-self"
+[BOX64] argv[6]="--monitor-self-argument=--type=crashpad-handler"
+[BOX64] argv[7]="--monitor-self-argument=--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[8]="--monitor-self-argument=/prefetch:4"
+[BOX64] argv[9]="--monitor-self-annotation=ptype=crashpad-handler"
+[BOX64] argv[10]="--user-stream-region=120,65568"
+[BOX64] argv[11]="--database=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView\Crashpad"
+[BOX64] argv[12]="--annotation=IsOfficialBuild=1"
+[BOX64] argv[13]="--annotation=channel="
+[BOX64] argv[14]="--annotation=chromium-version=158.0.8127.89"
+[BOX64] argv[15]="--annotation=exe=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[16]="--annotation=plat=Win64"
+[BOX64] argv[17]="--annotation=prod=Edge WebView2"
+[BOX64] argv[18]="--annotation=ver=158.0.4370.45"
+[BOX64] argv[19]="--initial-client-data=0x80,0x84,0x88,0x7c,0x94,0x280094650,0x280094660,0x280094670"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] [BOX64] Using native(wrapped) libXcursor.so.1
+Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007571, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007574, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007575, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dwrite.so
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--type=crashpad-handler"
+[BOX64] argv[3]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[4]="/prefetch:4"
+[BOX64] argv[5]="--no-periodic-tasks"
+[BOX64] argv[6]="--monitor-self-annotation=ptype=crashpad-handler"
+[BOX64] argv[7]="--database=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView\Crashpad"
+[BOX64] argv[8]="--annotation=IsOfficialBuild=1"
+[BOX64] argv[9]="--annotation=channel="
+[BOX64] argv[10]="--annotation=chromium-version=158.0.8127.89"
+[BOX64] argv[11]="--annotation=exe=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[12]="--annotation=plat=Win64"
+[BOX64] argv[13]="--annotation=prod=Edge WebView2"
+[BOX64] argv[14]="--annotation=ver=158.0.4370.45"
+[BOX64] argv[15]="--initial-client-data=0xbc,0xc8,0xcc,0xb8,0xdc,0x140457e20,0x140457e30,0x140457e40"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+01b4:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007578, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007577, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+01b4:err:combase:RoGetActivationFactory Failed to find library for L"Windows.System.Profile.PlatformDiagnosticsAndUsageDataSettings"
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007579, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000757a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000757b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000757c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000757d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000757e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000757f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007580, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007581, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007582, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007583, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007584, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007585, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007586, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007588, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007587, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007589, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000758a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000758b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000758c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000758d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000758e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000758f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007590, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007591, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007592, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007593, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007594, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007595, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007596, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+01b4:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007597, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007598, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007599, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000759a, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000759b, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000759c, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/netapi32.so
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000759d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000759e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000759f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a0, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a1, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a2, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a3, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a4, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a6, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a7, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--type=gpu-process"
+[BOX64] argv[3]="--gpu-recent-crash-count=0"
+[BOX64] argv[4]="--noerrdialogs"
+[BOX64] argv[5]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[6]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[7]="--webview-exe-version=2.0.11"
+[BOX64] argv[8]="--embedded-browser-webview=1"
+[BOX64] argv[9]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[10]="--gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA="
+[BOX64] argv[11]="--startup-read-main-dll"
+[BOX64] argv[12]="--metrics-shmem-handle=916,i,1043120443737938482,2943315332918890091,262144"
+[BOX64] argv[13]="--field-trial-handle=948,i,1928718422562772437,7133973188325237359,262144"
+[BOX64] argv[14]="--disable-features=msPdfOOUI,msSmartScreenProtection,msWebOOUI"
+[BOX64] argv[15]="--variations-seed-version"
+[BOX64] argv[16]="--pseudonymization-salt-handle=952,i,10311933755268681043,17259610283076912385,4"
+[BOX64] argv[17]="--trace-process-track-uuid=3190708988185955192"
+[BOX64] argv[18]="--mojo-platform-channel-handle=932"
+[BOX64] argv[19]="/prefetch:2"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--type=utility"
+[BOX64] argv[3]="--utility-sub-type=network.mojom.NetworkService"
+[BOX64] argv[4]="--lang=tr"
+[BOX64] argv[5]="--service-sandbox-type=none"
+[BOX64] argv[6]="--noerrdialogs"
+[BOX64] argv[7]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[8]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[9]="--webview-exe-version=2.0.11"
+[BOX64] argv[10]="--embedded-browser-webview=1"
+[BOX64] argv[11]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[12]="--startup-read-main-dll"
+[BOX64] argv[13]="--metrics-shmem-handle=1184,i,8042107160777686973,18335280151462813872,524288"
+[BOX64] argv[14]="--field-trial-handle=948,i,1928718422562772437,7133973188325237359,262144"
+[BOX64] argv[15]="--disable-features=msPdfOOUI,msSmartScreenProtection,msWebOOUI"
+[BOX64] argv[16]="--variations-seed-version"
+[BOX64] argv[17]="--pseudonymization-salt-handle=952,i,10311933755268681043,17259610283076912385,4"
+[BOX64] argv[18]="--trace-process-track-uuid=3190708989122997041"
+[BOX64] argv[19]="--mojo-platform-channel-handle=1188"
+[BOX64] argv[20]="/prefetch:3"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075aa, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+025c:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+025c:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ab, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de58dac, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075a8, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--type=utility"
+[BOX64] argv[3]="--utility-sub-type=storage.mojom.StorageService"
+[BOX64] argv[4]="--lang=tr"
+[BOX64] argv[5]="--service-sandbox-type=service"
+[BOX64] argv[6]="--noerrdialogs"
+[BOX64] argv[7]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[8]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[9]="--webview-exe-version=2.0.11"
+[BOX64] argv[10]="--embedded-browser-webview=1"
+[BOX64] argv[11]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[12]="--startup-read-main-dll"
+[BOX64] argv[13]="--metrics-shmem-handle=1236,i,17764381824594414251,705071209600596247,524288"
+[BOX64] argv[14]="--field-trial-handle=948,i,1928718422562772437,7133973188325237359,262144"
+[BOX64] argv[15]="--disable-features=msPdfOOUI,msSmartScreenProtection,msWebOOUI"
+[BOX64] argv[16]="--variations-seed-version"
+[BOX64] argv[17]="--pseudonymization-salt-handle=952,i,10311933755268681043,17259610283076912385,4"
+[BOX64] argv[18]="--trace-process-track-uuid=3190708990060038890"
+[BOX64] argv[19]="--mojo-platform-channel-handle=1316"
+[BOX64] argv[20]="/prefetch:8"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075af, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075b0, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+0260:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0260:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7c4e3640, x64pc=0x100037892, db=0x7f7c4e3728(x64_addr=0x100037850-0x1000378af, block:0x7f7c4e35c8-0x7f7c4e37f0)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x100037892, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ad, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075b4, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dwrite.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+02a0:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075b8, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ba, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075bb, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+0254:err:combase:RoGetActivationFactory Failed to find library for L"Windows.System.Profile.EducationSettings"
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075bc, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075bd, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075bf, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075be, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c0, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dwrite.so
+0290:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c3, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c4, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c5, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c7, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c8, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c6, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075c9, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ca, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075cb, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075cc, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075cd, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075d0, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/opengl32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075d1, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075d2, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075d3, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libvulkan.so.1
+0264:err:combase:RoGetActivationFactory Failed to find library for L"Windows.Devices.Input.PenDevice"
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000075ec, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libGL.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix/dwrite.so
+02ac:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007656, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 39
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0270:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007679, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000767d, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000767f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007680, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007684, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000768f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--type=renderer"
+[BOX64] argv[3]="--noerrdialogs"
+[BOX64] argv[4]="--user-data-dir=C:\users\u0_a307\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[5]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[6]="--webview-exe-version=2.0.11"
+[BOX64] argv[7]="--embedded-browser-webview=1"
+[BOX64] argv[8]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[9]="--autoplay-policy=no-user-gesture-required"
+[BOX64] argv[10]="--video-capture-use-gpu-memory-buffer"
+[BOX64] argv[11]="--lang=tr"
+[BOX64] argv[12]="--device-scale-factor=1"
+[BOX64] argv[13]="--num-raster-threads=4"
+[BOX64] argv[14]="--enable-main-frame-before-activation"
+[BOX64] argv[15]="--renderer-client-id=5"
+[BOX64] argv[16]="--js-flags=--ms-user-locale=tr_TR"
+[BOX64] argv[17]="--ssd-no-pressure-read-main-dll"
+[BOX64] argv[18]="--metrics-shmem-handle=2108,i,13338863432301911894,9060108821817004489,1048576"
+[BOX64] argv[19]="--field-trial-handle=948,i,1928718422562772437,7133973188325237359,262144"
+[BOX64] argv[20]="--disable-features=msPdfOOUI,msSmartScreenProtection,msWebOOUI"
+[BOX64] argv[21]="--variations-seed-version"
+[BOX64] argv[22]="--pseudonymization-salt-handle=952,i,10311933755268681043,17259610283076912385,4"
+[BOX64] argv[23]="--trace-process-track-uuid=3190708990997080739"
+[BOX64] argv[24]="--mojo-platform-channel-handle=2132"
+[BOX64] argv[25]="/prefetch:1"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000773f, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007740, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000077ec, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007950, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a3e, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a42, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a40, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a44, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a43, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a47, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020693, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007a64, TRAPNO=0, ERR=0, RIP=0x60020693, prot=0, mmapped:0
+0258:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+0258:err:ntdll:NtQueryInformationToken Unhandled token information class 33
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de58dac, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de58dac, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de635e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de916e0, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0
+[BOX64] 29944|sigaction handler for sig 17, pc=0x7f7de27714, x64pc=0x60020a93, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300007687, TRAPNO=0, ERR=0, RIP=0x60020a93, prot=0, mmapped:0

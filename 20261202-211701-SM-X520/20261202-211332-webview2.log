@@ -1,0 +1,9 @@
+=== kiyamet webview2 – 2026-12-02 21:13:32 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;36m[kiyamet][0m Bulunan dosya: Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64.cab
+[1;36m[kiyamet][0m Açılıyor: Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64.cab → C:\WebView2\158.0.4370.45-x64
+/data/data/com.termux/files/home/storage/downloads/Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64.cab: WARNING; possible 10176 extra bytes at end of file.
+[1;36m[kiyamet][0m 3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64 (sürüm 158.0.4370.45, x64)
