@@ -99,10 +99,12 @@ setup_wine_env() {
     # LANG/LC_ALL burada export EDİLMEZ: Termux'un (bionic) bash'i tr_TR'yi tanımadığı için
     # uyarı basar. Yerel ayar yalnızca glibc programlarına glibc_run ile verilir.
     export WINEESYNC=0 WINEFSYNC=0
-    # Wine'ın kendini "wine-preloader" ile yeniden başlatmasını (execv) kapat.
-    # Box64 0.4.4 (glibc) bu execv'de "buffer overflow detected" ile çöküyor (tablet logu,
-    # 2026-12-02); preloader'ın yaptığı bellek ayırmayı Box64 zaten kendisi yapıyor.
-    export WINELOADERNOEXEC=1
+    # WINELOADERNOEXEC KULLANILMAZ: Wine 11/Proton onunla "failed to map the shared user data:
+    # c0000018" veriyor (0x7ffe0000 erken ayrılmıyor). Box64 preloader'ı kendisi yüklüyor
+    # ("Wine preloader detected, loading ... directly"). Eski execv çökmesinin asıl nedeni
+    # box64-bash'ti ve PATH düzeltmesiyle giderildi. Tabletteki box64 0.4.4 ile QEMU altında
+    # Wine 10.0 ve Proton 11.0-3 için doğrulandı.
+    unset WINELOADERNOEXEC
     case "$WINE_LOG_LEVEL" in
         off)  export WINEDEBUG=-all ;;
         warn) export WINEDEBUG=fixme-all,warn+all ;;
