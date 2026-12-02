@@ -1,0 +1,292 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# Kıyametin Öncüleri – Termux başlatıcısı
+# Resmi oyun ekibiyle bağlantılı değildir. Oyun dosyası içermez.
+
+set -o pipefail
+KIYAMET_SRC="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")/.." && pwd)"
+# shellcheck source=../lib/common.sh
+. "$KIYAMET_SRC/lib/common.sh"
+
+usage() {
+    cat <<'EOF'
+Kullanım: kiyamet [komut]
+
+  (komutsuz)          Launcher'ı aç (oyna)
+  inspect <dosya>     Kurulum dosyasını incele (hiçbir şeyi değiştirmez)
+  setup <dosya>       Resmi kurulum dosyasını Wine'da çalıştır (onay ister)
+  run <dosya> [arg]   Herhangi bir .exe/.msi/.lnk dosyasını çalıştır
+  winecfg             Wine ayarlarını aç
+  prefix-init         Wine prefix'ini (yeniden) hazırla: win10, fontlar, Türkçe
+  test-gl             X11 + VirGL grafik testini çalıştır (glxinfo)
+  test-wine           Wine testini çalıştır (sürüm + winecfg penceresi)
+  doctor              Kurulumu kontrol et ve rapor ver
+  logs                Logları zip'le (İndirilenler/KiyametLoglari)
+  stop                Wine, X11, VirGL ve sesi kapat
+  config              Ayar dosyasının yerini göster
+  update              Betikleri güncelle (git pull + install.sh)
+EOF
+}
+
+# --- Servisler ------------------------------------------------------------
+X11_SOCKET="$PREFIX/tmp/.X11-unix/X0"
+
+start_x11() {
+    if [ ! -S "$X11_SOCKET" ] || ! pgrep -f 'com.termux.x11' >/dev/null; then
+        msg "Termux:X11 başlatılıyor…"
+        rm -f "$X11_SOCKET"
+        termux-x11 :0 -ac >>"$LOG_DIR/termux-x11.log" 2>&1 &
+        local i
+        for i in $(seq 1 30); do [ -S "$X11_SOCKET" ] && break; sleep 0.5; done
+        [ -S "$X11_SOCKET" ] || die "Termux:X11 başlamadı. Termux:X11 uygulaması kurulu mu? (bkz. README)"
+    fi
+    am start --user 0 -n com.termux.x11/com.termux.x11.MainActivity >/dev/null 2>&1 || \
+        warn "Termux:X11 uygulaması öne getirilemedi; elle açın."
+}
+
+start_virgl() {
+    [ "$GRAPHICS" = "virgl" ] || return 0
+    if ! pgrep -f virgl_test_server >/dev/null; then
+        msg "VirGL sunucusu başlatılıyor…"
+        virgl_test_server_android >>"$LOG_DIR/virgl.log" 2>&1 &
+        sleep 1
+        pgrep -f virgl_test_server >/dev/null || warn "VirGL sunucusu başlamadı (bkz. $LOG_DIR/virgl.log)"
+    fi
+}
+
+start_audio() {
+    [ "$AUDIO" = "1" ] || return 0
+    if ! pulseaudio --check 2>/dev/null; then
+        msg "Ses (PulseAudio) başlatılıyor…"
+        pulseaudio --start --exit-idle-time=-1 \
+            --load="module-native-protocol-tcp auth-ip-acl=127.0.0.1 auth-anonymous=1" 2>>"$LOG_DIR/pulseaudio.log" \
+            || warn "PulseAudio başlamadı; ses olmadan devam ediliyor."
+    fi
+}
+
+start_services() { start_x11; start_virgl; start_audio; }
+
+stop_all() {
+    msg "Kapatılıyor…"
+    if [ -x "$WINE_DIR/bin/wineserver" ]; then
+        ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -k ) >/dev/null 2>&1
+    fi
+    pkill -f virgl_test_server 2>/dev/null
+    pulseaudio --kill 2>/dev/null
+    pkill -f 'com.termux.x11' 2>/dev/null
+    rm -f "$X11_SOCKET"
+    msg "Temizlendi."
+}
+
+# --- Wine çalıştırma ------------------------------------------------------
+check_wine() {
+    [ -x "$WINE_DIR/bin/wine" ] || die "Wine bulunamadı ($WINE_DIR). Önce: bash install.sh"
+    command -v box64 >/dev/null 2>&1 || [ -x "$GLIBC_PREFIX/bin/box64" ] || die "box64 bulunamadı. Önce: bash install.sh"
+}
+
+wine_cmd() { setup_wine_env; box64 "$WINE_DIR/bin/wine" "$@"; }
+
+# Sanal masaüstünde (ya da RESOLUTION=off ise doğrudan) bir dosyayı çalıştırır ve bitmesini bekler.
+wine_run_file() {
+    local file="$1"; shift
+    if [ "$RESOLUTION" != "off" ]; then
+        wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" start /wait /unix "$file" "$@"
+    else
+        wine_cmd start /wait /unix "$file" "$@"
+    fi
+    local rc=$?
+    echo "Wine çıkış kodu: $rc"
+    return $rc
+}
+
+ensure_prefix() {
+    if [ ! -f "$WINEPREFIX_DIR/system.reg" ]; then
+        warn "Wine prefix henüz hazır değil; şimdi hazırlanıyor."
+        cmd_prefix_init
+    fi
+}
+
+# --- Komutlar ---------------------------------------------------------------
+cmd_prefix_init() {
+    check_wine
+    start_x11
+    msg "Wine prefix hazırlanıyor: $WINEPREFIX_DIR (birkaç dakika sürebilir)"
+    mkdir -p "$WINEPREFIX_DIR"
+    wine_cmd wineboot -i || die "wineboot başarısız oldu (log: $LOG_FILE)"
+    msg "Windows sürümü: Windows 10"
+    wine_cmd reg add 'HKCU\Software\Wine' /v Version /t REG_SZ /d win10 /f
+    msg "Türkçe yerel ayar kontrol ediliyor ($WINE_LOCALE)…"
+    ensure_locale
+    if [ -x "$KIYAMET_HOME/bin/winetricks" ]; then
+        msg "Microsoft çekirdek fontları (corefonts) kuruluyor…"
+        ( setup_wine_env; "$KIYAMET_HOME/bin/winetricks" -q corefonts ) || warn "corefonts kurulamadı (log: $LOG_FILE)"
+    else
+        warn "winetricks yok; corefonts atlandı."
+    fi
+    wine_cmd wineboot -u
+    ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -w )
+    msg "Prefix hazır."
+}
+
+ensure_locale() {
+    local name="${WINE_LOCALE%%.*}"   # tr_TR
+    local d
+    for d in "$GLIBC_PREFIX/lib/locale/${name}.utf8" "$GLIBC_PREFIX/lib/locale/${name}.UTF-8"; do
+        if [ -d "$d" ]; then msg "Yerel ayar mevcut: $WINE_LOCALE"; return 0; fi
+    done
+    if [ -x "$GLIBC_PREFIX/bin/localedef" ]; then
+        ( unset LD_PRELOAD; mkdir -p "$GLIBC_PREFIX/lib/locale";
+          I18NPATH="$GLIBC_PREFIX/share/i18n" "$GLIBC_PREFIX/bin/localedef" -i "$name" -f UTF-8 "$WINE_LOCALE" ) \
+            && msg "Yerel ayar oluşturuldu: $WINE_LOCALE" && return 0
+    fi
+    warn "$WINE_LOCALE oluşturulamadı; Türkçe karakterler bozuk görünebilir (log: $LOG_FILE)."
+}
+
+cmd_inspect() {
+    [ -f "$1" ] || die "Dosya bulunamadı: $1"
+    python3 "$KIYAMET_SRC/lib/inspect.py" "$1"
+}
+
+cmd_setup() {
+    local file="$1"
+    [ -f "$file" ] || die "Kurulum dosyası bulunamadı: $file
+İpucu: Önce 'termux-setup-storage' çalıştırın; İndirilenler klasörü ~/storage/downloads altındadır."
+    check_wine
+    echo
+    echo "Şu dosya Wine içinde çalıştırılacak:"
+    echo "  $file"
+    echo "Dosyanın kendisi değiştirilmez. Oyunun korumalarına (hile koruması, imza,"
+    echo "sunucu doğrulaması) hiçbir şekilde müdahale edilmez."
+    read -r -p "Devam edilsin mi? [e/H] " ans
+    case "$ans" in e|E|evet|Evet) ;; *) die "İptal edildi." ;; esac
+
+    start_services
+    ensure_prefix
+    msg "Kurulum sihirbazı açılıyor. Termux:X11 ekranında adımları tamamlayın."
+    wine_run_file "$file"   # .exe ve .msi için "start /unix" doğru programı seçer
+    ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -w )
+    find_launcher save
+}
+
+# Kurulumun oluşturduğu kısayolu bulur. "save" verilirse seçimi kaydeder.
+find_launcher() {
+    local saved="$KIYAMET_HOME/launcher.path"
+    if [ -n "$LAUNCHER_EXE" ]; then echo "$LAUNCHER_EXE"; return 0; fi
+    if [ "$1" != "save" ] && [ -f "$saved" ] && [ -e "$(cat "$saved")" ]; then cat "$saved"; return 0; fi
+
+    local -a found=()
+    local f
+    while IFS= read -r -d '' f; do
+        local n; n="$(basename "$f")"; n="${n,,}"
+        n="$(printf '%s' "$n" | sed 's/[İIı]/i/g;s/[Öö]/o/g;s/[Üü]/u/g;s/[Şş]/s/g;s/[Çç]/c/g;s/[Ğğ]/g/g')"
+        case "$n" in *uninst*|*kaldir*) continue ;; esac
+        case "$n" in *kiyamet*|*oncul*|*launcher*) found+=("$f") ;; esac
+    done < <(find "$WINEPREFIX_DIR/drive_c/ProgramData/Microsoft/Windows/Start Menu" \
+                  "$WINEPREFIX_DIR/drive_c/users" -iname '*.lnk' -print0 2>/dev/null)
+
+    if [ ${#found[@]} -eq 0 ]; then
+        warn "Launcher kısayolu bulunamadı. Ayar dosyasında LAUNCHER_EXE'yi elle belirtin ($KIYAMET_CONF)."
+        return 1
+    fi
+    local choice="${found[0]}"
+    if [ ${#found[@]} -gt 1 ] && [ "$1" = "save" ]; then
+        echo "Birden fazla kısayol bulundu:"
+        local i; for i in "${!found[@]}"; do echo "  $((i+1))) ${found[$i]#"$WINEPREFIX_DIR"/drive_c/}"; done
+        read -r -p "Launcher hangisi? [1] " i
+        [[ "$i" =~ ^[0-9]+$ ]] && [ "$i" -ge 1 ] && [ "$i" -le ${#found[@]} ] && choice="${found[$((i-1))]}"
+    fi
+    if [ "$1" = "save" ]; then
+        echo "$choice" > "$saved"
+        msg "Launcher kaydedildi: ${choice#"$WINEPREFIX_DIR"/drive_c/}"
+        msg "Oynamak için: kiyamet"
+    fi
+    echo "$choice"
+}
+
+cmd_play() {
+    check_wine
+    local launcher
+    launcher="$(find_launcher | tail -n 1)" || die "Önce kurulum yapın: kiyamet setup ~/storage/downloads/<kurulum dosyası>"
+    [ -n "$launcher" ] || die "Önce kurulum yapın: kiyamet setup ~/storage/downloads/<kurulum dosyası>"
+    start_services
+    ensure_prefix
+    msg "Başlatılıyor: $launcher"
+    trap stop_all EXIT
+    if [[ "$launcher" == /* ]]; then wine_run_file "$launcher"; else wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" "$launcher"; fi
+    ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -w )
+}
+
+cmd_test_gl() {
+    start_x11; start_virgl
+    setup_wine_env
+    msg "glxinfo (yerel arm64, Box64'süz) çalışıyor…"
+    if command -v glxinfo >/dev/null 2>&1; then
+        glxinfo -B || warn "glxinfo başarısız oldu."
+    else
+        warn "glxinfo yok (mesa-demos-glibc kurulu değil)."
+    fi
+}
+
+cmd_test_wine() {
+    check_wine
+    start_services
+    setup_wine_env
+    msg "box64 sürümü:"; box64 --version
+    msg "Wine sürümü:"; box64 "$WINE_DIR/bin/wine" --version
+    ensure_prefix
+    msg "Wine komut satırı testi:"
+    wine_cmd cmd /c echo Merhaba Wine - Turkce: s g i o u c S G I O U C
+    msg "winecfg penceresi açılıyor (Termux:X11'e geçin, kapatınca test biter)…"
+    wine_cmd winecfg
+    echo "winecfg çıkış kodu: $?"
+}
+
+cmd_doctor() {
+    echo "--- Paketler ---"
+    local p
+    for p in glibc-runner box64-glibc mesa-glibc mesa-demos-glibc libx11-glibc freetype-glibc libpulse-glibc \
+             termux-x11-nightly virglrenderer-android pulseaudio; do
+        if dpkg -s "$p" >/dev/null 2>&1; then echo "  [tamam] $p $(dpkg-query -W -f='${Version}' "$p")"
+        else echo "  [YOK]   $p"; fi
+    done
+    echo "--- Dosyalar ---"
+    [ -x "$WINE_DIR/bin/wine" ] && echo "  [tamam] Wine: $WINE_DIR" || echo "  [YOK]   Wine: $WINE_DIR"
+    [ -f "$WINEPREFIX_DIR/system.reg" ] && echo "  [tamam] Prefix: $WINEPREFIX_DIR" || echo "  [YOK]   Prefix: $WINEPREFIX_DIR"
+    [ -x "$KIYAMET_HOME/bin/winetricks" ] && echo "  [tamam] winetricks" || echo "  [YOK]   winetricks"
+    [ -d "$HOME/storage/downloads" ] && echo "  [tamam] Depolama izni (~/storage/downloads)" || echo "  [YOK]   Depolama izni: termux-setup-storage çalıştırın"
+    echo "  Launcher: $(find_launcher 2>/dev/null | tail -n 1)"
+    echo "--- Box64 ---"
+    ( unset LD_PRELOAD; "$GLIBC_PREFIX/bin/box64" --version 2>&1 | head -n 2 )
+    echo "--- Ayar dosyası: $KIYAMET_CONF ---"
+}
+
+cmd_logs() {
+    local outdir="$HOME"
+    [ -d "$HOME/storage/downloads" ] && outdir="$HOME/storage/downloads/KiyametLoglari"
+    mkdir -p "$outdir"
+    local zipf; zipf="$outdir/kiyamet-loglari-$(date +%Y%m%d-%H%M%S).zip"
+    ( cd "$LOG_DIR" && zip -q -r "$zipf" . ) || die "Loglar zip'lenemedi."
+    msg "Loglar hazır: $zipf"
+    [ "$outdir" = "$HOME" ] || msg "Telefonda: İndirilenler/KiyametLoglari klasörü"
+}
+
+# --- Giriş -------------------------------------------------------------------
+require_termux
+load_config
+cmd="${1:-play}"; shift 2>/dev/null
+case "$cmd" in
+    -h|--help|help) usage ;;
+    config) echo "$KIYAMET_CONF" ;;
+    update) cd "$KIYAMET_SRC" && git pull --ff-only && bash ./install.sh ;;
+    logs)   cmd_logs ;;
+    stop)   start_log stop; stop_all ;;
+    inspect)    start_log inspect;    cmd_inspect "$@" ;;
+    doctor)     start_log doctor;     cmd_doctor ;;
+    setup)      start_log setup;      cmd_setup "$@" ;;
+    run)        start_log run;        check_wine; start_services; ensure_prefix; wine_run_file "$@" ;;
+    winecfg)    start_log winecfg;    check_wine; start_x11; wine_cmd winecfg ;;
+    prefix-init) start_log prefix-init; cmd_prefix_init ;;
+    test-gl)    start_log test-gl;    cmd_test_gl ;;
+    test-wine)  start_log test-wine;  cmd_test_wine ;;
+    play)       start_log play;       cmd_play ;;
+    *) usage; exit 1 ;;
+esac

@@ -1,22 +1,70 @@
-# Kıyametin Öncüleri – Android Başlatıcısı (resmi olmayan)
+# Kıyametin Öncüleri – Android (Termux) Başlatıcısı
 
-Windows'a özel MMORPG **Kıyametin Öncüleri**'ni Android tabletlerde
-(hedef: Samsung Galaxy Tab S10 FE, Mali-G68) tek dokunuşla çalıştırmak için
-[Winlator](https://github.com/brunodev85/winlator) tabanlı bir başlatıcı.
-Oyunun geliştiricileriyle bağlantılı değildir. **APK içinde oyun dosyası yoktur**;
-resmi launcher yalnızca kullanıcının onayıyla resmi siteden indirilir.
+> **Resmi değildir.** Bu proje Kıyametin Öncüleri oyun ekibiyle bağlantılı değildir.
+> Depoda oyun dosyası, launcher ya da Microsoft bileşeni **yoktur**; hepsi kurulum
+> sırasında kendi resmi kaynaklarından, sizin onayınızla indirilir.
 
-## Tablete kurulum
-1. Bu depodaki **Releases → "Son sürüm"** sayfasını tabletin tarayıcısında açın.
-2. `KiyametinOnculeri.apk` dosyasını indirin, açın, "bilinmeyen kaynaklardan
-   yüklemeye" izin verin ve kurun.
-3. Yeni sürümler aynı imzayla derlendiği için üstüne kurulabilir; oyun verileri silinmez.
+Windows'a özel MMORPG **Kıyametin Öncüleri**'ni Android tabletlerde Termux üzerinden
+çalıştırmak için kurulum betiği ve `kiyamet` komutu.
 
-## Depo yapısı
-| Klasör | İçerik |
+**Mimari:** Termux + Termux:X11 + glibc (Termux glibc-repo) + Box64 + Wine (WoW64) +
+WineD3D → VirGL. Ses için PulseAudio kullanılır.
+
+**Hedef cihaz:** Samsung Galaxy Tab S10 FE (Exynos 1380, Mali-G68, Android 14+). Diğer
+arm64 cihazlarda da çalışabilir.
+
+## Gereksinimler
+- **Termux:** F-Droid ya da [GitHub](https://github.com/termux/termux-app/releases) sürümü.
+  Play Store sürümü eskidir, kullanmayın.
+- **Termux:X11:** [GitHub releases](https://github.com/termux/termux-x11/releases) sayfasından
+  `app-arm64-v8a-debug.apk`.
+- En az **6 GB** boş alan. Wine, prefix, WebView2 ve oyun bu alanı kullanır.
+- İsteğe bağlı: Bluetooth klavye ve fare.
+
+## Kurulum
+Termux'u açıp şunu yazın:
+```bash
+curl -fsSL https://raw.githubusercontent.com/muptezelkoala/kiyametandroid/main/install.sh | bash
+```
+Ya da:
+```bash
+pkg install -y git && git clone https://github.com/muptezelkoala/kiyametandroid && cd kiyametandroid && bash install.sh
+```
+Kurulum sırasında depolama izni istenir. İzin verin; İndirilenler klasörüne
+`~/storage/downloads` üzerinden erişilecek.
+
+## Kullanım
+| Komut | Ne yapar |
 |---|---|
-| `android/` | Android uygulaması (Winlator uygulamasının değiştirilmiş hâli, LGPL-2.1) |
-| `upstream-src/` | APK'daki derlenmiş bileşenlerin kaynakları/yamaları: Vortek, Gladio, glibc yamaları, android_alsa |
-| `.github/workflows/build-apk.yml` | Her push'ta APK'yı derleyen GitHub Actions iş akışı |
+| `kiyamet doctor` | Kurulumu kontrol eder |
+| `kiyamet test-gl` | X11 + VirGL grafik testi (`glxinfo`) |
+| `kiyamet test-wine` | Wine testi (sürüm + `winecfg` penceresi) |
+| `kiyamet inspect <dosya>` | Kurulum dosyasını inceler; hiçbir şeyi değiştirmez |
+| `kiyamet setup <dosya>` | Resmi kurulum dosyasını onayınızla Wine'da çalıştırır |
+| `kiyamet` | Launcher'ı açar (oyna) |
+| `kiyamet logs` | Logları zip'leyip `İndirilenler/KiyametLoglari` klasörüne koyar |
+| `kiyamet stop` | Wine, X11, VirGL ve sesi kapatır |
 
-Lisanslar: `LICENSE` (LGPL-2.1) ve `THIRD_PARTY_NOTICES`. Geliştirme notları: `KIYAMET_NOTES.md`.
+Ayarlar `~/.config/kiyamet/kiyamet.conf` dosyasında: çözünürlük, FPS limiti, grafik yolu,
+Box64 ön ayarı (`guvenli` / `dengeli` / `hizli`), ses ve Türkçe yerel ayar. Bu dosyadaki
+her komut kendi logunu `~/kiyamet-logs/` altına yazar.
+
+## Dokunmatik, klavye ve fare
+Termux:X11'in kendi girdi iletimi kullanılır. Termux:X11 → **Preferences** bölümünde:
+- **Touchscreen input mode:** *Direct touch*. Dokunmak sol tık, uzun basmak sağ tıktır.
+- **Capture external pointer devices when possible:** açık (Bluetooth fare için).
+- **Prefer scancodes when possible:** açık (Bluetooth klavyede harf sorunları için).
+- **Show additional keyboard:** açık. Ekranda Esc, Tab ve F tuşları satırı görünür.
+
+## Bilinen sorunlar
+- **WebView2:** Launcher Microsoft Edge WebView2 istiyor; WebView2'nin kurulumu Wine altında
+  takılıyor. Çözüm adımları sırayla deneniyor, henüz sonuç yok.
+- **FPS limiti:** WineD3D/VirGL yolunda henüz uygulanmıyor, yalnızca DXVK'da çalışıyor.
+- **Mali için Vulkan/DXVK:** Mali'nin Vulkan sürücüsüne glibc ortamından erişim henüz yok.
+  Bu yüzden varsayılan yol VirGL.
+- **Koruma yazılımları:** Oyunun hile koruması, imza ya da sunucu doğrulaması Wine altında
+  çalışmazsa bunlar **atlatılmaz**; sorun raporlanır.
+
+## Lisans
+Betikler MIT lisanslıdır (`LICENSE`). İndirilen bileşenler kendi lisanslarına tabidir
+(`THIRD_PARTY_NOTICES`). Önceki Winlator tabanlı deneme `winlator-arsiv` dalında duruyor.

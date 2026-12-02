@@ -1,0 +1,101 @@
+# shellcheck shell=bash
+# Kıyametin Öncüleri – ortak fonksiyonlar (install.sh ve kiyamet tarafından kullanılır)
+
+KIYAMET_HOME="${KIYAMET_HOME:-$HOME/.kiyamet}"
+KIYAMET_CONF="${KIYAMET_CONF:-$HOME/.config/kiyamet/kiyamet.conf}"
+GLIBC_PREFIX="$PREFIX/glibc"
+WINE_BUILDS_URL="https://github.com/Kron4ek/Wine-Builds/releases/download"
+
+msg()  { printf '\033[1;36m[kiyamet]\033[0m %s\n' "$*"; }
+warn() { printf '\033[1;33m[uyarı]\033[0m %s\n' "$*" >&2; }
+die()  { printf '\033[1;31m[hata]\033[0m %s\n' "$*" >&2; exit 1; }
+
+require_termux() {
+    [ -n "$PREFIX" ] && [ -d "$PREFIX" ] && [[ "$PREFIX" == *com.termux* ]] \
+        || die "Bu betik yalnızca Termux içinde çalışır (F-Droid veya GitHub sürümü)."
+    [ "$(uname -m)" = "aarch64" ] || die "Yalnızca arm64 (aarch64) cihazlar desteklenir. Bu cihaz: $(uname -m)"
+}
+
+load_config() {
+    # Varsayılanlar (config dosyası yoksa ya da eksikse)
+    WINE_VERSION="10.0"; WINEPREFIX_DIR="$KIYAMET_HOME/prefix"; WINE_LOG_LEVEL="err"
+    LAUNCHER_EXE=""; RESOLUTION="1280x720"; FPS_LIMIT="60"; GRAPHICS="virgl"
+    VIRGL_GL_VERSION="4.0"; VIRGL_GLSL_VERSION="400"; BOX64_PRESET="dengeli"; BOX64_LOG_LEVEL="1"
+    AUDIO="1"; WINE_LOCALE="tr_TR.UTF-8"; LOG_DIR="$HOME/kiyamet-logs"; LOG_KEEP="30"; EXTRA_ENV=""
+    # shellcheck source=/dev/null
+    [ -f "$KIYAMET_CONF" ] && . "$KIYAMET_CONF"
+    WINE_DIR="$KIYAMET_HOME/wine/wine-$WINE_VERSION-amd64-wow64"
+}
+
+# --- Loglama --------------------------------------------------------------
+# start_log <ad> : bu komutun tüm çıktısını hem ekrana hem log dosyasına yazar.
+start_log() {
+    mkdir -p "$LOG_DIR"
+    LOG_FILE="$LOG_DIR/$(date +%Y%m%d-%H%M%S)-$1.log"
+    # Eski logları temizle
+    # shellcheck disable=SC2012
+    ls -1t "$LOG_DIR"/*.log 2>/dev/null | tail -n +"$((LOG_KEEP + 1))" | xargs -r rm -f
+    exec > >(tee -a "$LOG_FILE") 2>&1
+    echo "=== kiyamet $1 – $(date '+%Y-%m-%d %H:%M:%S') ==="
+    echo "Cihaz: $(getprop ro.product.manufacturer 2>/dev/null) $(getprop ro.product.model 2>/dev/null)," \
+         "Android $(getprop ro.build.version.release 2>/dev/null), SoC: $(getprop ro.soc.model 2>/dev/null)," \
+         "GPU: $(getprop ro.hardware.egl 2>/dev/null)"
+    echo "Termux: ${TERMUX_VERSION:-?}  Çekirdek: $(uname -r)"
+    echo "Ayarlar: WINE=$WINE_VERSION GRAPHICS=$GRAPHICS BOX64_PRESET=$BOX64_PRESET RES=$RESOLUTION AUDIO=$AUDIO"
+}
+
+# --- Box64 ön ayarları ------------------------------------------------------
+box64_preset_env() {
+    case "$BOX64_PRESET" in
+        guvenli)
+            export BOX64_DYNAREC_SAFEFLAGS=2 BOX64_DYNAREC_FASTNAN=0 BOX64_DYNAREC_FASTROUND=0 \
+                   BOX64_DYNAREC_X87DOUBLE=1 BOX64_DYNAREC_BIGBLOCK=0 BOX64_DYNAREC_STRONGMEM=2 \
+                   BOX64_DYNAREC_CALLRET=0 BOX64_DYNAREC_WAIT=1 ;;
+        hizli)
+            export BOX64_DYNAREC_SAFEFLAGS=1 BOX64_DYNAREC_FASTNAN=1 BOX64_DYNAREC_FASTROUND=1 \
+                   BOX64_DYNAREC_X87DOUBLE=0 BOX64_DYNAREC_BIGBLOCK=3 BOX64_DYNAREC_STRONGMEM=0 \
+                   BOX64_DYNAREC_FORWARD=512 BOX64_DYNAREC_CALLRET=1 BOX64_DYNAREC_WAIT=0 ;;
+        *)  # dengeli
+            export BOX64_DYNAREC_SAFEFLAGS=1 BOX64_DYNAREC_FASTNAN=1 BOX64_DYNAREC_FASTROUND=0 \
+                   BOX64_DYNAREC_X87DOUBLE=1 BOX64_DYNAREC_BIGBLOCK=1 BOX64_DYNAREC_STRONGMEM=1 \
+                   BOX64_DYNAREC_CALLRET=0 BOX64_DYNAREC_WAIT=1 ;;
+    esac
+    export BOX64_DYNAREC=1 BOX64_MMAP32=1 BOX64_LOG="$BOX64_LOG_LEVEL" BOX64_SHOWSEGV=1
+    [ "$BOX64_LOG_LEVEL" = "0" ] && export BOX64_NOBANNER=1
+}
+
+# --- Wine'ı çalıştırmak için ortam ------------------------------------------
+setup_wine_env() {
+    # termux-exec (bionic) glibc programlarını bozar
+    unset LD_PRELOAD
+    export PATH="$KIYAMET_HOME/bin:$GLIBC_PREFIX/bin:$PATH"
+    export LD_LIBRARY_PATH="$GLIBC_PREFIX/lib"
+    export WINEPREFIX="$WINEPREFIX_DIR"
+    export WINE="$KIYAMET_HOME/bin/wine" WINESERVER="$KIYAMET_HOME/bin/wineserver"
+    export WINE_CA_CERT_PATH="$GLIBC_PREFIX/etc/ssl/certs"
+    export DISPLAY="${DISPLAY:-:0}"
+    export LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE"
+    export WINEESYNC=0 WINEFSYNC=0
+    case "$WINE_LOG_LEVEL" in
+        off)  export WINEDEBUG=-all ;;
+        warn) export WINEDEBUG=fixme-all,warn+all ;;
+        *)    export WINEDEBUG=fixme-all ;;
+    esac
+    export BOX64_LD_LIBRARY_PATH="$WINE_DIR/lib/wine/x86_64-unix:$GLIBC_PREFIX/lib/box64-x86_64-linux-gnu"
+    export BOX64_PATH="$WINE_DIR/bin"
+    box64_preset_env
+
+    case "$GRAPHICS" in
+        virgl)
+            export GALLIUM_DRIVER=virpipe MESA_GL_VERSION_OVERRIDE="$VIRGL_GL_VERSION" \
+                   MESA_GLSL_VERSION_OVERRIDE="$VIRGL_GLSL_VERSION" MESA_NO_ERROR=1 ;;
+        llvmpipe)
+            export GALLIUM_DRIVER=llvmpipe ;;
+        zink)
+            export GALLIUM_DRIVER=zink MESA_LOADER_DRIVER_OVERRIDE=zink ;;
+    esac
+    if [ "${FPS_LIMIT:-0}" != "0" ]; then export DXVK_FRAME_RATE="$FPS_LIMIT"; fi
+    if [ "$AUDIO" = "1" ]; then export PULSE_SERVER=tcp:127.0.0.1:4713; fi
+    local kv
+    for kv in $EXTRA_ENV; do export "${kv?}"; done
+}
