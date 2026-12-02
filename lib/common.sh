@@ -69,7 +69,7 @@ box64_preset_env() {
 }
 
 # glibc programını (box64, glxinfo…) Wine yerel ayarıyla çalıştırır.
-glibc_run() { env LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE" "$@"; }
+glibc_run() { env LOCPATH="$GLIBC_PREFIX/lib/locale" LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE" "$@"; }
 
 # --- Wine'ı çalıştırmak için ortam ------------------------------------------
 # ÖNEMLİ: Bu fonksiyonu yalnızca bir alt kabukta "( setup_wine_env; ... )" çağırın.

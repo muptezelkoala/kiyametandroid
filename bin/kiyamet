@@ -152,14 +152,17 @@ cmd_prefix_init() {
 
 ensure_locale() {
     local name="${WINE_LOCALE%%.*}"   # tr_TR
-    local d
-    for d in "$GLIBC_PREFIX/lib/locale/${name}.utf8" "$GLIBC_PREFIX/lib/locale/${name}.UTF-8"; do
-        if [ -d "$d" ]; then msg "Yerel ayar mevcut: $WINE_LOCALE"; return 0; fi
-    done
+    local target="$GLIBC_PREFIX/lib/locale/$WINE_LOCALE"
+    if [ -f "$target/LC_CTYPE" ]; then msg "Yerel ayar mevcut: $WINE_LOCALE"; return 0; fi
+    # Android uygulamalara sabit bağlantı (hard link) izni vermediği için locale-archive
+    # oluşturulamıyor ("Permission denied"). Arşivsiz, klasör olarak derlenir; glibc_run
+    # LOCPATH ile bu klasörü gösterir. (Tabletteki glibc 2.44 ile QEMU altında doğrulandı.)
     if [ -x "$GLIBC_PREFIX/bin/localedef" ]; then
-        ( unset LD_PRELOAD; mkdir -p "$GLIBC_PREFIX/lib/locale";
-          I18NPATH="$GLIBC_PREFIX/share/i18n" "$GLIBC_PREFIX/bin/localedef" -i "$name" -f UTF-8 "$WINE_LOCALE" ) \
-            && msg "Yerel ayar oluşturuldu: $WINE_LOCALE" && return 0
+        mkdir -p "$GLIBC_PREFIX/lib/locale"
+        if env -u LD_PRELOAD I18NPATH="$GLIBC_PREFIX/share/i18n" "$GLIBC_PREFIX/bin/localedef" \
+               --no-archive --no-hard-links -i "$name" -f UTF-8 "$target"; then
+            msg "Yerel ayar oluşturuldu: $WINE_LOCALE"; return 0
+        fi
     fi
     warn "$WINE_LOCALE oluşturulamadı; Türkçe karakterler bozuk görünebilir (log: $LOG_FILE)."
 }
@@ -242,11 +245,23 @@ cmd_test_gl() {
     start_x11; start_virgl
     local glx="$GLIBC_PREFIX/bin/glxinfo"
     [ -x "$glx" ] || { warn "glxinfo yok (mesa-demos-glibc kurulu değil)."; return 1; }
-    msg "glxinfo (yerel arm64, Box64'süz) – varsayılan ayarlar:"
-    local out
+    # glxinfo, Mesa'nın virpipe (VirGL) istemcisiyle gizli penceresinde "X_GetImage BadMatch"
+    # veriyor; bu gerçek uygulamaları etkilemiyor. Asıl test görünür pencereli glxgears.
+    local gears="$GLIBC_PREFIX/bin/glxgears" out
+    if [ -x "$gears" ]; then
+        msg "glxgears -info (12 sn, görünür pencere; Termux:X11'de dişliler dönmeli):"
+        out="$( ( setup_wine_env; export vblank_mode=0; timeout 12 env -u LD_PRELOAD \
+                  LOCPATH="$GLIBC_PREFIX/lib/locale" "$gears" -info ) 2>&1 )"
+        echo "$out" | grep -v '^GL_EXTENSIONS' | head -n 20
+        if grep -q "GL_RENDERER" <<<"$out" && grep -q "frames in" <<<"$out"; then
+            msg "Grafik testi BAŞARILI: $(grep -m1 GL_RENDERER <<<"$out")"
+            return 0
+        fi
+        warn "glxgears başarısız."
+    fi
+    msg "glxinfo -B (bilgi amaçlı):"
     out="$( ( setup_wine_env; glibc_run "$glx" -B ) 2>&1 )"
     echo "$out"
-    # glxinfo hata verdiğinde de 0 dönebiliyor: başarıyı çıktıdan anla.
     if grep -q "OpenGL renderer" <<<"$out"; then msg "Grafik testi BAŞARILI."; return 0; fi
 
     # Başarısızsa: sorunun X sunucusunda mı, glibc Mesa'da mı olduğunu ayırmak için tanı.
