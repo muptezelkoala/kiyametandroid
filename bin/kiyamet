@@ -128,7 +128,12 @@ cmd_prefix_init() {
     start_x11
     msg "Wine prefix hazırlanıyor: $WINEPREFIX_DIR (birkaç dakika sürebilir)"
     mkdir -p "$WINEPREFIX_DIR"
-    wine_cmd wineboot -i || die "wineboot başarısız oldu (log: $LOG_FILE)"
+    if ! wine_cmd wineboot -i; then
+        warn "wineboot başarısız. Tanı için Box64 ayrıntılı log ile bir kez daha deneniyor…"
+        ( setup_wine_env; export BOX64_LOG=2 BOX64_SHOWBT=1
+          glibc_run "$BOX64" "$WINE_DIR/bin/wine" wineboot -i 2>&1 | tail -n 250 )
+        die "wineboot başarısız oldu (log: $LOG_FILE)"
+    fi
     msg "Windows sürümü: Windows 10"
     wine_cmd reg add 'HKCU\Software\Wine' /v Version /t REG_SZ /d win10 /f
     msg "Türkçe yerel ayar kontrol ediliyor ($WINE_LOCALE)…"
@@ -237,7 +242,11 @@ cmd_test_gl() {
     local glx="$GLIBC_PREFIX/bin/glxinfo"
     [ -x "$glx" ] || { warn "glxinfo yok (mesa-demos-glibc kurulu değil)."; return 1; }
     msg "glxinfo (yerel arm64, Box64'süz) – varsayılan ayarlar:"
-    if ( setup_wine_env; glibc_run "$glx" -B ); then return 0; fi
+    local out
+    out="$( ( setup_wine_env; glibc_run "$glx" -B ) 2>&1 )"
+    echo "$out"
+    # glxinfo hata verdiğinde de 0 dönebiliyor: başarıyı çıktıdan anla.
+    if grep -q "OpenGL renderer" <<<"$out"; then msg "Grafik testi BAŞARILI."; return 0; fi
 
     # Başarısızsa: hangi ayarın sorunlu olduğunu ayırmak için varyantları dene (yalnızca tanı).
     warn "Varsayılan ayarlar başarısız; tanı varyantları deneniyor…"

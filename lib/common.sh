@@ -88,6 +88,10 @@ setup_wine_env() {
     # LANG/LC_ALL burada export EDİLMEZ: Termux'un (bionic) bash'i tr_TR'yi tanımadığı için
     # uyarı basar. Yerel ayar yalnızca glibc programlarına glibc_run ile verilir.
     export WINEESYNC=0 WINEFSYNC=0
+    # Wine'ın kendini "wine-preloader" ile yeniden başlatmasını (execv) kapat.
+    # Box64 0.4.4 (glibc) bu execv'de "buffer overflow detected" ile çöküyor (tablet logu,
+    # 2026-12-02); preloader'ın yaptığı bellek ayırmayı Box64 zaten kendisi yapıyor.
+    export WINELOADERNOEXEC=1
     case "$WINE_LOG_LEVEL" in
         off)  export WINEDEBUG=-all ;;
         warn) export WINEDEBUG=fixme-all,warn+all ;;
