@@ -278,7 +278,16 @@ find_launcher() {
                   "$WINEPREFIX_DIR/drive_c/users" -iname '*.lnk' -print0 2>/dev/null)
 
     if [ ${#found[@]} -eq 0 ]; then
-        warn "Launcher kısayolu bulunamadı. Ayar dosyasında LAUNCHER_EXE'yi elle belirtin ($KIYAMET_CONF)."
+        # Kısayol yoksa (ör. kurulum kısayolu oluşturamadan kapandıysa) exe'nin kendisini ara.
+        # Tablet logu: C:\users\<kullanıcı>\AppData\Local\Kiyamet Launcher\kiyamet-launcher.exe
+        while IFS= read -r -d '' f; do
+            case "${f,,}" in *uninst*|*/kiyametkurulum/*) continue ;; esac
+            found+=("$f")
+        done < <(find "$WINEPREFIX_DIR/drive_c/users" "$WINEPREFIX_DIR/drive_c/Program Files" \
+                      "$WINEPREFIX_DIR/drive_c/Program Files (x86)" -maxdepth 6 -iname 'kiyamet-launcher.exe' -print0 2>/dev/null)
+    fi
+    if [ ${#found[@]} -eq 0 ]; then
+        warn "Launcher bulunamadı. Ayar dosyasında LAUNCHER_EXE'yi elle belirtin ($KIYAMET_CONF)."
         return 1
     fi
     local choice="${found[0]}"
