@@ -229,6 +229,34 @@ find_launcher() {
     echo "$choice"
 }
 
+# Bellek izleme: Android belleği tükenince Termux'u (ve başka uygulamaları) uyarısız kapatır.
+# Her 5 sn'de boş bellek ve Wine/Box64 süreçlerinin toplam RSS'i diske yazılır (anında flush),
+# böylece çökme sonrası son satırlar nedeni gösterir.
+start_memwatch() {
+    MEM_LOG="$LOG_DIR/$(date +%Y%m%d-%H%M%S)-bellek.log"
+    (
+        echo "zaman | boş bellek (MB) | toplam (MB) | wine/box64 süreç sayısı | wine/box64 RSS (MB) | en büyük 3 süreç"
+        while sleep 5; do
+            local avail total n rss top
+            avail=$(awk '/^MemAvailable:/{print int($2/1024)}' /proc/meminfo 2>/dev/null)
+            total=$(awk '/^MemTotal:/{print int($2/1024)}' /proc/meminfo 2>/dev/null)
+            n=0; rss=0; top=""
+            local pid name kb
+            for pid in $(pgrep -f 'box64|wine' 2>/dev/null); do
+                kb=$(awk '/^VmRSS:/{print $2}' "/proc/$pid/status" 2>/dev/null) || continue
+                [ -n "$kb" ] || continue
+                name=$(tr '\0' ' ' < "/proc/$pid/cmdline" 2>/dev/null | grep -o '[^\\/ ]*\.exe' | head -n 1)
+                n=$((n+1)); rss=$((rss+kb)); top+="$((kb/1024))MB:${name:-?}"$'\n'
+            done
+            top=$(printf '%s' "$top" | sort -t: -k1 -rn | head -n 3 | paste -sd' ')
+            echo "$(date +%H:%M:%S) | $avail | $total | $n | $((rss/1024)) | $top"
+        done
+    ) >>"$MEM_LOG" 2>&1 &
+    MEM_PID=$!
+    msg "Bellek izleme: $MEM_LOG"
+}
+stop_memwatch() { [ -n "${MEM_PID:-}" ] && kill "$MEM_PID" 2>/dev/null; MEM_PID=""; }
+
 cmd_play() {
     check_wine
     local launcher
@@ -237,7 +265,8 @@ cmd_play() {
     start_services
     ensure_prefix
     msg "Başlatılıyor: $launcher"
-    trap stop_all EXIT
+    start_memwatch
+    trap 'stop_memwatch; stop_all' EXIT
     if [[ "$launcher" == /* ]]; then wine_run_file "$launcher"; else wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" "$launcher"; fi
     ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -w )
 }
