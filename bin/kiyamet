@@ -32,24 +32,25 @@ EOF
 # --- Servisler ------------------------------------------------------------
 X11_SOCKET="$PREFIX/tmp/.X11-unix/X0"
 
-X11_PATTERN='com.termux.x11.CmdEntryPoint|termux-x11 :0'
-x11_running() { pgrep -f "$X11_PATTERN" >/dev/null 2>&1; }
+X11_PATTERN='CmdEntryPoint|termux-x11'
+# Süreç adına güvenmek yerine X soketine gerçekten bağlanmayı dener.
+x11_alive() {
+    [ -S "$X11_SOCKET" ] && python3 -c 'import socket,sys
+s=socket.socket(socket.AF_UNIX); s.settimeout(2); s.connect(sys.argv[1])' "$X11_SOCKET" 2>/dev/null
+}
 
 start_x11() {
-    if x11_running && [ -S "$X11_SOCKET" ]; then
+    if x11_alive; then
         msg "Termux:X11 zaten çalışıyor."
     else
-        if x11_running; then
-            # Soketi kaybolmuş ama hâlâ çalışan eski sunucu: yenisi "already running" der.
-            warn "Yarım kalmış eski X sunucusu kapatılıyor…"
-            pkill -f "$X11_PATTERN" 2>/dev/null; sleep 1
-        fi
+        # Yanıt vermeyen/yarım kalmış eski sunucu varsa kapat (yoksa yenisi "already running" der).
+        pkill -f "$X11_PATTERN" 2>/dev/null && { warn "Eski X sunucusu kapatıldı."; sleep 1; }
         msg "Termux:X11 başlatılıyor…"
         rm -f "$X11_SOCKET" "$PREFIX/tmp/.X0-lock"
         termux-x11 :0 -ac >>"$LOG_DIR/termux-x11.log" 2>&1 &
         local i
-        for i in $(seq 1 40); do [ -S "$X11_SOCKET" ] && break; sleep 0.5; done
-        if [ ! -S "$X11_SOCKET" ]; then
+        for i in $(seq 1 40); do x11_alive && break; sleep 0.5; done
+        if ! x11_alive; then
             echo "--- termux-x11.log (son satırlar) ---"; tail -n 15 "$LOG_DIR/termux-x11.log" 2>/dev/null
             die "Termux:X11 başlamadı (yukarıdaki satırlara bakın)."
         fi
@@ -83,7 +84,7 @@ start_services() { start_x11; start_virgl; start_audio; }
 stop_all() {
     msg "Kapatılıyor…"
     if [ -x "$WINE_DIR/bin/wineserver" ]; then
-        ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -k ) >/dev/null 2>&1
+        ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -k ) >/dev/null 2>&1
     fi
     pkill -f virgl_test_server 2>/dev/null
     pulseaudio --kill 2>/dev/null
@@ -99,7 +100,7 @@ check_wine() {
 }
 
 # Alt kabukta çalışır: Wine ortamı ana betiğe sızmaz.
-wine_cmd() { ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wine" "$@" ); }
+wine_cmd() { ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wine" "$@" ); }
 
 # Sanal masaüstünde (ya da RESOLUTION=off ise doğrudan) bir dosyayı çalıştırır ve bitmesini bekler.
 wine_run_file() {
@@ -139,7 +140,7 @@ cmd_prefix_init() {
         warn "winetricks yok; corefonts atlandı."
     fi
     wine_cmd wineboot -u
-    ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -w )
+    ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -w )
     msg "Prefix hazır."
 }
 
@@ -179,7 +180,7 @@ cmd_setup() {
     ensure_prefix
     msg "Kurulum sihirbazı açılıyor. Termux:X11 ekranında adımları tamamlayın."
     wine_run_file "$file"   # .exe ve .msi için "start /unix" doğru programı seçer
-    ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -w )
+    ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -w )
     find_launcher save
 }
 
@@ -228,24 +229,35 @@ cmd_play() {
     msg "Başlatılıyor: $launcher"
     trap stop_all EXIT
     if [[ "$launcher" == /* ]]; then wine_run_file "$launcher"; else wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" "$launcher"; fi
-    ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -w )
+    ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -w )
 }
 
 cmd_test_gl() {
     start_x11; start_virgl
-    msg "glxinfo (yerel arm64, Box64'süz) çalışıyor…"
-    if [ -x "$GLIBC_PREFIX/bin/glxinfo" ]; then
-        ( setup_wine_env; "$GLIBC_PREFIX/bin/glxinfo" -B ) || warn "glxinfo başarısız oldu."
-    else
-        warn "glxinfo yok (mesa-demos-glibc kurulu değil)."
-    fi
+    local glx="$GLIBC_PREFIX/bin/glxinfo"
+    [ -x "$glx" ] || { warn "glxinfo yok (mesa-demos-glibc kurulu değil)."; return 1; }
+    msg "glxinfo (yerel arm64, Box64'süz) – varsayılan ayarlar:"
+    if ( setup_wine_env; glibc_run "$glx" -B ); then return 0; fi
+
+    # Başarısızsa: hangi ayarın sorunlu olduğunu ayırmak için varyantları dene (yalnızca tanı).
+    warn "Varsayılan ayarlar başarısız; tanı varyantları deneniyor…"
+    local v
+    for v in "GALLIUM_DRIVER=virpipe LIBGL_ALWAYS_SOFTWARE=1" \
+             "GALLIUM_DRIVER=virpipe LIBGL_DRI3_DISABLE=1" \
+             "GALLIUM_DRIVER=llvmpipe" \
+             "GALLIUM_DRIVER=llvmpipe LIBGL_ALWAYS_SOFTWARE=1 LIBGL_DRI3_DISABLE=1"; do
+        echo "--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa $v ---"
+        # shellcheck disable=SC2086
+        ( setup_wine_env; glibc_run env __GLX_VENDOR_LIBRARY_NAME=mesa $v LIBGL_DEBUG=verbose "$glx" -B 2>&1 | head -n 25 )
+    done
+    return 1
 }
 
 cmd_test_wine() {
     check_wine
     start_services
-    msg "box64 sürümü:"; ( setup_wine_env; "$BOX64" --version )
-    msg "Wine sürümü:"; ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wine" --version )
+    msg "box64 sürümü:"; ( setup_wine_env; glibc_run "$BOX64" --version )
+    msg "Wine sürümü:"; ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wine" --version )
     ensure_prefix
     msg "Wine komut satırı testi:"
     wine_cmd cmd /c echo Merhaba Wine - Turkce: s g i o u c S G I O U C
@@ -265,7 +277,7 @@ cmd_test_all() {
         check_wine
         start_services
         ensure_prefix
-        ( setup_wine_env; "$BOX64" --version; "$BOX64" "$WINE_DIR/bin/wine" --version )
+        ( setup_wine_env; glibc_run "$BOX64" --version; glibc_run "$BOX64" "$WINE_DIR/bin/wine" --version )
         wine_cmd cmd /c echo Merhaba Wine
         msg "20 saniyelik pencere testi (Termux:X11'de Not Defteri açılmalı)…"
         timeout 20 "$KIYAMET_HOME/bin/wine" notepad; echo "notepad çıkış kodu: $? (124 = süre doldu, normal)"

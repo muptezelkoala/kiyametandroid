@@ -68,6 +68,9 @@ box64_preset_env() {
     [ "$BOX64_LOG_LEVEL" = "0" ] && export BOX64_NOBANNER=1
 }
 
+# glibc programını (box64, glxinfo…) Wine yerel ayarıyla çalıştırır.
+glibc_run() { env LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE" "$@"; }
+
 # --- Wine'ı çalıştırmak için ortam ------------------------------------------
 # ÖNEMLİ: Bu fonksiyonu yalnızca bir alt kabukta "( setup_wine_env; ... )" çağırın.
 # Termux'un kendi (bionic) araçları ile glibc programları aynı ortamı paylaşamaz:
@@ -82,7 +85,8 @@ setup_wine_env() {
     export WINE="$KIYAMET_HOME/bin/wine" WINESERVER="$KIYAMET_HOME/bin/wineserver"
     export WINE_CA_CERT_PATH="$GLIBC_PREFIX/etc/ssl/certs"
     export DISPLAY="${DISPLAY:-:0}"
-    export LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE"
+    # LANG/LC_ALL burada export EDİLMEZ: Termux'un (bionic) bash'i tr_TR'yi tanımadığı için
+    # uyarı basar. Yerel ayar yalnızca glibc programlarına glibc_run ile verilir.
     export WINEESYNC=0 WINEFSYNC=0
     case "$WINE_LOG_LEVEL" in
         off)  export WINEDEBUG=-all ;;
@@ -95,10 +99,11 @@ setup_wine_env() {
 
     case "$GRAPHICS" in
         virgl)
-            export GALLIUM_DRIVER=virpipe MESA_GL_VERSION_OVERRIDE="$VIRGL_GL_VERSION" \
+            export GALLIUM_DRIVER=virpipe __GLX_VENDOR_LIBRARY_NAME=mesa \
+                   MESA_GL_VERSION_OVERRIDE="$VIRGL_GL_VERSION" \
                    MESA_GLSL_VERSION_OVERRIDE="$VIRGL_GLSL_VERSION" MESA_NO_ERROR=1 ;;
         llvmpipe)
-            export GALLIUM_DRIVER=llvmpipe ;;
+            export GALLIUM_DRIVER=llvmpipe __GLX_VENDOR_LIBRARY_NAME=mesa ;;
         zink)
             export GALLIUM_DRIVER=zink MESA_LOADER_DRIVER_OVERRIDE=zink ;;
     esac

@@ -70,7 +70,7 @@ for w in wine wine64 wineserver; do
 . "$KIYAMET_SRC/lib/common.sh"
 load_config
 setup_wine_env
-exec "\$BOX64" "\$WINE_DIR/bin/$target" "\$@"
+exec env LANG="\$WINE_LOCALE" LC_ALL="\$WINE_LOCALE" "\$BOX64" "\$WINE_DIR/bin/$target" "\$@"
 EOF
     chmod +x "$KIYAMET_HOME/bin/$w"
 done
