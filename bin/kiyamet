@@ -454,7 +454,12 @@ cmd_webview2() {
             ;;
         kur)   # 3a: Fixed Version runtime'ı prefix'e aç ve WEBVIEW2_BROWSER_EXECUTABLE_FOLDER ile göster
             local cab="$1"
-            [ -f "$cab" ] || die "CAB dosyası bulunamadı: $cab
+            if [ -z "$cab" ]; then   # verilmediyse İndirilenler'de en yenisini bul
+                cab="$(find "$HOME/storage/downloads/" -maxdepth 1 -iname 'Microsoft.WebView2.FixedVersionRuntime.*.cab' \
+                       -printf '%T@ %p\n' 2>/dev/null | sort -rn | head -n 1 | cut -d' ' -f2-)"
+                [ -n "$cab" ] && msg "Bulunan dosya: $(basename "$cab")"
+            fi
+            [ -f "$cab" ] || die "WebView2 CAB dosyası bulunamadı: ${cab:-İndirilenler klasöründe yok}
 Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/webview2/ → Fixed Version → x86"
             local base ver arch
             base="$(basename "$cab")"
