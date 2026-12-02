@@ -1,0 +1,37 @@
+=== kiyamet test-hepsi – 2026-12-02 13:53:36 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m [1/5] Kurulum kontrolü
+--- Paketler ---
+  [tamam] glibc-runner 2.0-3
+  [tamam] box64-glibc 0.4.4
+  [tamam] mesa-glibc 24.2.6
+  [tamam] mesa-demos-glibc 9.0.0
+  [tamam] libx11-glibc 1.8.11
+  [tamam] freetype-glibc 2.14.3
+  [tamam] libpulse-glibc 17.0-1
+  [tamam] termux-x11-nightly 1.03.01-6
+  [tamam] virglrenderer-android 1.3.0-3
+  [tamam] pulseaudio 17.0-5
+--- Dosyalar ---
+  [tamam] Wine: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64
+  [YOK]   Prefix: /data/data/com.termux/files/home/.kiyamet/prefix
+  [tamam] winetricks
+  [YOK]   Depolama izni: termux-setup-storage çalıştırın
+  Launcher: 
+--- Box64 ---
+Box64 arm64 v0.4.4 nogit with Dynarec built on Sep 13 2026 00:07:25
+--- Ayar dosyası: /data/data/com.termux/files/home/.config/kiyamet/kiyamet.conf ---
+[1;36m[kiyamet][0m [2/5] Grafik testi
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;36m[kiyamet][0m VirGL sunucusu başlatılıyor…
+/data/data/com.termux/files/home/.kiyamet/src/lib/common.sh: line 80: warning: setlocale: LC_ALL: cannot change locale (tr_TR.UTF-8): No such file or directory
+[1;36m[kiyamet][0m glxinfo (yerel arm64, Box64'süz) çalışıyor…
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+[1;36m[kiyamet][0m [3/5] Wine testi
+CANNOT LINK EXECUTABLE "pgrep": "/data/data/com.termux/files/usr/glibc/lib/libc.so" has bad ELF magic: 2f2a2047
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;31m[hata][0m Termux:X11 başlamadı. Termux:X11 uygulaması kurulu mu? (bkz. README)
