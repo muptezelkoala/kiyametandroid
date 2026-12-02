@@ -128,6 +128,8 @@ cmd_prefix_init() {
     start_x11
     msg "Wine prefix hazırlanıyor: $WINEPREFIX_DIR (birkaç dakika sürebilir)"
     mkdir -p "$WINEPREFIX_DIR"
+    msg "Türkçe yerel ayar kontrol ediliyor ($WINE_LOCALE)…"
+    ensure_locale
     if ! wine_cmd wineboot -i; then
         warn "wineboot başarısız. Tanı için Box64 ayrıntılı log ile bir kez daha deneniyor…"
         ( setup_wine_env; export BOX64_LOG=2 BOX64_SHOWBT=1
@@ -136,8 +138,6 @@ cmd_prefix_init() {
     fi
     msg "Windows sürümü: Windows 10"
     wine_cmd reg add 'HKCU\Software\Wine' /v Version /t REG_SZ /d win10 /f
-    msg "Türkçe yerel ayar kontrol ediliyor ($WINE_LOCALE)…"
-    ensure_locale
     if [ -x "$KIYAMET_HOME/bin/winetricks" ]; then
         msg "Microsoft çekirdek fontları (corefonts) kuruluyor…"
         ( setup_wine_env; "$KIYAMET_HOME/bin/winetricks" -q corefonts ) || warn "corefonts kurulamadı (log: $LOG_FILE)"
@@ -256,7 +256,7 @@ cmd_test_gl() {
     else echo "(xdpyinfo yok)"; fi
     echo "--- Termux'un kendi (bionic) Mesa'sı ile glxinfo ---"
     if [ -x "$PREFIX/bin/glxinfo" ]; then
-        GALLIUM_DRIVER=virpipe MESA_GL_VERSION_OVERRIDE=4.0 timeout 20 "$PREFIX/bin/glxinfo" -B 2>&1 | head -n 20
+        DISPLAY=:0 GALLIUM_DRIVER=virpipe MESA_GL_VERSION_OVERRIDE=4.0 timeout 20 "$PREFIX/bin/glxinfo" -B 2>&1 | head -n 20
     else echo "(bionic glxinfo yok)"; fi
     echo "--- glibc GLX/glvnd dosyaları ---"
     # shellcheck disable=SC2012

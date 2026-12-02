@@ -51,6 +51,16 @@ for p in $OPTIONAL_GLIBC; do
     if pkg install -y "$p" >/dev/null 2>&1; then echo "  [tamam] $p"; else warn "  $p kurulamadı (isteğe bağlı)"; fi
 done
 
+# Termux glibc deposu tutarsızlığı: mesa-glibc 24.2.6 (libLLVM) "libxml2.so.2" istiyor ama
+# libxml2-glibc 2.15 yalnızca "libxml2.so.16" sağlıyor. Bu yüzden Mesa'nın GLX kütüphanesi
+# yüklenemiyor ve her OpenGL programı "couldn't find RGB GLX visual" veriyor.
+# libxml2'yi yalnızca LLVM kullanıyor (Mesa çizim yolu kullanmıyor); uyumluluk bağlantısı yeterli.
+pkg install -y libxml2-glibc >/dev/null 2>&1 || true
+if [ ! -e "$GLIBC_PREFIX/lib/libxml2.so.2" ] && [ -e "$GLIBC_PREFIX/lib/libxml2.so.16" ]; then
+    ln -s libxml2.so.16 "$GLIBC_PREFIX/lib/libxml2.so.2"
+    msg "  libxml2.so.2 -> libxml2.so.16 uyumluluk bağlantısı eklendi (Mesa GLX için)."
+fi
+
 # --- 3. Wine (WoW64) ------------------------------------------------------------
 msg "3/6 Wine $WINE_VERSION (amd64-wow64) indiriliyor…"
 if [ ! -x "$WINE_DIR/bin/wine" ]; then
@@ -63,6 +73,9 @@ if [ ! -x "$WINE_DIR/bin/wine" ]; then
 else
     msg "  Wine zaten kurulu: $WINE_DIR"
 fi
+
+# Android'de /tmp yok: Wine'ın sunucu klasörünü prefix içine taşı (aynı uzunlukta yol yaması).
+python3 "$KIYAMET_SRC/lib/patch_wine.py" "$WINE_DIR" || die "Wine yamalanamadı (log: $LOG_FILE)."
 
 # Wine sarmalayıcıları (winetricks ve diğer araçlar "wine" komutunu bunlardan çağırır)
 for w in wine wine64 wineserver; do
