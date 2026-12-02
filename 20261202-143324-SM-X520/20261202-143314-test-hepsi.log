@@ -1,0 +1,460 @@
+=== kiyamet test-hepsi – 2026-12-02 14:33:14 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m [1/5] Kurulum kontrolü
+--- Paketler ---
+  [tamam] glibc-runner 2.0-3
+  [tamam] box64-glibc 0.4.4
+  [tamam] mesa-glibc 24.2.6
+  [tamam] mesa-demos-glibc 9.0.0
+  [tamam] libx11-glibc 1.8.11
+  [tamam] freetype-glibc 2.14.3
+  [tamam] libpulse-glibc 17.0-1
+  [tamam] termux-x11-nightly 1.03.01-6
+  [tamam] virglrenderer-android 1.3.0-3
+  [tamam] pulseaudio 17.0-5
+--- Dosyalar ---
+  [tamam] Wine: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64
+  [YOK]   Prefix: /data/data/com.termux/files/home/.kiyamet/prefix
+  [tamam] winetricks
+  [tamam] Depolama izni (~/storage/downloads)
+  Launcher: 
+--- Box64 ---
+Box64 arm64 v0.4.4 nogit with Dynarec built on Sep 13 2026 00:07:25
+--- Ayar dosyası: /data/data/com.termux/files/home/.config/kiyamet/kiyamet.conf ---
+[1;36m[kiyamet][0m [2/5] Grafik testi
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;36m[kiyamet][0m VirGL sunucusu başlatılıyor…
+[1;36m[kiyamet][0m glxinfo (yerel arm64, Box64'süz) – varsayılan ayarlar:
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+[1;33m[uyarı][0m Varsayılan ayarlar başarısız; tanı bilgisi toplanıyor…
+--- X sunucusu eklentileri (GLX var mı?) ---
+number of extensions:    23
+    BIG-REQUESTS
+    Composite
+    DAMAGE
+    DOUBLE-BUFFER
+    DRI3
+    GLX
+    Generic Event Extension
+    MIT-SCREEN-SAVER
+    MIT-SHM
+    Present
+    RANDR
+    RECORD
+    RENDER
+    SHAPE
+    SYNC
+    X-Resource
+    XC-MISC
+    XFIXES
+    XINERAMA
+    XInputExtension
+    XKEYBOARD
+    XTEST
+    XVideo
+default screen number:    0
+--- Termux'un kendi (bionic) Mesa'sı ile glxinfo ---
+Error: unable to open display 
+--- glibc GLX/glvnd dosyaları ---
+ls: cannot access '/data/data/com.termux/files/usr/glibc/lib/dri/*virpipe*': No such file or directory
+/data/data/com.termux/files/usr/glibc/lib/dri/kms_swrast_dri.so
+/data/data/com.termux/files/usr/glibc/lib/dri/swrast_dri.so
+/data/data/com.termux/files/usr/glibc/lib/libGL.so
+/data/data/com.termux/files/usr/glibc/lib/libGL.so.1
+/data/data/com.termux/files/usr/glibc/lib/libGL.so.1.7.0
+/data/data/com.termux/files/usr/glibc/lib/libGLX.so
+/data/data/com.termux/files/usr/glibc/lib/libGLX.so.0
+/data/data/com.termux/files/usr/glibc/lib/libGLX.so.0.0.0
+/data/data/com.termux/files/usr/glibc/lib/libGLX_mesa.so
+/data/data/com.termux/files/usr/glibc/lib/libGLX_mesa.so.0
+/data/data/com.termux/files/usr/glibc/lib/libGLX_mesa.so.0.0.0
+[1;33m[uyarı][0m glibc glxinfo varyantları deneniyor…
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=virpipe LIBGL_ALWAYS_SOFTWARE=1 ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=virpipe LIBGL_DRI3_DISABLE=1 ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=llvmpipe ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=llvmpipe LIBGL_ALWAYS_SOFTWARE=1 LIBGL_DRI3_DISABLE=1 ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+[1;33m[uyarı][0m Adım 2 başarısız
+[1;36m[kiyamet][0m [3/5] Wine testi
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m Ses (PulseAudio) başlatılıyor…
+[1;33m[uyarı][0m Wine prefix henüz hazır değil; şimdi hazırlanıyor.
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m Wine prefix hazırlanıyor: /data/data/com.termux/files/home/.kiyamet/prefix (birkaç dakika sürebilir)
+sh: warning: setlocale: LC_ALL: cannot change locale (tr_TR.UTF-8): No such file or directory
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE=""
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] Detected running wine with "wineboot"
+[BOX64] Counted 70 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="wineboot"
+[BOX64] argv[2]="-i"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] posix_spawn(0x79ae33e08c, "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", (nil), (nil), 0x79ae33e090["/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", "", ...], 0x79ae33e458), IsX64=1, IsX86=0 IsScript=0 IsPython=0 envp is context->envv
+[BOX64]  => posix_spawn(0x79ae33e08c, "/data/data/com.termux/files/usr/glibc/bin/box64", (nil), (nil), 0x7fc344da00 ["/data/data/com.termux/files/usr/glibc/bin/box64", "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", ""...:1], 0x37f1fa80)
+[BOX64] posix_spawn returned 0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] Counted 71 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] Rename process to "wineserver"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+wineserver: mkdir /tmp/.wine-10307: Permission denied
+[1;33m[uyarı][0m wineboot başarısız. Tanı için Box64 ayrıntılı log ile bir kez daha deneniyor…
+22263|0x3f0002572d: Calling strcpy(0x4230F6E9, 0x3F0006D982, 0x48, ...) => return 0x4230F6E9
+22263|0x3f00028442: Calling posix_spawn(0x7A7636E07C, 0x4230F6A0, 0x0, ...) =>[BOX64] posix_spawn(0x7a7636e07c, "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", (nil), (nil), 0x7a7636e080["/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", "", ...], 0x7a7636e440), IsX64=1, IsX86=0 IsScript=0 IsPython=0 envp is context->envv
+[BOX64]  => posix_spawn(0x7a7636e07c, "/data/data/com.termux/files/usr/glibc/bin/box64", (nil), (nil), 0x7fc965b650 ["/data/data/com.termux/files/usr/glibc/bin/box64", "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver", ""...:1], 0x422f9a80)
+[BOX64] posix_spawn returned 0
+ return 0x0
+22263|0x3f0002844f: Calling free(0x4230F6A0, 0x4230F6A0, 0x0, ...) => return 0x0
+22263|0x3f000283c1: Calling waitpid(22265, 0x7a7636e078, 0) =>[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] Setting up canary (for Stack protector) at FS:0x28, value:91314800
+[BOX64] Counted 72 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64]  Env[00]: LC_ALL=tr_TR.UTF-8
+[BOX64]  Env[01]: SHELL=/data/data/com.termux/files/usr/bin/bash
+[BOX64]  Env[02]: COLORTERM=truecolor
+[BOX64]  Env[03]: BOX64_SHOWBT=1
+[BOX64]  Env[04]: HISTCONTROL=ignoreboth
+[BOX64]  Env[05]: BOX64_DYNAREC_STRONGMEM=1
+[BOX64]  Env[06]: WINESERVER=/data/data/com.termux/files/home/.kiyamet/bin/wineserver
+[BOX64]  Env[07]: BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+[BOX64]  Env[08]: MESA_NO_ERROR=1
+[BOX64]  Env[09]: PREFIX=/data/data/com.termux/files/usr
+[BOX64]  Env[10]: MESA_GL_VERSION_OVERRIDE=4.0
+[BOX64]  Env[11]: GALLIUM_DRIVER=virpipe
+[BOX64]  Env[12]: TERMUX_IS_DEBUGGABLE_BUILD=1
+[BOX64]  Env[13]: TERMUX_MAIN_PACKAGE_FORMAT=debian
+[BOX64]  Env[14]: PWD=/data/data/com.termux/files/home
+[BOX64]  Env[15]: TERMUX__HOME=/data/data/com.termux/files/home
+[BOX64]  Env[16]: MESA_GLSL_VERSION_OVERRIDE=400
+[BOX64]  Env[17]: BOX64_DYNAREC_X87DOUBLE=1
+[BOX64]  Env[18]: BOX64_LOG=2
+[BOX64]  Env[19]: WINEESYNC=0
+[BOX64]  Env[20]: TERMUX_VERSION=0.118.3
+[BOX64]  Env[21]: TERMUX_APP__SE_INFO=default:targetSdkVersion=28:complete
+[BOX64]  Env[22]: TERMUX__ROOTFS_DIR=/data/data/com.termux/files
+[BOX64]  Env[23]: EXTERNAL_STORAGE=/sdcard
+[BOX64]  Env[24]: BOX64_DYNAREC_CALLRET=0
+[BOX64]  Env[25]: HOME=/data/data/com.termux/files/home
+[BOX64]  Env[26]: LANG=tr_TR.UTF-8
+[BOX64]  Env[27]: WINEPREFIX=/data/data/com.termux/files/home/.kiyamet/prefix
+[BOX64]  Env[28]: TERMUX_APK_RELEASE=GİTHUB
+[BOX64]  Env[29]: DEX2OATBOOTCLASSPATH=/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/framework-graphics.jar:/system/framework/framework-location.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/knoxsdk.jar:/system/framework/framework-platformcrashrecovery.jar:/system/framework/framework-ondeviceintelligence-platform.jar:/system/framework/framework-nfc.jar:/system/framework/esecomm.jar:/apex/com.android.i18n/javalib/core-icu4j.jar
+[BOX64]  Env[30]: TMPDIR=/data/data/com.termux/files/usr/tmp
+[BOX64]  Env[31]: BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+[BOX64]  Env[32]: BOX64_DYNAREC_BIGBLOCK=1
+[BOX64]  Env[33]: ANDROID_DATA=/data
+[BOX64]  Env[34]: BOX64_MMAP32=1
+[BOX64]  Env[35]: TERMUX__PREFIX=/data/data/com.termux/files/usr
+[BOX64]  Env[36]: TERMUX_APP__SE_FILE_CONTEXT=u:object_r:app_data_file:s0:c51,c257,c512,c768
+[BOX64]  Env[37]: TERM=xterm-256color
+[BOX64]  Env[38]: DXVK_FRAME_RATE=60
+[BOX64]  Env[39]: TERMUX_APP__LEGACY_DATA_DIR=/data/data/com.termux
+[BOX64]  Env[40]: BOX64_DYNAREC_FASTROUND=0
+[BOX64]  Env[41]: ANDROID_I18N_ROOT=/apex/com.android.i18n
+[BOX64]  Env[42]: DISPLAY=:0
+[BOX64]  Env[43]: SHLVL=2
+[BOX64]  Env[44]: BOX64_DYNAREC=1
+[BOX64]  Env[45]: ANDROID__BUILD_VERSION_SDK=36
+[BOX64]  Env[46]: WINELOADERNOEXEC=1
+[BOX64]  Env[47]: ANDROID_ROOT=/system
+[BOX64]  Env[48]: WINEDEBUG=fixme-all
+[BOX64]  Env[49]: WINE_CA_CERT_PATH=/data/data/com.termux/files/usr/glibc/etc/ssl/certs
+[BOX64]  Env[50]: BOOTCLASSPATH=/apex/com.android.art/javalib/core-oj.jar:/apex/com.android.art/javalib/core-libart.jar:/apex/com.android.art/javalib/okhttp.jar:/apex/com.android.art/javalib/bouncycastle.jar:/apex/com.android.art/javalib/apache-xml.jar:/system/framework/framework.jar:/system/framework/framework-graphics.jar:/system/framework/framework-location.jar:/system/framework/ext.jar:/system/framework/telephony-common.jar:/system/framework/voip-common.jar:/system/framework/ims-common.jar:/system/framework/knoxsdk.jar:/system/framework/framework-platformcrashrecovery.jar:/system/framework/framework-ondeviceintelligence-platform.jar:/system/framework/framework-nfc.jar:/system/framework/esecomm.jar:/apex/com.android.i18n/javalib/core-icu4j.jar:/apex/com.android.adservices/javalib/framework-adservices.jar:/apex/com.android.adservices/javalib/framework-sdksandbox.jar:/apex/com.android.appsearch/javalib/framework-appsearch.jar:/apex/com.android.bt/javalib/framework-bluetooth.jar:/apex/com.android.configinfrastructure/javalib/framework-configinfrastructure.jar:/apex/com.android.conscrypt/javalib/conscrypt.jar:/apex/com.android.devicelock/javalib/framework-devicelock.jar:/apex/com.android.healthfitness/javalib/framework-healthfitness.jar:/apex/com.android.ipsec/javalib/android.net.ipsec.ike.jar:/apex/com.android.media/javalib/updatable-media.jar:/apex/com.android.mediaprovider/javalib/framework-mediaprovider.jar:/apex/com.android.mediaprovider/javalib/framework-pdf.jar:/apex/com.android.mediaprovider/javalib/framework-pdf-v.jar:/apex/com.android.mediaprovider/javalib/framework-photopicker.jar:/apex/com.android.ondevicepersonalization/javalib/framework-ondevicepersonalization.jar:/apex/com.android.os.statsd/javalib/framework-statsd.jar:/apex/com.android.permission/javalib/framework-permission.jar:/apex/com.android.permission/javalib/framework-permission-s.jar:/apex/com.android.profiling/javalib/framework-profiling.jar:/apex/com.android.scheduling/javalib/framework-scheduling.jar:/apex/com.android.sdkext/javalib/framework-sdkextensions.jar:/apex/com.android.telephonycore/javalib/framework-telephony.jar:/apex/com.android.tethering/javalib/framework-connectivity.jar:/apex/com.android.tethering/javalib/framework-connectivity-b.jar:/apex/com.android.tethering/javalib/framework-connectivity-t.jar:/apex/com.android.tethering/javalib/framework-tethering.jar:/apex/com.android.uwb/javalib/framework-ranging.jar:/apex/com.android.uwb/javalib/framework-uwb.jar:/apex/com.android.virt/javalib/framework-virtualization.jar:/apex/com.android.wifi/javalib/framework-wifi.jar:/apex/com.samsung.android.lifeguard/javalib/framework-lifeguard.jar:/apex/com.samsung.android.shell/javalib/framework-samsung-shell.jar
+[BOX64]  Env[51]: BOX64_DYNAREC_FASTNAN=1
+[BOX64]  Env[52]: BOX64_DYNAREC_WAIT=1
+[BOX64]  Env[53]: BOX64_SHOWSEGV=1
+[BOX64]  Env[54]: ANDROID_TZDATA_ROOT=/apex/com.android.tzdata
+[BOX64]  Env[55]: TERMUX__SE_PROCESS_CONTEXT=u:r:untrusted_app_27:s0:c51,c257,c512,c768
+[BOX64]  Env[56]: TERMUX_APP_PID=26355
+[BOX64]  Env[57]: PATH=/data/data/com.termux/files/home/.kiyamet/bin:/data/data/com.termux/files/usr/bin
+[BOX64]  Env[58]: __GLX_VENDOR_LIBRARY_NAME=mesa
+[BOX64]  Env[59]: TERMUX_APP__DATA_DIR=/data/user/0/com.termux
+[BOX64]  Env[60]: BOX64_DYNAREC_SAFEFLAGS=1
+[BOX64]  Env[61]: WINE=/data/data/com.termux/files/home/.kiyamet/bin/wine
+[BOX64]  Env[62]: ANDROID_ART_ROOT=/apex/com.android.art
+[BOX64]  Env[63]: PULSE_SERVER=tcp:127.0.0.1:4713
+[BOX64]  Env[64]: WINEFSYNC=0
+[BOX64]  Env[65]: BOX64_SYSINFO_NCPU=8
+[BOX64]  Env[66]: BOX64_SYSINFO_CPUNAME=Cortex-A520
+[BOX64]  Env[67]: BOX64_SYSINFO_FREQUENCY=2910000000
+[BOX64]  Env[68]: BOX64_SYSINFO_CACHED=1
+[BOX64]  Env[69]: MANGOHUD_CONFIG=legacy_layout=0,custom_text_center=Box64 arm64 v0.4.4 nogit,gpu_stats=1,cpu_stats=1,fps=1,frame_timing=1
+[BOX64]  Env[70]: WINELOADER=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64]  Env[71]: _=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=2
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWBT=1
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] Read 30 Section header
+[BOX64] Read 9 Program header
+[BOX64] Loading Sections Table String (idx = 29)
+[BOX64] Loading SymTab Strings (idx = 28)
+[BOX64] Loading SymTab (idx = 27)
+[BOX64] Loading Dynamic (idx = 22)
+[BOX64] The DT_INIT is at address 0x12d40
+[BOX64] The DT_FINI is at address 0x75300
+[BOX64] The DT_INIT_ARRAY is at address 0x297f50
+[BOX64] The DT_INIT_ARRAYSZ is 1
+[BOX64] The DT_FINI_ARRAY is at address 0x297f58
+[BOX64] The DT_FINI_ARRAYSZ is 1
+[BOX64] The DT_GNU_HASH is at address 0x298
+[BOX64] The DT_FLAGS is 0x8
+[BOX64] The DT_VERNEED is at address 0x15c0
+[BOX64] The DT_VERNEEDNUM is 1
+[BOX64] RelA Table @0x1640 (0x10ab8/0x18)
+[BOX64] PLT Table @0x120f8 (type=7 0xc48/0x18)
+[BOX64] The GOT Table is at address 0x29eb90..0x29efe8
+[BOX64] The PLT Table is at address 0x12d60..0x135a0
+[BOX64] The .gnu.version is at address 0x14aa
+[BOX64] The .text is at address 0x135b0, and is 400718 big
+[BOX64] The .eh_frame section is at address 0x84a88..0x97f00
+[BOX64] The .eh_frame_hdr section is at address 0x8120c
+[BOX64] Loading DynSym Strings (idx = 6)
+[BOX64] Loading DynSym (idx = 5)
+[BOX64] Adding "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver" as #0 in elf collection
+[BOX64] Elf Addr(v/p)=(nil)/(nil) Memsize=0x2a05b0 (align=0x200000)
+[BOX64] Elf Stack Memsize=1048576 (align=16)
+[BOX64] Elf TLS Memsize=0 (align=0)
+[BOX64] Pre-allocated 0x2a05b0 byte at 0x100000000 for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64] Delta of 0x100000000 (vaddr=(nil)) for Elf "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver"
+[BOX64] Mmaping 0x97f00(0x98000) bytes @0x100000000 with prot 5 for Elf "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver"
+[BOX64] Allocating 0x139000 (0x100200000/0x8660) bytes @0x100200000, will read 0x78a0 @0x100297f50 for Elf "/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver"
+[BOX64] Rename process to "wineserver"
+[BOX64] Calc stack size, based on 1 elf(s)
+[BOX64] Stack is @0x772b4c0000 size=0x800000 align=0x10
+[BOX64] Allocate a new X86_64 Emu, with RIP=(nil) and Stack=0x772b4c0000/0x800000
+[BOX64] Setup X86_64 Emu
+[BOX64] Grabbing R_X86_64_COPY Relocation(s) in advance for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64]  Adding unique stdout (ver:2/GLIBC_2.2.5 veropt) with offert=0x10029f800 sz=8
+[BOX64]  Adding unique stderr (ver:2/GLIBC_2.2.5 veropt) with offert=0x10029f820 sz=8
+[BOX64] Trying to add "libdl.so.2" to maplib
+[BOX64] Trying to load "libdl.so.2"
+[BOX64] Simplified name is "libdl.so.2"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Created lib and added to maplib => success
+[BOX64] Trying to add "libc.so.6" to maplib
+[BOX64] Trying to load "libc.so.6"
+[BOX64] Simplified name is "libc.so.6"
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Trying to add "ld-linux-x86-64.so.2" to maplib
+[BOX64] Trying to load "ld-linux-x86-64.so.2"
+[BOX64] Simplified name is "ld-linux-x86-64.so.2"
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Trying to add "libpthread.so.0" to maplib
+[BOX64] Trying to load "libpthread.so.0"
+[BOX64] Simplified name is "libpthread.so.0"
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Trying to add "libdl.so.2" to maplib
+[BOX64] Already present in maplib => success
+[BOX64] Trying to add "libutil.so.1" to maplib
+[BOX64] Trying to load "libutil.so.1"
+[BOX64] Simplified name is "libutil.so.1"
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Trying to add "librt.so.1" to maplib
+[BOX64] Trying to load "librt.so.1"
+[BOX64] Simplified name is "librt.so.1"
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Trying to add "libbsd.so.0" to maplib
+[BOX64] Trying to load "libbsd.so.0"
+[BOX64] Simplified name is "libbsd.so.0"
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Created lib and added to maplib => success
+[BOX64] Created lib and added to maplib => success
+[BOX64] Created lib and added to maplib => success
+[BOX64] Created lib and added to maplib => success
+[BOX64] Created lib and added to maplib => success
+[BOX64] Created lib and added to maplib => success
+[BOX64] Created lib and added to maplib => success
+[BOX64] And now export symbols / relocation for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver...
+[BOX64] Forcing /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver to Bind Now
+[BOX64] Applying 2845 Relocation(s) with Addend for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver bindnow=1, deepbind=0
+[BOX64] Forcing /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver to Bind Now
+[BOX64] Applying 131 PLT Relocation(s) with Addend for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver bindnow=1, deepbind=0
+[BOX64] Entry Point is 0x1000139b0
+[BOX64] Start x64emu on Main
+22265|0x1000139da: Calling __libc_start_main(0x100013630, 0x1, 0x772BCBE3C8, ...) =>[BOX64] Calling init(0x100075270) from __libc_start_main
+[BOX64] Transfert to main(1, 0x772bcbe3c8, 0x772bcbe3d8)=>0x100013630 from __libc_start_main
+22265|0x100013662: Calling setvbuf(0x772C101A30, 0x0, 0x1, ...) => return 0x0
+22265|0x100013773: Calling ssignal(0xD, 0x1, 0x1, ...) => return 0x0
+22265|0x100013780: Calling ssignal(0x1, 0x10002B940, 0x1, ...) => return 0x1
+22265|0x10001378d: Calling ssignal(0x2, 0x10002B940, 0x1, ...) => return 0x0
+22265|0x10001379a: Calling ssignal(0x3, 0x10002B940, 0x1, ...) => return 0x0
+22265|0x1000137a7: Calling ssignal(0xF, 0x10002B940, 0x1, ...) => return 0x0
+22265|0x1000137b4: Calling ssignal(0x6, 0x10002B940, 0x1, ...) => return 0x0
+22265|0x100053b7a: Calling socketpair(0x1, 0x1, 0x0, ...) => return 0x0
+22265|0x100053bc6: Calling shutdown(0x3, 0x1, 0x0, ...) => return 0x0
+22265|0x100053bee: Calling poll(0x772bcbe318[4/1/0, ...], 1, 1) => return 0x1
+22265|0x100053c83: Calling read(4, 0x772bcbe30f, 1) => return 0x0[] 
+22265|0x100053c95: Calling close(0x3, 0x772BCBE30F, 0x1, ...) => return 0x0
+22265|0x100053c9e: Calling close(0x4, 0x772BCBE30F, 0x1, ...) => return 0x0
+22265|0x10004b9ca: Calling __open64(0x10007645B, 0x2, 0x0, ...) => return 0x3
+22265|0x10004a6be: Calling getenv("WINEPREFIX") => return 0x7FFAA0DB8A(/data/data/com.termux/files/home/.kiyamet/prefix)
+22265|0x10004a6d2: Calling strdup(0x7FFAA0DB8A, 0x2, 0x0, ...) => return 0x5CEDF300
+22265|0x10004a6e6: Calling strlen("/data/data/com.termux/files/home/.kiyamet/prefix") => return 0x30
+22265|0x10004a719: Calling chdir(0x5CEDF300, 0x2, 0x0, ...) => return 0x0
+22265|0x10004a763: Calling __open64(0x10007986C, 0x0, 0x0, ...) => return 0x4
+22265|0x10004a786: Calling __fxstat64(0x1, 0x4, 0x772BCBE1B0, ...) => return 0x0
+22265|0x10004a798: Calling getuid(0x1, 0x4, 0x772BCBE1B0, ...) => return 0x2843
+22265|0x10004a7a5: Calling getuid(0x1, 0x4, 0x772BCBE1B0, ...) => return 0x2843
+22265|0x10004a7ba: Calling asprintf(0x772BCBE1A8, 0x10007987B, 0x2843, ...) => return 0x10
+22265|0x10004a5ba: Calling __lxstat(1, "/tmp/.wine-10307" , 0x772bcbe240) => return 0xFFFFFFFFFFFFFFFF (errno=2:"No such file or directory")
+22265|0x10004a5f5: Calling __errno_location() => return 0x772C148C10 (errno=2:"No such file or directory")
+22265|0x10004a60c: Calling mkdir("/tmp/.wine-10307", 448) => return 0xFFFFFFFFFFFFFFFF (errno=13:"Permission denied")
+22265|0x10004a651: Calling strerror(0xD, 0x1C0, 0x772BCBE240, ...) => return 0x772C0B7CB8
+22265|0x10004a573: Calling fwrite(0x1000797E4, 0x1, 0xC, ...) =>wineserver:  return 0xC
+22265|0x10004a587: Calling _IO_vfprintf(0x772C101A30, 0x1000797FF, 0x772BCBE0A8, ...) =>mkdir /tmp/.wine-10307: Permission denied
+ return 0x2A
+22265|0x10004a591: Calling exit(0x1, 0x1000797FF, 0x772BCBE0A8, ...) =>[BOX64] Calling atexit registered functions (exiting box64)
+[BOX64] Calling atexit registered functions
+[BOX64] Calling fini for all loaded elfs and unload native libs
+[BOX64] Calling atexit registered functions for elf: 0x5cee6c20//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+[BOX64] Calling Fini[0] for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver @0x100013a50
+22265|0x100013a73: Calling __cxa_finalize(0x10029F008, 0x1000797FF, 0x772BCBE0A8, ...) =>[BOX64] Calling atexit registered functions for elf: 0x5cee6c20//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver
+ return 0x2A
+[BOX64] Calling Fini for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wineserver @0x100075300
+[BOX64] Finished calling fini for dlopened libs
+[BOX64] Unloaded main elf: Will Dec RefCount of 1 libs
+[BOX64] 22265|Free a X86_64 Emu (0x5cf04c40)
+ return 0x56F9 [0x100] 
+22263|0x3f0002858c: Calling exit(0x1, 0x7A7636E078, 0x0, ...) =>[BOX64] Calling atexit registered functions (exiting box64)
+[BOX64] Calling atexit registered functions
+[BOX64] Calling fini for all loaded elfs and unload native libs
+[BOX64] Calling atexit registered functions for elf: 0x423012e0//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Calling Fini[0] for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine @0x100001170
+22263|0x100001193: Calling __cxa_finalize(0x100202008, 0x7A7636E078, 0x0, ...) =>[BOX64] Calling atexit registered functions for elf: 0x423012e0//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+ return 0x1
+[BOX64] Calling Fini for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine @0x1000012c4
+[BOX64] Finished calling fini for dlopened libs
+[BOX64] Calling atexit registered functions for elf: 0x422ff730//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Calling Fini[0] for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so @0x3f0000a490
+22263|0x3f0000a4b3: Calling __cxa_finalize(0x3F002865A0, 0x7A7636E078, 0x0, ...) =>[BOX64] Calling atexit registered functions for elf: 0x422ff730//data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+ return 0x100202010
+[BOX64] Calling Fini for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so @0x3f00065dfc
+[BOX64] Unloaded main elf: Will Dec RefCount of 3 libs
+[BOX64] 22263|Free a X86_64 Emu (0x42303510)
+[1;31m[hata][0m wineboot başarısız oldu (log: /data/data/com.termux/files/home/kiyamet-logs/20261202-143314-test-hepsi.log)
+[1;33m[uyarı][0m Adım 3 başarısız
+[1;36m[kiyamet][0m [4/5] İndirilenler'deki kurulum dosyalarının incelenmesi
+============================================================
+Dosya : Kiyamet_Launcher_Setup_v2.0.11.exe
+Boyut : 5.6 MB
+SHA256: 0ba6ea0a4625b5b1c09eaadc94e2f65669703954fb5aa2c344ba2f5653124ff9
+============================================================
+Tür   : PE EXE
+Mimari: x86 (32-bit)
+Arayüz: GUI (pencereli)
+.NET  : hayır
+Bölümler: .text, .rdata, .data, .ndata, .rsrc
+Ek veri (overlay): 5.6 MB  -> içinde sıkıştırılmış dosyalar olabilir
+İçe aktarılan DLL'ler: ADVAPI32.dll, SHELL32.dll, ole32.dll, COMCTL32.dll, USER32.dll, GDI32.dll, KERNEL32.dll
+
+Kurulum paketleyicisi: NSIS (Nullsoft)
+  Not: paketin içindeki launcher sıkıştırılmış olabilir; WebView2/.NET izleri
+  ancak kurulumdan sonra launcher'ın kendisi incelenince kesinleşir.
+
+WebView2 / Edge izleri: yok
+.NET hedef/çalışma zamanı izleri: yok
+
+Bilinen koruma yazılımı adları: geçmiyor
+
+Bu raporu kopyalayıp gönderebilirsiniz (log: ~/kiyamet-logs/).
+[1;36m[kiyamet][0m Kapatılıyor…
+[1;36m[kiyamet][0m Temizlendi.
+[1;36m[kiyamet][0m [5/5] Loglar paketleniyor ve GitHub'a gönderiliyor
+[1;36m[kiyamet][0m Loglar hazır: /data/data/com.termux/files/home/storage/downloads/KiyametLoglari/kiyamet-loglari-20261202-143321.zip
+[1;36m[kiyamet][0m Telefonda: İndirilenler/KiyametLoglari klasörü
