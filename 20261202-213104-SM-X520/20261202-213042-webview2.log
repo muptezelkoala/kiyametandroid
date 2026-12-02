@@ -1,0 +1,33 @@
+=== kiyamet webview2 – 2026-12-02 21:30:42 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+--- Ayarlar ---
+WEBVIEW2_DIR=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64
+WEBVIEW2_ARGS=--no-sandbox --disable-gpu --disable-gpu-compositing --single-process
+--- Wine içindeki bir Windows programının gördüğü WEBVIEW2 değişkenleri ---
+WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS=--no-sandbox --disable-gpu --disable-gpu-compositing --single-process
+WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64
+--- Kayıt: WebView2 Runtime (EdgeUpdate\Clients) ---
+HKLM\SOFTWARE\WOW6432Node\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}:
+    location    REG_SZ    C:\Program Files (x86)\Microsoft\EdgeWebView\Application
+    pv    REG_SZ    158.0.4370.45
+HKCU\Software\Microsoft\EdgeUpdate\Clients\{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}:
+    location    REG_SZ    C:\Program Files (x86)\Microsoft\EdgeWebView\Application
+    pv    REG_SZ    158.0.4370.45
+--- Kayıt: WebView2 ilkeleri (Policies\Microsoft\Edge\WebView2) ---
+HKLM\SOFTWARE\Policies\Microsoft\Edge\WebView2:
+grep: (standard input): binary file matches
+  yok
+HKCU\Software\Policies\Microsoft\Edge\WebView2:
+grep: (standard input): binary file matches
+  yok
+--- EdgeUpdate servisi (kurulum sırasında yarım kalan) ---
+  yok
+--- Kurulu dosyalar ---
+  C:/WebView2/158.0.4370.45-x86/Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x86/msedgewebview2.exe
+  C:/WebView2/158.0.4370.45-x64/Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64/msedgewebview2.exe
+  C:/Program Files (x86)/Microsoft/Temp/EU2326.tmp/MicrosoftEdgeUpdate.exe
+  C:/Program Files (x86)/Microsoft/EdgeUpdate/1.3.323.19/MicrosoftEdgeUpdate.exe
+  C:/Program Files (x86)/Microsoft/EdgeUpdate/MicrosoftEdgeUpdate.exe
