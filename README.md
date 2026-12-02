@@ -59,7 +59,9 @@ ile 64-bit oyun istemcisi aynı Wine içinde, Box86 olmadan çalışır. Not: Pr
 Mali'nin Vulkan sürücüsüne glibc ortamından erişilemediği sürece kullanılamaz.
 
 ## Dokunmatik, klavye ve fare
-Termux:X11'in kendi girdi iletimi kullanılır. Termux:X11 → **Preferences** bölümünde:
+Termux:X11'in kendi girdi iletimi kullanılır. `kiyamet` bu ayarları `termux-x11-preference` ile
+otomatik yapar (ekran çözünürlüğü `RESOLUTION` ile aynı olur, Wine masaüstü ekranı doldurur).
+Elle yapmak isterseniz Termux:X11 → **Preferences** bölümünde:
 - **Touchscreen input mode:** *Direct touch*. Dokunmak sol tık, uzun basmak sağ tıktır.
 - **Capture external pointer devices when possible:** açık (Bluetooth fare için).
 - **Prefer scancodes when possible:** açık (Bluetooth klavyede harf sorunları için).
