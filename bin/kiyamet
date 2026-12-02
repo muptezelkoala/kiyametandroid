@@ -70,7 +70,7 @@ start_services() { start_x11; start_virgl; start_audio; }
 stop_all() {
     msg "Kapatılıyor…"
     if [ -x "$WINE_DIR/bin/wineserver" ]; then
-        ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -k ) >/dev/null 2>&1
+        ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -k ) >/dev/null 2>&1
     fi
     pkill -f virgl_test_server 2>/dev/null
     pulseaudio --kill 2>/dev/null
@@ -82,10 +82,11 @@ stop_all() {
 # --- Wine çalıştırma ------------------------------------------------------
 check_wine() {
     [ -x "$WINE_DIR/bin/wine" ] || die "Wine bulunamadı ($WINE_DIR). Önce: bash install.sh"
-    command -v box64 >/dev/null 2>&1 || [ -x "$GLIBC_PREFIX/bin/box64" ] || die "box64 bulunamadı. Önce: bash install.sh"
+    [ -x "$BOX64" ] || die "box64 bulunamadı. Önce: bash install.sh"
 }
 
-wine_cmd() { setup_wine_env; box64 "$WINE_DIR/bin/wine" "$@"; }
+# Alt kabukta çalışır: Wine ortamı ana betiğe sızmaz.
+wine_cmd() { ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wine" "$@" ); }
 
 # Sanal masaüstünde (ya da RESOLUTION=off ise doğrudan) bir dosyayı çalıştırır ve bitmesini bekler.
 wine_run_file() {
@@ -125,7 +126,7 @@ cmd_prefix_init() {
         warn "winetricks yok; corefonts atlandı."
     fi
     wine_cmd wineboot -u
-    ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -w )
+    ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -w )
     msg "Prefix hazır."
 }
 
@@ -165,7 +166,7 @@ cmd_setup() {
     ensure_prefix
     msg "Kurulum sihirbazı açılıyor. Termux:X11 ekranında adımları tamamlayın."
     wine_run_file "$file"   # .exe ve .msi için "start /unix" doğru programı seçer
-    ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -w )
+    ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -w )
     find_launcher save
 }
 
@@ -214,15 +215,14 @@ cmd_play() {
     msg "Başlatılıyor: $launcher"
     trap stop_all EXIT
     if [[ "$launcher" == /* ]]; then wine_run_file "$launcher"; else wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" "$launcher"; fi
-    ( setup_wine_env; box64 "$WINE_DIR/bin/wineserver" -w )
+    ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wineserver" -w )
 }
 
 cmd_test_gl() {
     start_x11; start_virgl
-    setup_wine_env
     msg "glxinfo (yerel arm64, Box64'süz) çalışıyor…"
-    if command -v glxinfo >/dev/null 2>&1; then
-        glxinfo -B || warn "glxinfo başarısız oldu."
+    if [ -x "$GLIBC_PREFIX/bin/glxinfo" ]; then
+        ( setup_wine_env; "$GLIBC_PREFIX/bin/glxinfo" -B ) || warn "glxinfo başarısız oldu."
     else
         warn "glxinfo yok (mesa-demos-glibc kurulu değil)."
     fi
@@ -231,9 +231,8 @@ cmd_test_gl() {
 cmd_test_wine() {
     check_wine
     start_services
-    setup_wine_env
-    msg "box64 sürümü:"; box64 --version
-    msg "Wine sürümü:"; box64 "$WINE_DIR/bin/wine" --version
+    msg "box64 sürümü:"; ( setup_wine_env; "$BOX64" --version )
+    msg "Wine sürümü:"; ( setup_wine_env; "$BOX64" "$WINE_DIR/bin/wine" --version )
     ensure_prefix
     msg "Wine komut satırı testi:"
     wine_cmd cmd /c echo Merhaba Wine - Turkce: s g i o u c S G I O U C
@@ -244,18 +243,20 @@ cmd_test_wine() {
 
 # Tüm testleri sırayla, soru sormadan çalıştırır ve sonunda log zip'i üretir.
 cmd_test_all() {
+    # Her adım alt kabukta: bir adımdaki "die" diğer adımları ve log gönderimini durdurmaz.
     local ok=0
-    msg "[1/5] Kurulum kontrolü"; cmd_doctor || ok=1
-    msg "[2/5] Grafik testi"; cmd_test_gl || ok=1
+    msg "[1/5] Kurulum kontrolü";  ( cmd_doctor )  || { ok=1; warn "Adım 1 başarısız"; }
+    msg "[2/5] Grafik testi";      ( cmd_test_gl ) || { ok=1; warn "Adım 2 başarısız"; }
     msg "[3/5] Wine testi"
-    if check_wine; then
-        start_services; ensure_prefix
-        setup_wine_env
-        box64 --version; box64 "$WINE_DIR/bin/wine" --version
+    (
+        check_wine
+        start_services
+        ensure_prefix
+        ( setup_wine_env; "$BOX64" --version; "$BOX64" "$WINE_DIR/bin/wine" --version )
         wine_cmd cmd /c echo Merhaba Wine
         msg "20 saniyelik pencere testi (Termux:X11'de Not Defteri açılmalı)…"
         timeout 20 "$KIYAMET_HOME/bin/wine" notepad; echo "notepad çıkış kodu: $? (124 = süre doldu, normal)"
-    else ok=1; fi
+    ) || { ok=1; warn "Adım 3 başarısız"; }
     msg "[4/5] İndirilenler'deki kurulum dosyalarının incelenmesi"
     local f seen=0
     for f in "$HOME"/storage/downloads/*.exe "$HOME"/storage/downloads/*.msi; do
@@ -265,8 +266,8 @@ cmd_test_all() {
     [ "$seen" = 1 ] || warn "İndirilenler'de .exe/.msi bulunamadı (depolama izni verildi mi?)"
     stop_all
     msg "[5/5] Loglar paketleniyor ve GitHub'a gönderiliyor"
-    cmd_logs
-    cmd_logs_push || warn "GitHub'a gönderilemedi; zip dosyasını elle gönderin."
+    ( cmd_logs )
+    ( cmd_logs_push ) || warn "GitHub'a gönderilemedi; zip dosyasını elle gönderin."
     return $ok
 }
 

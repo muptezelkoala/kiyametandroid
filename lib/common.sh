@@ -4,6 +4,7 @@
 KIYAMET_HOME="${KIYAMET_HOME:-$HOME/.kiyamet}"
 KIYAMET_CONF="${KIYAMET_CONF:-$HOME/.config/kiyamet/kiyamet.conf}"
 GLIBC_PREFIX="$PREFIX/glibc"
+BOX64="$GLIBC_PREFIX/bin/box64"
 WINE_BUILDS_URL="https://github.com/Kron4ek/Wine-Builds/releases/download"
 
 msg()  { printf '\033[1;36m[kiyamet]\033[0m %s\n' "$*"; }
@@ -68,11 +69,15 @@ box64_preset_env() {
 }
 
 # --- Wine'ı çalıştırmak için ortam ------------------------------------------
+# ÖNEMLİ: Bu fonksiyonu yalnızca bir alt kabukta "( setup_wine_env; ... )" çağırın.
+# Termux'un kendi (bionic) araçları ile glibc programları aynı ortamı paylaşamaz:
+# LD_LIBRARY_PATH glibc'yi gösterirse pgrep, termux-x11 vb. "bad ELF magic" ile çöker.
+# glibc programları kütüphanelerini kendi yorumlayıcılarıyla bulduğu için
+# LD_LIBRARY_PATH hiç ayarlanmaz; glibc bin klasörü de PATH'in SONUNA eklenir.
 setup_wine_env() {
     # termux-exec (bionic) glibc programlarını bozar
-    unset LD_PRELOAD
-    export PATH="$KIYAMET_HOME/bin:$GLIBC_PREFIX/bin:$PATH"
-    export LD_LIBRARY_PATH="$GLIBC_PREFIX/lib"
+    unset LD_PRELOAD LD_LIBRARY_PATH
+    export PATH="$KIYAMET_HOME/bin:$PATH:$GLIBC_PREFIX/bin"
     export WINEPREFIX="$WINEPREFIX_DIR"
     export WINE="$KIYAMET_HOME/bin/wine" WINESERVER="$KIYAMET_HOME/bin/wineserver"
     export WINE_CA_CERT_PATH="$GLIBC_PREFIX/etc/ssl/certs"
