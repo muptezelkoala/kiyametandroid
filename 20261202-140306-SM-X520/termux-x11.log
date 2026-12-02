@@ -1,0 +1,11 @@
+CANNOT LINK EXECUTABLE "/data/data/com.termux/files/usr/bin/sh": "/data/data/com.termux/files/usr/glibc/lib/libc.so" has bad ELF magic: 2f2a2047
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+(EE) 
+Fatal server error:
+(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE) 
+_XSERVTransSocketUNIXCreateListener: ...SocketCreateListener() failed
+_XSERVTransMakeAllCOTSServerListeners: server already running
+(EE) 
+Fatal server error:
+(EE) Cannot establish any listening sockets - Make sure an X server isn't already running(EE) 
