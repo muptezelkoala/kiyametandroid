@@ -62,20 +62,8 @@ if [ ! -e "$GLIBC_PREFIX/lib/libxml2.so.2" ] && [ -e "$GLIBC_PREFIX/lib/libxml2.
 fi
 
 # --- 3. Wine (WoW64) ------------------------------------------------------------
-msg "3/6 Wine $WINE_VERSION (amd64-wow64) indiriliyor…"
-if [ ! -x "$WINE_DIR/bin/wine" ]; then
-    archive="$KIYAMET_HOME/wine/wine-$WINE_VERSION-amd64-wow64.tar.xz"
-    wget -q --show-progress -O "$archive" "$WINE_BUILDS_URL/$WINE_VERSION/wine-$WINE_VERSION-amd64-wow64.tar.xz" \
-        || die "Wine indirilemedi. WINE_VERSION ayarını kontrol edin ($KIYAMET_CONF)."
-    tar -xf "$archive" -C "$KIYAMET_HOME/wine"
-    rm -f "$archive"
-    [ -x "$WINE_DIR/bin/wine" ] || die "Wine arşivi beklenen klasöre açılmadı: $WINE_DIR"
-else
-    msg "  Wine zaten kurulu: $WINE_DIR"
-fi
-
-# Android'de /tmp yok: Wine'ın sunucu klasörünü prefix içine taşı (aynı uzunlukta yol yaması).
-python3 "$KIYAMET_SRC/lib/patch_wine.py" "$WINE_DIR" || die "Wine yamalanamadı (log: $LOG_FILE)."
+msg "3/6 Wine $WINE_VERSION (amd64-wow64)…"
+install_wine "$WINE_VERSION" || die "Wine kurulamadı. WINE_VERSION ayarını kontrol edin ($KIYAMET_CONF)."
 
 # Wine sarmalayıcıları (winetricks ve diğer araçlar "wine" komutunu bunlardan çağırır)
 for w in wine wine64 wineserver; do

@@ -44,10 +44,18 @@ Kurulum sırasında depolama izni istenir. İzin verin; İndirilenler klasörün
 | `kiyamet` | Launcher'ı açar (oyna) |
 | `kiyamet logs` | Logları zip'leyip `İndirilenler/KiyametLoglari` klasörüne koyar |
 | `kiyamet stop` | Wine, X11, VirGL ve sesi kapatır |
+| `kiyamet wine-surum [sürüm]` | Wine sürümünü gösterir/değiştirir (ör. `proton-11.0-3`) |
 
 Ayarlar `~/.config/kiyamet/kiyamet.conf` dosyasında: çözünürlük, FPS limiti, grafik yolu,
 Box64 ön ayarı (`guvenli` / `dengeli` / `hizli`), ses ve Türkçe yerel ayar. Bu dosyadaki
 her komut kendi logunu `~/kiyamet-logs/` altına yazar.
+
+## Wine mi, Proton mu?
+Varsayılan **Wine 10.0** (WoW64). Valve'ın oyun düzeltmelerini içeren **Proton** tabanlı Wine de
+kullanılabilir: `kiyamet wine-surum proton-11.0-3`. Her sürüm ayrı bir prefix kullanır; geçişten
+sonra launcher'ı yeniden kurun. Her iki derleme de WoW64'tür. Böylece 32-bit kurulum ve launcher
+ile 64-bit oyun istemcisi aynı Wine içinde, Box86 olmadan çalışır. Not: Proton'un DXVK avantajı,
+Mali'nin Vulkan sürücüsüne glibc ortamından erişilemediği sürece kullanılamaz.
 
 ## Dokunmatik, klavye ve fare
 Termux:X11'in kendi girdi iletimi kullanılır. Termux:X11 → **Preferences** bölümünde:

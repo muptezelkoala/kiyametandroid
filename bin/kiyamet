@@ -23,6 +23,7 @@ Kullanım: kiyamet [komut]
   doctor              Kurulumu kontrol et ve rapor ver
   logs                Logları zip'le (İndirilenler/KiyametLoglari)
   logs-gonder         Logları GitHub deposunun "loglar" dalına yükle
+  wine-surum [sürüm]  Wine sürümünü göster/değiştir (ör. proton-11.0-3)
   stop                Wine, X11, VirGL ve sesi kapat
   config              Ayar dosyasının yerini göster
   update              Betikleri güncelle (git pull + install.sh)
@@ -380,6 +381,25 @@ cmd_logs_push() {
     fi
 }
 
+# Wine sürümünü değiştirir (ör. Proton). Her sürüm kendi prefix'ini kullanır.
+cmd_wine_version() {
+    local ver="$1"
+    if [ -z "$ver" ]; then
+        echo "Şu an: WINE_VERSION=$WINE_VERSION  (prefix: $WINEPREFIX_DIR)"
+        echo "Kurulu sürümler:"; find "$KIYAMET_HOME/wine" -mindepth 1 -maxdepth 1 -type d -printf '%f\n' 2>/dev/null | sed 's/^wine-//; s/-amd64-wow64$//; s/^/  /'
+        echo "Örnekler: kiyamet wine-surum 10.0 | 11.0 | proton-11.0-3"
+        return 0
+    fi
+    [[ "$ver" =~ ^(proton-)?[0-9]+\.[0-9]+(-[0-9]+)?$ ]] || die "Geçersiz sürüm: $ver"
+    install_wine "$ver" || die "Wine $ver kurulamadı."
+    # Ayar dosyasına "$HOME" açılmadan (harfi harfine) yazılır.
+    local wprefix="\$HOME/.kiyamet/prefix"
+    [ "$ver" = "10.0" ] || wprefix="\$HOME/.kiyamet/prefix-$ver"
+    sed -i "s|^WINE_VERSION=.*|WINE_VERSION=\"$ver\"|; s|^WINEPREFIX_DIR=.*|WINEPREFIX_DIR=\"$wprefix\"|" "$KIYAMET_CONF"
+    msg "Seçildi: Wine $ver (prefix: $wprefix). İlk çalıştırmada prefix yeniden hazırlanır;"
+    msg "launcher'ı bu sürümde tekrar kurmanız gerekir: kiyamet setup <dosya>"
+}
+
 # --- Giriş -------------------------------------------------------------------
 require_termux
 load_config
@@ -390,6 +410,7 @@ case "$cmd" in
     update) cd "$KIYAMET_SRC" && git pull --ff-only && bash ./install.sh ;;
     logs)   cmd_logs ;;
     logs-gonder) cmd_logs_push ;;
+    wine-surum) start_log wine-surum; cmd_wine_version "$@" ;;
     stop)   start_log stop; stop_all ;;
     inspect)    start_log inspect;    cmd_inspect "$@" ;;
     doctor)     start_log doctor;     cmd_doctor ;;

@@ -126,3 +126,23 @@ setup_wine_env() {
     local kv
     for kv in $EXTRA_ENV; do export "${kv?}"; done
 }
+
+# --- Wine / Proton kurulumu ------------------------------------------------
+# install_wine <sürüm> : Kron4ek/Wine-Builds'ten amd64-wow64 derlemesini indirir ve Android
+# yamasını uygular. Sürüm örnekleri: "10.0", "11.0", "proton-11.0-3".
+install_wine() {
+    local ver="$1" dir="$KIYAMET_HOME/wine/wine-$1-amd64-wow64"
+    local file="wine-$ver-amd64-wow64.tar.xz"
+    mkdir -p "$KIYAMET_HOME/wine"
+    if [ ! -x "$dir/bin/wine" ]; then
+        msg "Wine $ver indiriliyor (~65 MB)…"
+        wget -q --show-progress -O "$KIYAMET_HOME/wine/$file" "$WINE_BUILDS_URL/$ver/$file" \
+            || { rm -f "$KIYAMET_HOME/wine/$file"; warn "İndirilemedi: $WINE_BUILDS_URL/$ver/$file"; return 1; }
+        tar -xf "$KIYAMET_HOME/wine/$file" -C "$KIYAMET_HOME/wine" && rm -f "$KIYAMET_HOME/wine/$file"
+        [ -x "$dir/bin/wine" ] || { warn "Arşiv beklenen klasöre açılmadı: $dir"; return 1; }
+    else
+        msg "Wine $ver zaten kurulu."
+    fi
+    # Android'de /tmp yok: Wine'ın sunucu klasörünü prefix içine taşı (aynı uzunlukta yol yaması).
+    python3 "$(dirname "${BASH_SOURCE[0]}")/patch_wine.py" "$dir"
+}
