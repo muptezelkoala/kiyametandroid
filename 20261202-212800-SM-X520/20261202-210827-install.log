@@ -1,0 +1,123 @@
+=== kiyamet install – 2026-12-02 21:08:27 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m 1/6 Termux paketleri güncelleniyor…
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://packages-cf.termux.dev/apt/termux-main/: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 https://packages-cf.termux.dev/apt/termux-main stable InRelease
+Hit:2 https://packages-cf.termux.dev/apt/termux-glibc glibc InRelease
+Hit:3 https://packages-cf.termux.dev/apt/termux-x11 x11 InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://packages-cf.termux.dev/apt/termux-main/: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+x11-repo is already the newest version (8.4-1).
+glibc-repo is already the newest version (1.0).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://packages-cf.termux.dev/apt/termux-main/: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Hit:1 https://packages-cf.termux.dev/apt/termux-main stable InRelease
+Hit:2 https://packages-cf.termux.dev/apt/termux-glibc glibc InRelease
+Hit:3 https://packages-cf.termux.dev/apt/termux-x11 x11 InRelease
+Reading package lists...
+Building dependency tree...
+Reading state information...
+All packages are up to date.
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://packages-cf.termux.dev/apt/termux-main/: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+termux-x11-nightly is already the newest version (1.03.01-6).
+pulseaudio is already the newest version (17.0-5).
+virglrenderer-android is already the newest version (1.3.0-3).
+git is already the newest version (2.56.1-1).
+gh is already the newest version (2.106.0).
+wget is already the newest version (1.25.0-1).
+curl is already the newest version (8.23.0).
+tar is already the newest version (1.35-3).
+xz-utils is already the newest version (5.8.4).
+zip is already the newest version (3.0-7).
+unzip is already the newest version (6.0-11).
+cabextract is already the newest version (1.12).
+7zip is already the newest version (26.06).
+python is already the newest version (3.14.10-1).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+[1;36m[kiyamet][0m 2/6 glibc ortamı, Box64 ve Mesa kuruluyor…
+No mirror or mirror group selected. You might want to select one by running 'termux-change-repo'
+Checking availability of current mirror:
+[*] https://packages-cf.termux.dev/apt/termux-main/: ok
+
+WARNING: apt does not have a stable CLI interface. Use with caution in scripts.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+glibc-runner is already the newest version (2.0-3).
+box64-glibc is already the newest version (0.4.4).
+mesa-glibc is already the newest version (24.2.6).
+libx11-glibc is already the newest version (1.8.11).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+  [tamam] mesa-demos-glibc
+  [tamam] freetype-glibc
+  [tamam] fontconfig-glibc
+  [tamam] libpulse-glibc
+  [tamam] alsa-lib-glibc
+  [tamam] libgnutls-glibc
+  [tamam] libxext-glibc
+  [tamam] libxrender-glibc
+  [tamam] libxrandr-glibc
+  [tamam] libxi-glibc
+  [tamam] libxcursor-glibc
+  [tamam] libxinerama-glibc
+  [tamam] libxcomposite-glibc
+  [tamam] libxfixes-glibc
+  [tamam] libxxf86vm-glibc
+  [tamam] libxkbcommon-glibc
+  [tamam] vulkan-icd-loader-glibc
+  [tamam] xorg-xdpyinfo
+  [tamam] mesa-demos
+[1;36m[kiyamet][0m 3/6 Wine 10.0 (amd64-wow64)…
+[1;36m[kiyamet][0m Wine 10.0 zaten kurulu.
+[tamam] zaten yamalı: bin/wineserver
+[tamam] zaten yamalı: lib/wine/x86_64-unix/ntdll.so
+[tamam] zaten yamalı: lib/wine/i386-unix/ntdll.so
+[1;36m[kiyamet][0m 4/6 winetricks (20260125) indiriliyor…
+[1;36m[kiyamet][0m 5/6 'kiyamet' komutu kuruluyor…
+[1;36m[kiyamet][0m 6/6 Depolama izni zaten var.
+
+[1;36m[kiyamet][0m Kurulum tamamlandı. Log: /data/data/com.termux/files/home/kiyamet-logs/20261202-210827-install.log
+
+Sıradaki adımlar:
+  1) Termux:X11 uygulaması kurulu değilse GitHub'dan kurun:
+     https://github.com/termux/termux-x11/releases  (app-arm64-v8a-debug.apk)
+  2) Tüm testler tek komutta (sonunda gönderilecek zip'i üretir):
+       kiyamet test-hepsi
+  Sorun olursa:  kiyamet logs   (İndirilenler/KiyametLoglari'na zip bırakır)
