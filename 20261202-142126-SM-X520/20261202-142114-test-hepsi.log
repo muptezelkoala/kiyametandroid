@@ -1,0 +1,411 @@
+=== kiyamet test-hepsi – 2026-12-02 14:21:14 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m [1/5] Kurulum kontrolü
+--- Paketler ---
+  [tamam] glibc-runner 2.0-3
+  [tamam] box64-glibc 0.4.4
+  [tamam] mesa-glibc 24.2.6
+  [tamam] mesa-demos-glibc 9.0.0
+  [tamam] libx11-glibc 1.8.11
+  [tamam] freetype-glibc 2.14.3
+  [tamam] libpulse-glibc 17.0-1
+  [tamam] termux-x11-nightly 1.03.01-6
+  [tamam] virglrenderer-android 1.3.0-3
+  [tamam] pulseaudio 17.0-5
+--- Dosyalar ---
+  [tamam] Wine: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64
+  [YOK]   Prefix: /data/data/com.termux/files/home/.kiyamet/prefix
+  [tamam] winetricks
+  [tamam] Depolama izni (~/storage/downloads)
+  Launcher: 
+--- Box64 ---
+Box64 arm64 v0.4.4 nogit with Dynarec built on Sep 13 2026 00:07:25
+--- Ayar dosyası: /data/data/com.termux/files/home/.config/kiyamet/kiyamet.conf ---
+[1;36m[kiyamet][0m [2/5] Grafik testi
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;36m[kiyamet][0m VirGL sunucusu başlatılıyor…
+[1;36m[kiyamet][0m glxinfo (yerel arm64, Box64'süz) – varsayılan ayarlar:
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+[1;33m[uyarı][0m Varsayılan ayarlar başarısız; tanı varyantları deneniyor…
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=virpipe LIBGL_ALWAYS_SOFTWARE=1 ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=virpipe LIBGL_DRI3_DISABLE=1 ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=llvmpipe ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+--- Varyant: __GLX_VENDOR_LIBRARY_NAME=mesa GALLIUM_DRIVER=llvmpipe LIBGL_ALWAYS_SOFTWARE=1 LIBGL_DRI3_DISABLE=1 ---
+Error: couldn't find RGB GLX visual or fbconfig
+name of display: :0
+
+[1;33m[uyarı][0m Adım 2 başarısız
+[1;36m[kiyamet][0m [3/5] Wine testi
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m Ses (PulseAudio) başlatılıyor…
+[1;33m[uyarı][0m Wine prefix henüz hazır değil; şimdi hazırlanıyor.
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m Wine prefix hazırlanıyor: /data/data/com.termux/files/home/.kiyamet/prefix (birkaç dakika sürebilir)
+sh: warning: setlocale: LC_ALL: cannot change locale (tr_TR.UTF-8): No such file or directory
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE=""
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] Detected running wine with "wineboot"
+[BOX64] Counted 70 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/:/data/data/com.termux/files/usr/glibc/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="wineboot"
+[BOX64] argv[2]="-i"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+*** buffer overflow detected ***: terminated
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34bf2c4c]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c422d4]
+[[31mBOX64[0m] NativeBT: linux-vdso.so.1(__kernel_rt_sigreturn+0) [0x7312a64848]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(+0x8cf28) [0x73128ecf28]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(gsignal+0x28) [0x7312898ac8]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(abort+0x28) [0x73128828b8]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(+0x7ff54) [0x73128dff54]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(__fprintf_chk+0) [0x73129624a0]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(+0x101c94) [0x7312961c94]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(__fread_chk+0x194) [0x73129626f4]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c54b10]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64(my_posix_spawn+0xc0) [0x354ad508]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c96e44]
+[[31mBOX64[0m] NativeBT: [0x73119e6028]
+[[31mBOX64[0m] EmulatedBT: box64(posix_spawn+0) [0x60031080]
+[[31mBOX64[0m] EmulatedBT: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so(start_server+122) [0x3f00028442]
+[[31mBOX64[0m] EmulatedBT: ??? [(nil)]
+[[31mBOX64[0m] 17268|SIGABRT @0x73128ecf28 (posix_spawn) (x64pc=0x60031093/"box64/posix_spawn + 0x13", rsp=0x73125ce048, stack=0x7311dd0000:0x73125d0000 own=(nil) fp=0x73125ce05c), for accessing 0x284300004374 (code=-6/prot=0), db=(nil)((nil):(nil)/(nil):(nil)/???:clean, hash:0/0) handler=(nil)
+RSP-0x20:0x00000073125ce060 RSP-0x18:0x00000073125ce05c RSP-0x10:0x00000000444e93d0 RSP-0x08:0x0000003f0006d982
+RSP+0x00:0x0000003f00028442 RSP+0x08:0x0000000000000000 RSP+0x10:0x0000003f00287c60 RSP+0x18:0x00000000444e7790
+RAX:0x00000000444e7790 RCX:0x0000000000000000 RDX:0x0000000000000000 RBX:0x00000073125ce060 
+RSP:0x00000073125ce048 RBP:0x00000073125ce05c RSI:0x00000000444e7790 RDI:0x00000073125ce05c 
+ R8:0x00000073125ce060  R9:0x00000073125ce428 R10:0x0000000000000004 R11:0x0000000000200000 
+R12:0x0000000036841440 R13:0x0000003f0006d982 R14:0x0000003f0006ba50 R15:0x0000000000136d11 
+ES:0x002b CS:0x0033 SS:0x002b DS:0x002b FS:0x0000 GS:0x0000 FSBASE=0x44513f90 GSBASE=(nil)
+
+/data/data/com.termux/files/home/.kiyamet/src/lib/common.sh: line 72: 17268 Aborted                    env LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE" "$@"
+[1;33m[uyarı][0m wineboot başarısız. Tanı için Box64 ayrıntılı log ile bir kez daha deneniyor…
+17272|0x3f00027119: Calling strlen("/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/lib/wine") => return 0x4D
+17272|0x3f00026ec4: Calling malloc(0x8, 0x3F0006D8D4, 0x5029D390, ...) => return 0x5029D480
+17272|0x3f00026ede: Calling getenv("HOME") => return 0x7FC0F98C66(/data/data/com.termux/files/home)
+17272|0x3f00026eed: Calling getenv("USER") => return 0x0(nil)
+17272|0x3f00026fd5: Calling getuid(0x3F0006D8EE, 0x3F0006D8D4, 0x5029D390, ...) => return 0x2843
+17272|0x3f00026fdc: Calling getpwuid(0x2843, 0x3F0006D8D4, 0x5029D390, ...) => return 0x7224198BC8
+17272|0x3f00026f0f: Calling strrchr(0x5029DF20, 0x2F, 0x5029D390, ...) => return 0x0
+17272|0x3f00026f27: Calling strrchr(0x5029DF20, 0x5C, 0x1, ...) => return 0x0
+17272|0x3f00026f3a: Calling strdup(0x7FC0F98C66, 0x5C, 0x1, ...) => return 0x502B8600
+17272|0x3f00026f49: Calling strdup(0x5029DF20, 0x5C, 0x1, ...) => return 0x5029DF70
+17272|0x3f00026f5c: Calling getenv("WINEPREFIX") => return 0x7FC0F98CA3(/data/data/com.termux/files/home/.kiyamet/prefix)
+17272|0x3f00026f76: Calling strdup(0x7FC0F98CA3, 0x5C, 0x1, ...) => return 0x5029DF90
+17272|0x3f00026f88: Calling strlen("/data/data/com.termux/files/home/.kiyamet/prefix") => return 0x30
+17272|0x3f0002907d: Calling getenv("WINELOADERNOEXEC") => return 0x7FC0F99258(1)
+17272|0x3f00025e43: Calling getrlimit(0x7, 0x7223D4E230, 0x1, ...) => return 0x0
+17272|0x3f00025e63: Calling setrlimit(0x7, 0x7223D4E230, 0x1, ...) => return 0x0
+17272|0x3f00025e43: Calling getrlimit(0x9, 0x7223D4E230, 0x1, ...) => return 0x0
+17272|0x3f00025e63: Calling setrlimit(0x9, 0x7223D4E230, 0x1, ...) =>[BOX64]  (ignored) RLIMIT_AS, cur=0xffffffffffffffff, max=0xffffffffffffffff  return 0x0
+17272|0x3f00060990: Calling dlsym(0x0, 0x3F00077584, 0x1, ...) =>[BOX64] 17272|Call to dlsym((nil), "wine_main_preload_info")
+ return 0x100202030
+17272|0x3f000609a0: Calling __pthread_mutexattr_init(0x7223D4E21C, 0x3F00077584, 0x1, ...) => return 0x0
+17272|0x3f000609ad: Calling pthread_mutexattr_settype(0x7223D4E21C, 0x1, 0x1, ...) => return 0x0
+17272|0x3f000609bc: Calling pthread_mutex_init(0x3F002BB740, 0x7223D4E21C, 0x1, ...) => return 0x0
+17272|0x3f000609ce: Calling pthread_mutexattr_destroy(0x7223D4E21C, 0x7223D4E21C, 0x1, ...) => return 0x0
+17272|0x3f00060a08: Calling mmap(0x8000000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x4000000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x2000000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x1000000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x800000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x400000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x200000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x100000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x80000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x40000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x20000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x10000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x8000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x4000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x2000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x1000000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x800000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x400000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x200000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x100000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x80000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x40000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x20000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x10000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x8000000000, 0x1000, 0x0, 0x22, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+17272|0x3f00060a16: Calling __errno_location() => return 0x72241D9C10 (errno=12:"Cannot allocate memory")
+17272|0x3f00060a08: Calling mmap(0x4000000000, 0x1000, 0x0, 0x22, -1, 0) =>0x4000000000
+ return 0x4000000000
+17272|0x3f000609dd: Calling munmap(0x4000000000, 0x1000, 0x0, ...) =>[[31mBOX64[0m] munmap(0x4000000000, 0x1000)
+ return 0x0
+17272|0x3f0000dadd: Calling getenv("WINEDEBUG") => return 0x7FC0F99279(fixme-all)
+17272|0x3f0000dafe: Calling __fxstat64(0x1, 0x2, 0x7223D4DF20, ...) => return 0x0
+17272|0x3f0000db2e: Calling strcmp("fixme-all", "help") => return 0xFFFFFFFFFFFFFFFE
+17272|0x3f0000db5f: Calling strpbrk(0x7223D4E7FB, 0x3F00066B24, 0x7223D4DF20, ...) => return 0x0
+17272|0x3f0000db6c: Calling strdup(0x7FC0F99279, 0x3F00066B24, 0x7223D4DF20, ...) => return 0x50286320
+17272|0x3f0000db98: Calling strchr(0x50286320, 0x2C, 0x7223D4DF20, ...) => return 0x0
+17272|0x3f0000dbb1: Calling strchr(0x50286320, 0x3A, 0x7223D4DF20, ...) => return 0x0
+17272|0x3f0000dbe3: Calling strcspn(0x50286320, 0x3F00066B27, 0x7223D4DF20, ...) => return 0x5
+17272|0x3f0000dc28: Calling memcmp(0x50286320, 0x3F00066B63, 0x5, ...) => return 0x0
+17272|0x3f0000dc82: Calling strcmp("all", "all") => return 0x0
+17272|0x3f0000e10d: Calling free(0x50286320, 0x3F00066B2A, 0x5, ...) => return 0x0
+17272|0x3f0005935f: Calling malloc(0x20, 0x8000, 0xFFFFFFFF, ...) => return 0x50286340
+17272|0x3f0005935f: Calling malloc(0x20, 0x30000000, 0x18000, ...) => return 0x50286370
+17272|0x3f0005935f: Calling malloc(0x20, 0x3000000, 0x30110000, ...) => return 0x502863A0
+17272|0x3f00060ac3: Calling getenv("WINEPRELOADRESERVE") => return 0x0(nil)
+17272|0x3f00060ba2: Calling mmap((nil), 0x200400, 0x3, 0x22, -1, 0) =>0x60080000
+ return 0x60080000
+17272|0x3f0001261f: Calling setlocale(0x0, 0x3F00066601, 0x3, ...) => return 0x0
+17272|0x3f00012629: Calling nl_langinfo(0xE, 0x3F00066601, 0x3, ...) => return 0x7224146588
+17272|0x3f000126e9: Calling strcmp("IBM852", "ANSIX341968") => return 0x8
+17272|0x3f000126e9: Calling strcmp("CP936", "ANSIX341968") => return 0x2
+17272|0x3f000126e9: Calling strcmp("CP1253", "ANSIX341968") => return 0x2
+17272|0x3f000126e9: Calling strcmp("BIG5HKSCS", "ANSIX341968") => return 0x1
+17272|0x3f000126e9: Calling strcmp("ANSIX341968", "ANSIX341968") => return 0x0
+17272|0x3f000128f9: Calling snprintf(0x7223d4e210, 16, "c_%03u.nls" (,0x4e9f)) => return 0xB(c_20127.nls)
+17272|0x3f0000f905: Calling asprintf(0x7223D4E138, 0x3F00066F21, 0x5029D330, ...) => return 0x66
+17272|0x3f0000f91c: Calling __open64(0x5029E2D0, 0x0, 0x5029D330, ...) => return 0x3
+17272|0x3f0000f961: Calling __fxstat64(0x1, 0x3, 0x7223D4E140, ...) => return 0x0
+17272|0x3f0000f96e: Calling malloc(0x10222, 0x3, 0x7223D4E140, ...) => return 0x502CF240
+17272|0x3f0000f9bd: Calling read(3, 0x502cf240, 66082) => return 0x10222[0D 00 9F 4E 01 00 3F 00 3F 00 ...] 
+17272|0x3f0000f991: Calling close(0x3, 0x502CF240, 0x10222, ...) => return 0x0
+17272|0x3f0000f93d: Calling free(0x5029E2D0, 0x502CF240, 0x10222, ...) => return 0x0
+17272|0x3f0001271d: Calling setlocale(0x6, 0x3F00066601, 0x502CF45E, ...) => return 0x0
+17272|0x3f00012726: Calling setlocale(0x0, 0x0, 0x502CF45E, ...) => return 0x72241465A0
+17272|0x3f0000ebf8: Calling getenv("LC_ALL") => return 0x7FC0F9893C(tr_TR.UTF-8)
+17272|0x3f0000ec0d: Calling strlen("tr_TR.UTF-8") => return 0xB
+17272|0x3f0000ec7a: Calling strpbrk(0x7223D4E160, 0x3F00067EA6, 0x502CF45E, ...) => return 0x7223D4E162
+17272|0x3f0000eeee: Calling strpbrk(0x7223D4E163, 0x3F00067EA7, 0x5F, ...) => return 0x7223D4E165
+17272|0x3f0000ef49: Calling strchr(0x7223D4E166, 0x40, 0x2E, ...) => return 0x0
+17272|0x3f0000ef5d: Calling strcpy(0x3F00288520, 0x7223D4E160, 0x2E, ...) => return 0x3F00288520
+17272|0x3f0000ef0a: Calling strlen("tr") => return 0x2
+17272|0x3f0000ef1f: Calling strcpy(0x3F00288523, 0x7223D4E163, 0x2E, ...) => return 0x3F00288523
+17272|0x3f0001274f: Calling setlocale(0x5, 0x0, 0x2E, ...) => return 0x72241465A0
+17272|0x3f0000ebf8: Calling getenv("LC_ALL") => return 0x7FC0F9893C(tr_TR.UTF-8)
+17272|0x3f0000ec0d: Calling strlen("tr_TR.UTF-8") => return 0xB
+17272|0x3f0000ec7a: Calling strpbrk(0x7223D4E160, 0x3F00067EA6, 0x2E, ...) => return 0x7223D4E162
+17272|0x3f0000eeee: Calling strpbrk(0x7223D4E163, 0x3F00067EA7, 0x5F, ...) => return 0x7223D4E165
+17272|0x3f0000ef49: Calling strchr(0x7223D4E166, 0x40, 0x2E, ...) => return 0x0
+17272|0x3f0000ef5d: Calling strcpy(0x3F002884C0, 0x7223D4E160, 0x2E, ...) => return 0x3F002884C0
+17272|0x3f0000ef0a: Calling strlen("tr") => return 0x2
+17272|0x3f0000ef1f: Calling strcpy(0x3F002884C3, 0x7223D4E163, 0x2E, ...) => return 0x3F002884C3
+17272|0x3f0000f905: Calling asprintf(0x7223D4E138, 0x3F00066F21, 0x5029D330, ...) => return 0x65
+17272|0x3f0000f91c: Calling __open64(0x5029E880, 0x0, 0x5029D330, ...) => return 0x3
+17272|0x3f0000f961: Calling __fxstat64(0x1, 0x3, 0x7223D4E140, ...) => return 0x0
+17272|0x3f0000f96e: Calling malloc(0xBC656, 0x3, 0x7223D4E140, ...) => return 0x502DF470
+17272|0x3f0000f9bd: Calling read(3, 0x502df470, 771670) => return 0xBC656[20 00 00 00 00 00 00 00 00 00 ...] 
+17272|0x3f0000f991: Calling close(0x3, 0x502DF470, 0xBC656, ...) => return 0x0
+17272|0x3f0000f93d: Calling free(0x5029E880, 0x502DF470, 0xBC656, ...) => return 0x0
+17272|0x3f0000e8fd: Calling strlen("tr-TR") => return 0x5
+17272|0x3f0000e8fd: Calling strlen("tr-TR") => return 0x5
+17272|0x3f000127f2: Calling free(0x502DF470, 0x7223D4E11C, 0x148, ...) => return 0x50328AB4
+17272|0x3f00012829: Calling setlocale(0x1, 0x3F0006D9F6, 0x148, ...) => return 0x72241465A0
+17272|0x3f0000f905: Calling asprintf(0x7223D4E138, 0x3F00066F21, 0x5029D330, ...) => return 0x65
+17272|0x3f0000f91c: Calling __open64(0x5029E880, 0x0, 0x5029D330, ...) => return 0x3
+17272|0x3f0000f961: Calling __fxstat64(0x1, 0x3, 0x7223D4E140, ...) => return 0x0
+17272|0x3f0000f96e: Calling malloc(0x15CE, 0x3, 0x7223D4E140, ...) => return 0x502DF470
+17272|0x3f0000f9bd: Calling read(3, 0x502df470, 5582) => return 0x15CE[01 00 A2 05 00 01 10 01 20 01 ...] 
+17272|0x3f0000f991: Calling close(0x3, 0x502DF470, 0x15CE, ...) => return 0x0
+17272|0x3f0000f93d: Calling free(0x5029E880, 0x502DF470, 0x15CE, ...) => return 0x0
+17272|0x3f000370e5: Calling pthread_sigmask(0x0, 0x3F002889C0, 0x7223D4DFF0, ...) => return 0x0
+17272|0x3f00060134: Calling pthread_mutex_lock(0x3F002BB740, 0x3F002889C0, 0x7223D4DFF0, ...) => return 0x0
+17272|0x3f0005e7fc: Calling mmap(0x7ffe0000, 0x1000, 0x1, 0x32, -1, 0) =>0x7ffe0000
+ return 0x7FFE0000
+17272|0x3f0005c27e: Calling mmap((nil), 0x100000, 0x3, 0x22, -1, 0) =>0x60290000
+ return 0x60290000
+17272|0x3f0005c2c9: Calling memset(0x6030FFE0, 0x21, 0x1, ...) => return 0x6030FFE0
+17272|0x3f0005b6bd: Calling memmove(0x60180020, 0x60180010, 0x0, ...) => return 0x60180020
+17272|0x3f0003713e: Calling pthread_mutex_unlock(0x3F002BB740, 0x7223D4DFF0, 0xFFFF, ...) => return 0x0
+17272|0x3f00060330: Calling pthread_sigmask(0x2, 0x7223D4DFF0, 0x0, ...) => return 0x0
+17272|0x3f000370e5: Calling pthread_sigmask(0x0, 0x3F002889C0, 0x7223D4DFF0, ...) => return 0x0
+17272|0x3f00060134: Calling pthread_mutex_lock(0x3F002BB740, 0x3F002889C0, 0x7223D4DFF0, ...) => return 0x0
+17272|0x3f0005e67a: Calling mmap(0x7fde0000, 0x200000, 0x0, 0x32, -1, 0) =>0x7fde0000
+ return 0x7FDE0000
+17272|0x3f0005c2c9: Calling memset(0x6030FDE0, 0x3, 0x200, ...) => return 0x6030FDE0
+17272|0x3f0003713e: Calling pthread_mutex_unlock(0x3F002BB740, 0x7223D4DFF0, 0xFFFF, ...) => return 0x0
+17272|0x3f00060330: Calling pthread_sigmask(0x2, 0x7223D4DFF0, 0x0, ...) => return 0x0
+17272|0x3f000370e5: Calling pthread_sigmask(0x0, 0x3F002889C0, 0x7223D4DFF0, ...) => return 0x0
+17272|0x3f00060134: Calling pthread_mutex_lock(0x3F002BB740, 0x3F002889C0, 0x7223D4DFF0, ...) => return 0x0
+17272|0x3f0005cd2c: Calling __mprotect(0x7FFC0000, 0x20000, 0x3, ...) =>[[31mBOX64[0m] mprotect(0x7ffc0000, 0x20000, 0x3)
+ return 0x0
+17272|0x3f0005cd66: Calling memset(0x6030FFC0, 0x23, 0x20, ...) => return 0x6030FFC0
+17272|0x3f0003713e: Calling pthread_mutex_unlock(0x3F002BB740, 0x7223D4DFF0, 0x20, ...) => return 0x0
+17272|0x3f00060330: Calling pthread_sigmask(0x2, 0x7223D4DFF0, 0x0, ...) => return 0x0
+17272|0x3f00062c09: Calling __pthread_key_create(0x3F002BB680, 0x0, 0x3F00286B10, ...) => return 0x0
+17272|0x3f00062c13: Calling pthread_setspecific(0x2, 0x7FFC0000, 0x3F00286B10, ...) => return 0x0
+17272|0x3f0000e5ed: Calling setbuf(0x7224191B10, 0x0, 0x3F00286B10, ...) => return 0x7224191BF8
+17272|0x3f0000e5fe: Calling setbuf(0x7224191A30, 0x0, 0x3F00286B10, ...) => return 0x100202020
+17272|0x3f0000e636: Calling memcpy(0x7FFD2000, 0x0, 0x0, ...) => return 0x7FFD2000
+17272|0x3f0000e63e: Calling free(0x0, 0x0, 0x0, ...) => return 0x7FFD2000
+17272|0x3f00037987: Calling getenv("WINEARCH") => return 0x0(nil)
+17272|0x3f00037993: Calling getenv("WINESERVERSOCKET") => return 0x0(nil)
+17272|0x3f00037ce8: Calling getenv("WINEARCH") => return 0x0(nil)
+17272|0x3f00037d31: Calling __open64(0x3F0006BA50, 0x0, 0x0, ...) => return 0x3
+17272|0x3f00037d43: Calling chdir(0x5029DF90, 0x0, 0x0, ...) => return 0x0
+17272|0x3f00037e0a: Calling __xstat64(1, "." , 0x7223d4e180) => return 0x0
+17272|0x3f00037e20: Calling getuid(0x1, 0x3F0006BA50, 0x7223D4E180, ...) => return 0x2843
+17272|0x3f00037e47: Calling getuid(0x1, 0x3F0006BA50, 0x7223D4E180, ...) => return 0x2843
+17272|0x3f00037e67: Calling asprintf(0x7223D4E0E0, 0x3F00070CB8, 0x2843, ...) => return 0x23
+17272|0x3f00037e84: Calling mkdir("dosdevices", 511) => return 0xFFFFFFFFFFFFFFFF (errno=17:"File exists")
+17272|0x3f00037e91: Calling __errno_location() => return 0x72241D9C10 (errno=17:"File exists")
+17272|0x3f00037eb6: Calling __fcntl(0x3, 0x2, 0x1, ...) => return 0x0
+17272|0x3f00037ecb: Calling chdir(0x5029E8F0, 0x2, 0x1, ...) => return 0xFFFFFFFFFFFFFFFF
+17272|0x3f00037ed5: Calling __errno_location() => return 0x72241D9C10 (errno=2:"No such file or directory")
+17272|0x3f00025705: Calling strlen("/data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin") => return 0x48
+17272|0x3f00025710: Calling strlen("wineserver") => return 0xA
+17272|0x3f0002571a: Calling malloc(0x54, 0x3F0006D982, 0x0, ...) => return 0x5029E7D0
+17272|0x3f0002574b: Calling memcpy(0x5029E7D0, 0x5028B4B0, 0x48, ...) => return 0x5029E7D0
+17272|0x3f0002572d: Calling strcpy(0x5029E819, 0x3F0006D982, 0x48, ...) => return 0x5029E819
+17272|0x3f00028442: Calling posix_spawn(0x7223D4E04C, 0x5029E7D0, 0x0, ...) =>*** buffer overflow detected ***: terminated
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34bf2c4c]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c422d4]
+[[31mBOX64[0m] NativeBT: linux-vdso.so.1(__kernel_rt_sigreturn+0) [0x72241e2848]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(+0x8cf28) [0x722406cf28]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(gsignal+0x28) [0x7224018ac8]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(abort+0x28) [0x72240028b8]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(+0x7ff54) [0x722405ff54]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(__fprintf_chk+0) [0x72240e24a0]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(+0x101c94) [0x72240e1c94]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/lib/libc.so.6(__fread_chk+0x194) [0x72240e26f4]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c54b10]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64(my_posix_spawn+0xc0) [0x354ad508]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c96e44]
+[[31mBOX64[0m] NativeBT: /data/data/com.termux/files/usr/glibc/bin/box64() [0x34c27e90]
+[[31mBOX64[0m] NativeBT: [0x7223166960]
+[[31mBOX64[0m] EmulatedBT: box64(posix_spawn+0) [0x60031080]
+[[31mBOX64[0m] EmulatedBT: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so(start_server+122) [0x3f00028442]
+[[31mBOX64[0m] EmulatedBT: ??? [(nil)]
+[[31mBOX64[0m] 17272|SIGABRT @0x722406cf28 (posix_spawn) (x64pc=0x60031093/"box64/posix_spawn + 0x13", rsp=0x7223d4e038, stack=0x7223550000:0x7223d50000 own=(nil) fp=0x7223d4e04c), for accessing 0x284300004378 (code=-6/prot=0), db=(nil)((nil):(nil)/(nil):(nil)/???:clean, hash:0/0) handler=(nil)
+RSP-0x20:0x0000007223d4e050 RSP-0x18:0x0000007223d4e04c RSP-0x10:0x000000005029e8f0 RSP-0x08:0x0000003f0006d982
+RSP+0x00:0x0000003f00028442 RSP+0x08:0x0000000000000000 RSP+0x10:0x0000003f00287c60 RSP+0x18:0x000000005029e7d0
+RAX:0x000000005029e7d0 RCX:0x0000000000000000 RDX:0x0000000000000000 RBX:0x0000007223d4e050 
+RSP:0x0000007223d4e038 RBP:0x0000007223d4e04c RSI:0x000000005029e7d0 RDI:0x0000007223d4e04c 
+ R8:0x0000007223d4e050  R9:0x0000007223d4e410 R10:0x0000000000000004 R11:0x0000000000200000 
+R12:0x0000000036841440 R13:0x0000003f0006d982 R14:0x0000003f0006ba50 R15:0x0000000000136d11 
+ES:0x002b CS:0x0033 SS:0x002b DS:0x002b FS:0x0000 GS:0x0000 FSBASE=0x502cb030 GSBASE=(nil)
+
+/data/data/com.termux/files/home/.kiyamet/src/lib/common.sh: line 72: 17272 Aborted                    env LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE" "$@"
+[1;31m[hata][0m wineboot başarısız oldu (log: /data/data/com.termux/files/home/kiyamet-logs/20261202-142114-test-hepsi.log)
+[1;33m[uyarı][0m Adım 3 başarısız
+[1;36m[kiyamet][0m [4/5] İndirilenler'deki kurulum dosyalarının incelenmesi
+============================================================
+Dosya : Kiyamet_Launcher_Setup_v2.0.11.exe
+Boyut : 5.6 MB
+SHA256: 0ba6ea0a4625b5b1c09eaadc94e2f65669703954fb5aa2c344ba2f5653124ff9
+============================================================
+Tür   : PE EXE
+Mimari: x86 (32-bit)
+Arayüz: GUI (pencereli)
+.NET  : hayır
+Bölümler: .text, .rdata, .data, .ndata, .rsrc
+Ek veri (overlay): 5.6 MB  -> içinde sıkıştırılmış dosyalar olabilir
+İçe aktarılan DLL'ler: ADVAPI32.dll, SHELL32.dll, ole32.dll, COMCTL32.dll, USER32.dll, GDI32.dll, KERNEL32.dll
+
+Kurulum paketleyicisi: NSIS (Nullsoft)
+  Not: paketin içindeki launcher sıkıştırılmış olabilir; WebView2/.NET izleri
+  ancak kurulumdan sonra launcher'ın kendisi incelenince kesinleşir.
+
+WebView2 / Edge izleri: yok
+.NET hedef/çalışma zamanı izleri: yok
+
+Bilinen koruma yazılımı adları: geçmiyor
+
+Bu raporu kopyalayıp gönderebilirsiniz (log: ~/kiyamet-logs/).
+[1;36m[kiyamet][0m Kapatılıyor…
+[1;36m[kiyamet][0m Temizlendi.
+[1;36m[kiyamet][0m [5/5] Loglar paketleniyor ve GitHub'a gönderiliyor
+[1;36m[kiyamet][0m Loglar hazır: /data/data/com.termux/files/home/storage/downloads/KiyametLoglari/kiyamet-loglari-20261202-142123.zip
+[1;36m[kiyamet][0m Telefonda: İndirilenler/KiyametLoglari klasörü
