@@ -251,7 +251,11 @@ cmd_setup() {
     local stage="$WINEPREFIX_DIR/drive_c/KiyametKurulum"
     if ! { mkdir -p "$stage" && cp -f "$file" "$stage/"; }; then die "Kurulum dosyası kopyalanamadı."; fi
     file="$stage/$(basename "$file")"
+    start_memwatch
+    trap 'stop_memwatch' EXIT
     msg "Kurulum sihirbazı açılıyor. Termux:X11 ekranında adımları tamamlayın."
+    msg "Son sayfada \"Run Kiyamet Launcher\" / \"Çalıştır\" kutusu varsa İŞARETİNİ KALDIRIN;"
+    msg "launcher'ı kurulumdan sonra 'kiyamet' ile açacağız (bellek için)."
     wine_run_file "$file"   # .exe ve .msi için "start /unix" doğru programı seçer
     ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wineserver" -w )
     find_launcher save
@@ -510,7 +514,9 @@ cmd_wine_version() {
 
 # --- WebView2 -----------------------------------------------------------------
 WV2_GUID="{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"   # Microsoft'un belgelediği WebView2 Runtime istemci kimliği
-WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --single-process"
+# --js-flags=--jitless: V8 çalışma anında makine kodu üretmez; Box64 bu kodu da çevirmek zorunda
+# kalmadığı için bellek ve CPU kullanımı belirgin düşer (tablette WebView2 süreçleri 0,7-1,3 GB RSS).
+WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --single-process --renderer-process-limit=1 --js-flags=--jitless"
 
 conf_set() {   # conf_set ANAHTAR "değer"  (ayar dosyasında satırı değiştirir, yoksa ekler)
     local key="$1" val="$2"
