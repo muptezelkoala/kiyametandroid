@@ -6,12 +6,15 @@ Winlator'ın hazır derlenmiş Linux ortamı `/data/data/com.winlator/...` yolun
 165 dosya) ve native kaynak kodda bulunuyordu. ELF yorumlayıcı yolu,
 `ld.so.cache`, Wine, fontconfig, ALSA, PulseAudio ve Vortek ICD bu yolu kullanıyor.
 
-`tools/repackage_path.py` bu yolları `/data/data/com.kiyamet` olarak değiştirdi:
-- ikili dosyalarda C dizesi yerinde yazılıyor ve kalan bayt NUL ile dolduruluyor (dosya boyu değişmiyor),
-- metin dosyalarında düz değiştirme yapılıyor,
-- sembolik bağlantı hedefleri de güncelleniyor.
+`tools/repackage_path.py` bu yolları **aynı uzunlukta** kalacak şekilde
+`/data/data//com.kiyamet` olarak değiştirir. Linux'ta `//` ile `/` aynı yeri
+gösterir. Uzunluğun korunması şart: glibc'nin yükleyicisi (`ld.so`) varsayılan
+kütüphane klasörlerinin uzunluğunu derleme anında sabit olarak saklıyor.
+İlk denemede yol kısaltılıp NUL ile doldurulmuştu; bu, kütüphane aramasını
+bozdu ve Wine açılır açılmaz kapandı.
 
-Upstream Winlator'dan yeni varlık alınırsa betik yeniden çalıştırılmalı:
+Upstream Winlator'dan yeni varlık alınırsa betik **orijinal** arşivler üzerinde yeniden çalıştırılmalı ve
+`GameSetup.ASSETS_REVISION` artırılmalı (cihazdaki eski kurulum otomatik silinip yeniden kurulur):
 `python3 tools/repackage_path.py com.winlator com.kiyamet android/app/src/main/assets`
 
 Java paket adı (`namespace com.winlator`) bilerek değiştirilmedi, çünkü JNI

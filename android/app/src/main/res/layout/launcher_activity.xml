@@ -92,5 +92,13 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
         android:text="@string/kiyamet_licenses" />
+
+    <Button
+        android:id="@+id/BTSendLogs"
+        style="@style/ButtonNeutral"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/kiyamet_send_logs" />
 </LinearLayout>
 </ScrollView>

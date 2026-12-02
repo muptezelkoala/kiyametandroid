@@ -106,13 +106,18 @@ public class GuestProgramLauncherComponent extends EnvironmentComponent {
         if (!shmDir.isDirectory()) shmDir.mkdirs();
 
         String command = rootDir+"/usr/local/bin/box64 "+guestExecutable;
+        com.winlator.kiyamet.SessionLog.log("Komut: " + command);
+        com.winlator.kiyamet.SessionLog.log("Ortam: " + envVars.toString());
+        com.winlator.kiyamet.SessionLog.log("box64 var mı: " + new File(rootDir, "/usr/local/bin/box64").isFile());
 
-        return ProcessHelper.exec(command, envVars, rootDir, (status) -> {
+        int startedPid = ProcessHelper.exec(command, envVars, rootDir, (status) -> {
             synchronized (lock) {
                 pid = -1;
             }
             if (terminationCallback != null) terminationCallback.call(status);
         });
+        com.winlator.kiyamet.SessionLog.log(startedPid > 0 ? "Süreç başladı, pid " + startedPid : "Süreç BAŞLATILAMADI (exec hatası)");
+        return startedPid;
     }
 
     private void extractBox64File() {

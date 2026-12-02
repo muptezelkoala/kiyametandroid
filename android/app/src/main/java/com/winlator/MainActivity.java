@@ -93,6 +93,8 @@ public class MainActivity extends AppCompatActivity {
         btInstall.setOnClickListener((v) -> chooseAndRunInstaller());
         btOpenSite.setOnClickListener((v) -> openOfficialSite());
         findViewById(R.id.BTLicenses).setOnClickListener((v) -> (new AboutDialog(this)).show());
+        findViewById(R.id.BTSendLogs).setOnClickListener((v) -> sendLogs());
+        com.winlator.kiyamet.SessionLog.installCrashHandler(this);
 
         if (!requestAppPermissions()) startSetup();
     }
@@ -135,6 +137,18 @@ public class MainActivity extends AppCompatActivity {
     private void startSetup() {
         hideActionButtons();
         setStatus(R.string.kiyamet_status_checking_system, true);
+
+        // Paketlenmiş varlıklar (rootfs vb.) değiştiyse eski kurulumu bir kez sil.
+        final android.content.SharedPreferences prefs = androidx.preference.PreferenceManager.getDefaultSharedPreferences(this);
+        if (prefs.getInt("kiyamet_assets_revision", 0) != GameSetup.ASSETS_REVISION) {
+            setStatus(R.string.kiyamet_status_resetting, true);
+            Executors.newSingleThreadExecutor().execute(() -> {
+                com.winlator.core.FileUtils.delete(com.winlator.xenvironment.RootFS.find(this).getRootDir());
+                prefs.edit().putInt("kiyamet_assets_revision", GameSetup.ASSETS_REVISION).commit();
+                runOnUiThread(this::startSetup);
+            });
+            return;
+        }
 
         RootFSInstaller.installIfNeeded(this, (success) -> {
             if (!success) {
@@ -245,6 +259,27 @@ public class MainActivity extends AppCompatActivity {
             });
         });
         dialog.show();
+    }
+
+    private void sendLogs() {
+        setStatus(R.string.kiyamet_status_collecting_logs, true);
+        Executors.newSingleThreadExecutor().execute(() -> {
+            File zip = com.winlator.kiyamet.SessionLog.buildZip(this);
+            runOnUiThread(() -> {
+                progressBar.setVisibility(View.INVISIBLE);
+                if (zip == null) {
+                    AppUtils.showToast(this, R.string.kiyamet_error_logs);
+                    return;
+                }
+                tvStatus.setText(getString(R.string.kiyamet_logs_saved, "İndirilenler/KiyametLoglari/" + zip.getName()));
+                try {
+                    com.winlator.kiyamet.SessionLog.share(this, zip);
+                }
+                catch (Exception e) {
+                    AppUtils.showToast(this, R.string.kiyamet_error_logs);
+                }
+            });
+        });
     }
 
     private void openOfficialSite() {

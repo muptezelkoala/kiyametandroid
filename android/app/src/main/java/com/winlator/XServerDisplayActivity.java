@@ -157,6 +157,9 @@ public class XServerDisplayActivity extends AppCompatActivity implements Navigat
 
         NavigationView navigationView = findViewById(R.id.NavigationView);
         ProcessHelper.removeAllDebugCallbacks();
+        com.winlator.kiyamet.SessionLog.installCrashHandler(this);
+        com.winlator.kiyamet.SessionLog.startSession(this, "Oyun ekranı: " +
+            (getIntent().hasExtra("exec_path") ? "exec_path=" + getIntent().getStringExtra("exec_path") : "shortcut_path=" + getIntent().getStringExtra("shortcut_path")));
         boolean enableLogs = preferences.getBoolean("enable_wine_debug", false) || preferences.getInt("box64_logs", 0) >= 1;
         if (enableLogs) ProcessHelper.addDebugCallback(debugDialog = new DebugDialog(this));
         Menu menu = navigationView.getMenu();
@@ -424,6 +427,8 @@ public class XServerDisplayActivity extends AppCompatActivity implements Navigat
     }
 
     private void exit() {
+        com.winlator.kiyamet.SessionLog.log("Oyun ekranı kapatılıyor.");
+        com.winlator.kiyamet.SessionLog.endSession();
         winHandler.stop();
         if (environment != null) environment.stopEnvironmentComponents();
 
@@ -497,7 +502,8 @@ public class XServerDisplayActivity extends AppCompatActivity implements Navigat
 
         boolean enableWineDebug = preferences.getBoolean("enable_wine_debug", false);
         String wineDebugChannels = preferences.getString("wine_debug_channels", SettingsFragment.DEFAULT_WINE_DEBUG_CHANNELS);
-        envVars.put("WINEDEBUG", enableWineDebug && !wineDebugChannels.isEmpty() ? "+"+wineDebugChannels.replace(",", ",+") : "-all");
+        // Hata ayıklama kapalıyken bile Wine'ın "err" mesajları loglansın (fixme'ler gürültü olduğu için kapalı).
+        envVars.put("WINEDEBUG", enableWineDebug && !wineDebugChannels.isEmpty() ? "+"+wineDebugChannels.replace(",", ",+") : "fixme-all");
 
         FileUtils.clear(rootFS.getTmpDir());
 
@@ -552,7 +558,11 @@ public class XServerDisplayActivity extends AppCompatActivity implements Navigat
         }
 
         guestProgramLauncherComponent.setEnvVars(envVars);
-        guestProgramLauncherComponent.setTerminationCallback((status) -> exit());
+        guestProgramLauncherComponent.setTerminationCallback((status) -> {
+            com.winlator.kiyamet.SessionLog.log("Wine/Box64 süreci sonlandı, çıkış kodu: " + status);
+            exit();
+        });
+        com.winlator.kiyamet.SessionLog.log("Grafik: " + String.join(",", graphicsDriver) + ", DX: " + dxwrapper + ", ses: " + audioDriver + ", ekran: " + xServer.screenInfo);
         environment.addComponent(guestProgramLauncherComponent);
 
         if (isGenerateWineprefix()) {

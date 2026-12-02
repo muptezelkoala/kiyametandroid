@@ -381,4 +381,9 @@
     <string name="kiyamet_choose_setup_title">Kurulum Dosyasını Seçin</string>
     <string name="kiyamet_confirm_install">%1$s dosyası Wine içinde çalıştırılacak.\n\nKurulum sihirbazındaki adımları dokunarak (tek dokunuş = sol tık) tamamlayın. Bittiğinde dört parmakla dokunup menüden Çıkış\'ı seçin.\n\nOyun dosyalarına ve oyunun korumalarına hiçbir şekilde müdahale edilmez.</string>
     <string name="kiyamet_error_copy_setup">Kurulum dosyası kopyalanamadı. Depolama iznini ve boş alanı kontrol edip tekrar deneyin.</string>
+    <string name="kiyamet_send_logs">Log Gönder</string>
+    <string name="kiyamet_status_collecting_logs">Loglar toplanıyor…</string>
+    <string name="kiyamet_logs_saved">Loglar kaydedildi:\n%1$s</string>
+    <string name="kiyamet_error_logs">Loglar hazırlanamadı.</string>
+    <string name="kiyamet_status_resetting">Uygulama güncellendi; oyun ortamı yeniden kuruluyor…</string>
 </resources>

@@ -36,6 +36,8 @@ public final class GameSetup {
     public static final String DEFAULT_GRAPHICS_DRIVER = GraphicsDrivers.VORTEK + "," + GraphicsDrivers.GLADIO;
     public static final String DEFAULT_DXWRAPPER = DXWrappers.WINED3D;
     public static final String DEFAULT_SCREEN_SIZE = "1280x720";
+    /** assets içindeki rootfs/container arşivleri değiştiğinde artırın: eski kurulum silinip yeniden kurulur. */
+    public static final int ASSETS_REVISION = 2;
 
     private GameSetup() {}
 

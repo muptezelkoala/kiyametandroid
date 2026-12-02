@@ -89,7 +89,9 @@ public abstract class ProcessHelper {
 
             if (terminationCallback != null) createWaitForThread(process, terminationCallback);
         }
-        catch (Exception e) {}
+        catch (Exception e) {
+            com.winlator.kiyamet.SessionLog.log("exec hatası: " + command, e);
+        }
         return pid;
     }
 
