@@ -19,6 +19,7 @@ Kullanım: kiyamet [komut]
   prefix-init         Wine prefix'ini (yeniden) hazırla: win10, fontlar, Türkçe
   test-gl             X11 + VirGL grafik testini çalıştır (glxinfo)
   test-wine           Wine testini çalıştır (sürüm + winecfg penceresi)
+  test-hepsi          Tüm testleri soru sormadan çalıştır ve log zip'i üret
   doctor              Kurulumu kontrol et ve rapor ver
   logs                Logları zip'le (İndirilenler/KiyametLoglari)
   stop                Wine, X11, VirGL ve sesi kapat
@@ -240,6 +241,34 @@ cmd_test_wine() {
     echo "winecfg çıkış kodu: $?"
 }
 
+# Tüm testleri sırayla, soru sormadan çalıştırır ve sonunda log zip'i üretir.
+cmd_test_all() {
+    local ok=0
+    msg "[1/5] Kurulum kontrolü"; cmd_doctor || ok=1
+    msg "[2/5] Grafik testi"; cmd_test_gl || ok=1
+    msg "[3/5] Wine testi"
+    if check_wine; then
+        start_services; ensure_prefix
+        setup_wine_env
+        box64 --version; box64 "$WINE_DIR/bin/wine" --version
+        wine_cmd cmd /c echo Merhaba Wine
+        msg "20 saniyelik pencere testi (Termux:X11'de Not Defteri açılmalı)…"
+        timeout 20 "$KIYAMET_HOME/bin/wine" notepad; echo "notepad çıkış kodu: $? (124 = süre doldu, normal)"
+    else ok=1; fi
+    msg "[4/5] İndirilenler'deki kurulum dosyalarının incelenmesi"
+    local f seen=0
+    for f in "$HOME"/storage/downloads/*.exe "$HOME"/storage/downloads/*.msi; do
+        [ -f "$f" ] || continue
+        seen=1; python3 "$KIYAMET_SRC/lib/inspect.py" "$f"
+    done
+    [ "$seen" = 1 ] || warn "İndirilenler'de .exe/.msi bulunamadı (depolama izni verildi mi?)"
+    stop_all
+    msg "[5/5] Loglar paketleniyor"
+    cmd_logs
+    msg "Bitti. Yukarıda yazan zip dosyasını gönderin."
+    return $ok
+}
+
 cmd_doctor() {
     echo "--- Paketler ---"
     local p
@@ -287,6 +316,7 @@ case "$cmd" in
     prefix-init) start_log prefix-init; cmd_prefix_init ;;
     test-gl)    start_log test-gl;    cmd_test_gl ;;
     test-wine)  start_log test-wine;  cmd_test_wine ;;
+    test-hepsi) start_log test-hepsi; cmd_test_all ;;
     play)       start_log play;       cmd_play ;;
     *) usage; exit 1 ;;
 esac

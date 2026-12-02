@@ -104,11 +104,7 @@ cat <<'EOF'
 Sıradaki adımlar:
   1) Termux:X11 uygulaması kurulu değilse GitHub'dan kurun:
      https://github.com/termux/termux-x11/releases  (app-arm64-v8a-debug.apk)
-  2) Testler:
-       kiyamet doctor
-       kiyamet test-gl
-       kiyamet test-wine
-  3) Kurulum dosyasını inceleyin (değiştirmez):
-       kiyamet inspect ~/storage/downloads/<kurulum dosyası>
+  2) Tüm testler tek komutta (sonunda gönderilecek zip'i üretir):
+       kiyamet test-hepsi
   Sorun olursa:  kiyamet logs   (İndirilenler/KiyametLoglari'na zip bırakır)
 EOF
