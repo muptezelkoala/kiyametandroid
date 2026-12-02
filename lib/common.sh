@@ -79,8 +79,18 @@ glibc_run() { env LANG="$WINE_LOCALE" LC_ALL="$WINE_LOCALE" "$@"; }
 # LD_LIBRARY_PATH hiç ayarlanmaz; glibc bin klasörü de PATH'in SONUNA eklenir.
 setup_wine_env() {
     # termux-exec (bionic) glibc programlarını bozar
-    unset LD_PRELOAD LD_LIBRARY_PATH
-    export PATH="$KIYAMET_HOME/bin:$PATH:$GLIBC_PREFIX/bin"
+    unset LD_PRELOAD LD_LIBRARY_PATH BOX64_BASH
+    # glibc "bin" klasörü PATH'e EKLENMEZ (ve varsa çıkarılır): Termux'un box64-glibc 0.4.4
+    # paketi orada "box64-bash" bulunca FileIsShell() içinde 20 baytlık arabelleğe uzun bir
+    # imza okuyup "buffer overflow detected" ile çöküyor (Wine her program başlattığında).
+    # box64 ve glxinfo zaten tam yoluyla çağrılıyor.
+    local p newpath="" _parts
+    IFS=: read -r -a _parts <<<"$PATH"
+    for p in "${_parts[@]}"; do
+        [ "$p" = "$GLIBC_PREFIX/bin" ] && continue
+        newpath="${newpath:+$newpath:}$p"
+    done
+    export PATH="$KIYAMET_HOME/bin:$newpath"
     export WINEPREFIX="$WINEPREFIX_DIR"
     export WINE="$KIYAMET_HOME/bin/wine" WINESERVER="$KIYAMET_HOME/bin/wineserver"
     export WINE_CA_CERT_PATH="$GLIBC_PREFIX/etc/ssl/certs"

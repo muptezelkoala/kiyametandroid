@@ -248,8 +248,21 @@ cmd_test_gl() {
     # glxinfo hata verdiğinde de 0 dönebiliyor: başarıyı çıktıdan anla.
     if grep -q "OpenGL renderer" <<<"$out"; then msg "Grafik testi BAŞARILI."; return 0; fi
 
-    # Başarısızsa: hangi ayarın sorunlu olduğunu ayırmak için varyantları dene (yalnızca tanı).
-    warn "Varsayılan ayarlar başarısız; tanı varyantları deneniyor…"
+    # Başarısızsa: sorunun X sunucusunda mı, glibc Mesa'da mı olduğunu ayırmak için tanı.
+    warn "Varsayılan ayarlar başarısız; tanı bilgisi toplanıyor…"
+    echo "--- X sunucusu eklentileri (GLX var mı?) ---"
+    if command -v xdpyinfo >/dev/null 2>&1; then
+        xdpyinfo -display :0 2>&1 | sed -n '/number of extensions/,/default screen/p'
+    else echo "(xdpyinfo yok)"; fi
+    echo "--- Termux'un kendi (bionic) Mesa'sı ile glxinfo ---"
+    if [ -x "$PREFIX/bin/glxinfo" ]; then
+        GALLIUM_DRIVER=virpipe MESA_GL_VERSION_OVERRIDE=4.0 timeout 20 "$PREFIX/bin/glxinfo" -B 2>&1 | head -n 20
+    else echo "(bionic glxinfo yok)"; fi
+    echo "--- glibc GLX/glvnd dosyaları ---"
+    # shellcheck disable=SC2012
+    ls -1 "$GLIBC_PREFIX"/lib/libGLX* "$GLIBC_PREFIX"/lib/libGL.so* "$GLIBC_PREFIX"/lib/dri/*virpipe* \
+          "$GLIBC_PREFIX"/lib/dri/*swrast* 2>&1 | head -n 20
+    warn "glibc glxinfo varyantları deneniyor…"
     local v
     for v in "GALLIUM_DRIVER=virpipe LIBGL_ALWAYS_SOFTWARE=1" \
              "GALLIUM_DRIVER=virpipe LIBGL_DRI3_DISABLE=1" \
