@@ -5,7 +5,7 @@ android {
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.winlator' // TODO(kiyamet): rootfs sabit yol içeriyor, bkz. KIYAMET_NOTES.md
+        applicationId 'com.kiyamet' // assets içindeki sabit yollar tools/repackage_path.py ile bu ada çevrildi
         minSdkVersion 26
         targetSdkVersion 28
         versionCode((System.getenv('GITHUB_RUN_NUMBER') ?: '1') as Integer)

@@ -1,17 +1,21 @@
 # Kıyametin Öncüleri başlatıcısı: geliştirme notları
 
-## Paket adı (applicationId) engeli
-Winlator'ın hazır derlenmiş Linux ortamı (`app/app/src/main/assets/rootfs.tzst`)
-`/data/data/com.winlator/...` yolunu 165 dosyada sabit olarak içeriyor:
-ELF yorumlayıcı yolu (`ld-linux-aarch64.so.1`), `ld.so.cache`, Wine (`ntdll.so`,
-`wineserver`), fontconfig, ALSA, PulseAudio. Ayrıca native kodda da geçiyor
-(`cpp/*/include/*.h`, `android_alsa`, `vortek`, `gladio`).
+## Paket adı: `com.kiyamet`
+Winlator'ın hazır derlenmiş Linux ortamı `/data/data/com.winlator/...` yolunu
+458 yerde sabit olarak içeriyordu. Bunlar 8 `.tzst` arşivinde (rootfs içinde
+165 dosya) ve native kaynak kodda bulunuyordu. ELF yorumlayıcı yolu,
+`ld.so.cache`, Wine, fontconfig, ALSA, PulseAudio ve Vortek ICD bu yolu kullanıyor.
 
-Bu yüzden applicationId şimdilik `com.winlator` olarak kalıyor. Seçenekler:
-1. `com.winlator` olarak kalmak. En güvenli yol, ama cihazdaki gerçek Winlator ile aynı anda kurulamaz.
-2. Aynı uzunlukta (12 karakter) bir ad seçip derleme sırasında tüm `.tzst`
-   arşivlerini ve native başlık dosyalarını bayt düzeyinde yamalamak (ör. `com.kiyametl`).
-3. glibc, Wine ve Mesa'yı yeni önekle sıfırdan derlemek. Bu ortamda mümkün değil.
+`tools/repackage_path.py` bu yolları `/data/data/com.kiyamet` olarak değiştirdi:
+- ikili dosyalarda C dizesi yerinde yazılıyor ve kalan bayt NUL ile dolduruluyor (dosya boyu değişmiyor),
+- metin dosyalarında düz değiştirme yapılıyor,
+- sembolik bağlantı hedefleri de güncelleniyor.
+
+Upstream Winlator'dan yeni varlık alınırsa betik yeniden çalıştırılmalı:
+`python3 tools/repackage_path.py com.winlator com.kiyamet android/app/src/main/assets`
+
+Java paket adı (`namespace com.winlator`) bilerek değiştirilmedi, çünkü JNI
+fonksiyon adları bu ada bağlı. Yalnızca `applicationId` değişti.
 
 ## Doğrulanamayanlar
 - kiyametoyun.net bu geliştirme ortamından erişilebilir değil. Launcher'ın türü,
