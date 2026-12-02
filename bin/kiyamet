@@ -433,7 +433,8 @@ conf_set() {   # conf_set ANAHTAR "değer"  (ayar dosyasında satırı değişti
 # Kurulu Fixed Version runtime'ı bulur: "<unix klasörü>|<sürüm>|<mimari>"
 wv2_find() {
     local d exe
-    for d in "$WINEPREFIX_DIR"/drive_c/WebView2/*/; do
+    # Önce x64 (launcher 64-bit), sonra diğerleri
+    for d in "$WINEPREFIX_DIR"/drive_c/WebView2/*-x64/ "$WINEPREFIX_DIR"/drive_c/WebView2/*/; do
         exe="$(find "$d" -maxdepth 2 -iname msedgewebview2.exe 2>/dev/null | head -n 1)"
         [ -n "$exe" ] || continue
         local base; base="$(basename "$d")"     # ör. 135.0.3179.98-x86
@@ -460,20 +461,23 @@ cmd_webview2() {
                 [ -n "$cab" ] && msg "Bulunan dosya: $(basename "$cab")"
             fi
             [ -f "$cab" ] || die "WebView2 CAB dosyası bulunamadı: ${cab:-İndirilenler klasöründe yok}
-Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/webview2/ → Fixed Version → x86"
+Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/webview2/ → Fixed Version → x64"
             local base ver arch
             base="$(basename "$cab")"
             [[ "$base" =~ FixedVersionRuntime\.([0-9.]+)\.(x86|x64|arm64)\.cab$ ]] \
                 || die "Beklenen ad: Microsoft.WebView2.FixedVersionRuntime.<sürüm>.<x86|x64>.cab (verilen: $base)"
             ver="${BASH_REMATCH[1]}"; arch="${BASH_REMATCH[2]}"
-            [ "$arch" = "x86" ] || warn "Launcher 32-bit; WebView2'nin x86 sürümü gerekir (verilen: $arch)."
+            # WebView2 mimarisi launcher'ın mimarisiyle aynı olmalı. Kurulum dosyası 32-bit olsa da
+            # kurulan kiyamet-launcher.exe 64-bit (tablet logu: 0x140000000'a yüklendi) -> x64 gerekir.
+            [ "$arch" = "x64" ] || warn "Kiyamet launcher 64-bit; WebView2'nin x64 sürümü gerekir (verilen: $arch)."
             ensure_prefix
             local dest="$WINEPREFIX_DIR/drive_c/WebView2/$ver-$arch"
             rm -rf "$dest"; mkdir -p "$dest"
             msg "Açılıyor: $base → C:\\WebView2\\$ver-$arch"
             cabextract -q -d "$dest" "$cab" || die "CAB açılamadı."
-            local f; f="$(wv2_find)" || die "msedgewebview2.exe bulunamadı (CAB içeriği beklenmedik)."
-            local win; win="$(wine_cmd winepath -w "${f%%|*}" 2>/dev/null | tr -d '\r' | tail -n 1)"
+            local exe; exe="$(find "$dest" -maxdepth 2 -iname msedgewebview2.exe 2>/dev/null | head -n 1)"
+            [ -n "$exe" ] || die "msedgewebview2.exe bulunamadı (CAB içeriği beklenmedik)."
+            local win; win="$(wine_cmd winepath -w "$(dirname "$exe")" 2>/dev/null | tr -d '\r' | tail -n 1)"
             [ -n "$win" ] || die "Windows yolu çevrilemedi."
             conf_set WEBVIEW2_DIR "$win"
             msg "3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=$win (sürüm $ver, $arch)"
