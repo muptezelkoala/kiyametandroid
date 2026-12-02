@@ -564,6 +564,27 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             done
             msg "3c tamam: WebView2 Runtime $ver kayıtlı ve 'C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\$ver' altında."
             ;;
+        test)   # Tanı: değişkenler Windows programlarına ulaşıyor mu, kayıt defteri ne durumda?
+            echo "--- Ayarlar ---"; echo "WEBVIEW2_DIR=$WEBVIEW2_DIR"; echo "WEBVIEW2_ARGS=$WEBVIEW2_ARGS"
+            echo "--- Wine içindeki bir Windows programının gördüğü WEBVIEW2 değişkenleri ---"
+            wine_cmd cmd /c set WEBVIEW2 2>/dev/null | tr -d '\r' | grep -i webview2 || echo "  (hiçbiri görünmüyor)"
+            echo "--- Kayıt: WebView2 Runtime (EdgeUpdate\\Clients) ---"
+            local k
+            for k in "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID" \
+                     "HKCU\\Software\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID"; do
+                echo "$k:"; wine_cmd reg query "$k" 2>/dev/null | tr -d '\r' | grep -E 'pv|location' || echo "  yok"
+            done
+            echo "--- Kayıt: WebView2 ilkeleri (Policies\\Microsoft\\Edge\\WebView2) ---"
+            for k in "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\WebView2" "HKCU\\Software\\Policies\\Microsoft\\Edge\\WebView2"; do
+                echo "$k:"; wine_cmd reg query "$k" /s 2>/dev/null | tr -d '\r' | grep -v '^$' || echo "  yok"
+            done
+            echo "--- EdgeUpdate servisi (kurulum sırasında yarım kalan) ---"
+            wine_cmd sc qc edgeupdate 2>/dev/null | tr -d '\r' | grep -E 'START_TYPE|BINARY' || echo "  yok"
+            echo "--- Kurulu dosyalar ---"
+            find "$WINEPREFIX_DIR/drive_c/WebView2" "$WINEPREFIX_DIR/drive_c/Program Files (x86)/Microsoft" \
+                 -maxdepth 3 -iname 'msedgewebview2.exe' -o -maxdepth 3 -iname 'MicrosoftEdgeUpdate.exe' 2>/dev/null \
+                 | sed "s|$WINEPREFIX_DIR/drive_c/|  C:/|"
+            ;;
         kayit-sil)
             local k
             for k in "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID" \
@@ -572,7 +593,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             done
             msg "3c kayıtları silindi."
             ;;
-        *) die "Kullanım: kiyamet webview2 [durum|kur <cab>|arguman ac|kapat|kayit|kayit-sil]" ;;
+        *) die "Kullanım: kiyamet webview2 [durum|test|kur <cab>|arguman ac|kapat|kayit|kayit-sil]" ;;
     esac
 }
 
