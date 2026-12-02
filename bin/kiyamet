@@ -32,14 +32,27 @@ EOF
 # --- Servisler ------------------------------------------------------------
 X11_SOCKET="$PREFIX/tmp/.X11-unix/X0"
 
+X11_PATTERN='com.termux.x11.CmdEntryPoint|termux-x11 :0'
+x11_running() { pgrep -f "$X11_PATTERN" >/dev/null 2>&1; }
+
 start_x11() {
-    if [ ! -S "$X11_SOCKET" ] || ! pgrep -f 'com.termux.x11' >/dev/null; then
+    if x11_running && [ -S "$X11_SOCKET" ]; then
+        msg "Termux:X11 zaten çalışıyor."
+    else
+        if x11_running; then
+            # Soketi kaybolmuş ama hâlâ çalışan eski sunucu: yenisi "already running" der.
+            warn "Yarım kalmış eski X sunucusu kapatılıyor…"
+            pkill -f "$X11_PATTERN" 2>/dev/null; sleep 1
+        fi
         msg "Termux:X11 başlatılıyor…"
-        rm -f "$X11_SOCKET"
+        rm -f "$X11_SOCKET" "$PREFIX/tmp/.X0-lock"
         termux-x11 :0 -ac >>"$LOG_DIR/termux-x11.log" 2>&1 &
         local i
-        for i in $(seq 1 30); do [ -S "$X11_SOCKET" ] && break; sleep 0.5; done
-        [ -S "$X11_SOCKET" ] || die "Termux:X11 başlamadı. Termux:X11 uygulaması kurulu mu? (bkz. README)"
+        for i in $(seq 1 40); do [ -S "$X11_SOCKET" ] && break; sleep 0.5; done
+        if [ ! -S "$X11_SOCKET" ]; then
+            echo "--- termux-x11.log (son satırlar) ---"; tail -n 15 "$LOG_DIR/termux-x11.log" 2>/dev/null
+            die "Termux:X11 başlamadı (yukarıdaki satırlara bakın)."
+        fi
     fi
     am start --user 0 -n com.termux.x11/com.termux.x11.MainActivity >/dev/null 2>&1 || \
         warn "Termux:X11 uygulaması öne getirilemedi; elle açın."
@@ -74,8 +87,8 @@ stop_all() {
     fi
     pkill -f virgl_test_server 2>/dev/null
     pulseaudio --kill 2>/dev/null
-    pkill -f 'com.termux.x11' 2>/dev/null
-    rm -f "$X11_SOCKET"
+    pkill -f "$X11_PATTERN" 2>/dev/null
+    rm -f "$X11_SOCKET" "$PREFIX/tmp/.X0-lock"
     msg "Temizlendi."
 }
 
