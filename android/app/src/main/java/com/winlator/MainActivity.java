@@ -31,6 +31,10 @@ import com.winlator.core.PreloaderDialog;
 import com.winlator.kiyamet.GameSetup;
 import com.winlator.xenvironment.RootFSInstaller;
 
+import java.io.File;
+import java.util.ArrayList;
+import java.util.concurrent.Executors;
+
 /**
  * Kıyametin Öncüleri başlatıcısının tek ana ekranı: Aç -> (ilk sefer) kurulum -> Oyna.
  * "edit_input_controls" ile açıldığında XServerDisplayActivity için kontrol profili düzenleyicisini barındırır.
@@ -50,7 +54,11 @@ public class MainActivity extends AppCompatActivity {
     private ProgressBar progressBar;
     private Button btPlay;
     private Button btRetry;
+    private Button btInstall;
+    private Button btOpenSite;
     private Container container;
+    private File launcherShortcut;
+    private ArrayList<File> setupCandidates = new ArrayList<>();
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -77,9 +85,13 @@ public class MainActivity extends AppCompatActivity {
         progressBar = findViewById(R.id.ProgressBar);
         btPlay = findViewById(R.id.BTPlay);
         btRetry = findViewById(R.id.BTRetry);
+        btInstall = findViewById(R.id.BTInstall);
+        btOpenSite = findViewById(R.id.BTOpenSite);
 
         btPlay.setOnClickListener((v) -> launchGame());
         btRetry.setOnClickListener((v) -> startSetup());
+        btInstall.setOnClickListener((v) -> chooseAndRunInstaller());
+        btOpenSite.setOnClickListener((v) -> openOfficialSite());
         findViewById(R.id.BTLicenses).setOnClickListener((v) -> (new AboutDialog(this)).show());
 
         if (!requestAppPermissions()) startSetup();
@@ -91,20 +103,37 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void setStatus(int textResId, boolean busy) {
-        tvStatus.setText(textResId);
+        setStatus(getString(textResId), busy);
+    }
+
+    private void setStatus(String text, boolean busy) {
+        tvStatus.setText(text);
         progressBar.setVisibility(busy ? View.VISIBLE : View.INVISIBLE);
     }
 
-    private void showError(int textResId) {
-        setStatus(textResId, false);
+    private void hideActionButtons() {
         btPlay.setEnabled(false);
+        btRetry.setVisibility(View.GONE);
+        btInstall.setVisibility(View.GONE);
+        btOpenSite.setVisibility(View.GONE);
+    }
+
+    private void showError(int textResId) {
+        hideActionButtons();
+        setStatus(textResId, false);
         btRetry.setVisibility(View.VISIBLE);
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        // Kurulum sihirbazından dönüldüğünde oluşan launcher kısayolunu yakala.
+        if (!editInputControls && container != null && launcherShortcut == null) refreshGameState();
     }
 
     /** Kurulum zinciri: sistem dosyaları (rootfs) -> oyun container'ı -> hazır. */
     private void startSetup() {
-        btRetry.setVisibility(View.GONE);
-        btPlay.setEnabled(false);
+        hideActionButtons();
         setStatus(R.string.kiyamet_status_checking_system, true);
 
         RootFSInstaller.installIfNeeded(this, (success) -> {
@@ -120,17 +149,118 @@ public class MainActivity extends AppCompatActivity {
                     return;
                 }
                 this.container = container;
-                setStatus(R.string.kiyamet_status_ready, false);
-                btPlay.setEnabled(true);
+                refreshGameState();
             });
         });
     }
 
+    /** Launcher kurulu mu, değilse kurulum dosyası var mı? Ekranı buna göre günceller. */
+    private void refreshGameState() {
+        hideActionButtons();
+        launcherShortcut = GameSetup.getSavedLauncherShortcut(container);
+
+        if (launcherShortcut == null) {
+            ArrayList<File> shortcuts = GameSetup.findLauncherShortcuts(container);
+            if (shortcuts.size() == 1 || (!shortcuts.isEmpty() && GameSetup.isGameNamed(shortcuts.get(0)))) {
+                launcherShortcut = shortcuts.get(0);
+                GameSetup.saveLauncherShortcut(container, launcherShortcut);
+            }
+            else if (!shortcuts.isEmpty()) {
+                askWhichShortcut(shortcuts);
+                return;
+            }
+        }
+
+        if (launcherShortcut != null) {
+            setStatus(getString(R.string.kiyamet_status_ready_with, GameSetup.displayName(launcherShortcut)), false);
+            btPlay.setEnabled(true);
+            btInstall.setText(R.string.kiyamet_reinstall);
+            btInstall.setVisibility(View.VISIBLE);
+            return;
+        }
+
+        setupCandidates = GameSetup.findSetupCandidates();
+        btInstall.setText(R.string.kiyamet_install);
+        if (!setupCandidates.isEmpty()) {
+            setStatus(getString(R.string.kiyamet_status_setup_found, setupCandidates.get(0).getName()), false);
+            btInstall.setVisibility(View.VISIBLE);
+        }
+        else {
+            setStatus(R.string.kiyamet_status_setup_missing, false);
+            btOpenSite.setVisibility(View.VISIBLE);
+            btRetry.setVisibility(View.VISIBLE);
+        }
+    }
+
+    private void askWhichShortcut(ArrayList<File> shortcuts) {
+        String[] names = new String[shortcuts.size()];
+        for (int i = 0; i < names.length; i++) names[i] = GameSetup.displayName(shortcuts.get(i));
+        setStatus(R.string.kiyamet_status_choose_shortcut, false);
+        ContentDialog.showSelectionList(this, R.string.kiyamet_choose_shortcut_title, names, false, (positions) -> {
+            if (positions.isEmpty()) return;
+            GameSetup.saveLauncherShortcut(container, shortcuts.get(positions.get(0)));
+            refreshGameState();
+        });
+    }
+
+    private void chooseAndRunInstaller() {
+        if (setupCandidates.isEmpty()) setupCandidates = GameSetup.findSetupCandidates();
+        if (setupCandidates.isEmpty()) {
+            ContentDialog.alert(this, R.string.kiyamet_status_setup_missing, null);
+            return;
+        }
+        if (setupCandidates.size() == 1) {
+            confirmAndRunInstaller(setupCandidates.get(0));
+            return;
+        }
+        String[] names = new String[setupCandidates.size()];
+        for (int i = 0; i < names.length; i++) names[i] = setupCandidates.get(i).getName();
+        ContentDialog.showSelectionList(this, R.string.kiyamet_choose_setup_title, names, false, (positions) -> {
+            if (!positions.isEmpty()) confirmAndRunInstaller(setupCandidates.get(positions.get(0)));
+        });
+    }
+
+    private void confirmAndRunInstaller(final File setupFile) {
+        ContentDialog dialog = new ContentDialog(this);
+        dialog.setMessage(getString(R.string.kiyamet_confirm_install, setupFile.getName()));
+        dialog.setOnConfirmCallback(() -> {
+            hideActionButtons();
+            setStatus(R.string.kiyamet_status_copying_setup, true);
+            Executors.newSingleThreadExecutor().execute(() -> {
+                final File copied = GameSetup.copyInstallerIntoContainer(container, setupFile);
+                runOnUiThread(() -> {
+                    if (copied == null) {
+                        showError(R.string.kiyamet_error_copy_setup);
+                        return;
+                    }
+                    // Eski kısayol kaydını sil: kurulumdan sonra yenisi aranacak.
+                    GameSetup.saveLauncherShortcut(container, null);
+                    launcherShortcut = null;
+                    setStatus(R.string.kiyamet_status_installer_running, false);
+                    Intent intent = new Intent(this, XServerDisplayActivity.class);
+                    intent.putExtra("container_id", container.id);
+                    intent.putExtra("exec_path", copied.getPath());
+                    startActivity(intent);
+                });
+            });
+        });
+        dialog.show();
+    }
+
+    private void openOfficialSite() {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(GameSetup.OFFICIAL_SITE)));
+        }
+        catch (Exception e) {
+            AppUtils.showToast(this, GameSetup.OFFICIAL_SITE);
+        }
+    }
+
     private void launchGame() {
-        if (container == null) return;
+        if (container == null || launcherShortcut == null) return;
         Intent intent = new Intent(this, XServerDisplayActivity.class);
         intent.putExtra("container_id", container.id);
-        // (b) aşamasında burada resmi launcher'ın yolu "exec_path" olarak verilecek.
+        intent.putExtra("shortcut_path", launcherShortcut.getPath());
         startActivity(intent);
     }
 

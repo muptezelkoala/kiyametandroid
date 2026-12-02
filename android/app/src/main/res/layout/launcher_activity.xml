@@ -1,9 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
+<ScrollView
     xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fitsSystemWindows="true"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
     android:gravity="center"
     android:orientation="vertical"
     android:padding="24dp">
@@ -54,6 +59,24 @@
         android:textSize="20sp" />
 
     <Button
+        android:id="@+id/BTInstall"
+        style="@style/ButtonNeutral"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/kiyamet_install"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/BTOpenSite"
+        style="@style/ButtonNeutral"
+        android:layout_width="240dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/kiyamet_open_site"
+        android:visibility="gone" />
+
+    <Button
         android:id="@+id/BTRetry"
         style="@style/ButtonNeutral"
         android:layout_width="240dp"
@@ -70,3 +93,4 @@
         android:layout_marginTop="12dp"
         android:text="@string/kiyamet_licenses" />
 </LinearLayout>
+</ScrollView>

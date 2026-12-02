@@ -368,4 +368,17 @@
     <string name="kiyamet_status_ready">Hazır</string>
     <string name="kiyamet_error_container">Oyun ortamı oluşturulamadı. Cihazda en az 3 GB boş alan olduğundan emin olup tekrar deneyin.</string>
     <string name="kiyamet_error_storage_permission">Oyun dosyalarını kaydedebilmek için depolama izni gerekiyor. Uygulama kapatılacak; izni verip tekrar açın.</string>
+    <string name="kiyamet_install">Kurulumu Başlat</string>
+    <string name="kiyamet_reinstall">Launcher\'ı Yeniden Kur</string>
+    <string name="kiyamet_open_site">Resmi Siteyi Aç</string>
+    <string name="kiyamet_status_ready_with">Hazır: %1$s</string>
+    <string name="kiyamet_status_setup_found">Kurulum dosyası bulundu:\n%1$s</string>
+    <string name="kiyamet_status_setup_missing">İndirilenler klasöründe oyunun kurulum dosyası (.exe veya .msi) bulunamadı.\n\nKurulum dosyasını resmi siteden İndirilenler klasörüne indirip Tekrar Dene\'ye dokunun.</string>
+    <string name="kiyamet_status_copying_setup">Kurulum dosyası hazırlanıyor…</string>
+    <string name="kiyamet_status_installer_running">Kurulum sihirbazı açılıyor. Kurulum bittiğinde Çıkış ile bu ekrana dönün.</string>
+    <string name="kiyamet_status_choose_shortcut">Birden fazla kısayol bulundu. Oyunu başlatan launcher\'ı seçin.</string>
+    <string name="kiyamet_choose_shortcut_title">Launcher\'ı Seçin</string>
+    <string name="kiyamet_choose_setup_title">Kurulum Dosyasını Seçin</string>
+    <string name="kiyamet_confirm_install">%1$s dosyası Wine içinde çalıştırılacak.\n\nKurulum sihirbazındaki adımları dokunarak (tek dokunuş = sol tık) tamamlayın. Bittiğinde dört parmakla dokunup menüden Çıkış\'ı seçin.\n\nOyun dosyalarına ve oyunun korumalarına hiçbir şekilde müdahale edilmez.</string>
+    <string name="kiyamet_error_copy_setup">Kurulum dosyası kopyalanamadı. Depolama iznini ve boş alanı kontrol edip tekrar deneyin.</string>
 </resources>
