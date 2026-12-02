@@ -1,0 +1,45 @@
+THIRD-PARTY NOTICES / ÜÇÜNCÜ TARAF BİLDİRİMLERİ
+================================================
+
+Kıyametin Öncüleri Android başlatıcısı, Winlator projesinin değiştirilmiş bir
+sürümüdür. Bu depo ve üretilen APK aşağıdaki bileşenleri içerir. Her bileşen
+kendi lisansına tabidir. Kökteki LICENSE dosyası (GNU LGPL-2.1) Winlator'dan
+devralınan ve değiştirilen kaynak kod için geçerlidir.
+
+This project is a modified version of Winlator. Each component below is
+distributed under its own license.
+
+NO GAME FILES ARE INCLUDED. / OYUN DOSYASI İÇERMEZ.
+The official "Kıyametin Öncüleri" launcher is downloaded only from the official
+website, only after explicit user consent, and is never redistributed.
+
+----------------------------------------------------------------------------
+Component                     | License          | Source
+----------------------------------------------------------------------------
+Winlator (app)                | LGPL-2.1         | https://github.com/brunodev85/winlator
+                              |                  | https://github.com/brunodev85/winlator-app
+Vortek                        | LGPL-2.1         | https://github.com/brunodev85/vortek
+Gladio                        | LGPL-2.1         | https://github.com/brunodev85/gladio
+Wine 10.10 (custom build)     | LGPL-2.1+        | https://www.winehq.org
+Wine Mono / Wine Gecko        | MIT/LGPL/MPL-2.0 | https://gitlab.winehq.org/wine (not bundled in APK)
+GNU C Library + Termux patches| LGPL-2.1+        | https://github.com/termux-pacman/glibc-packages
+Box64                         | MIT              | https://github.com/ptitSeb/box64
+DXVK                          | zlib             | https://github.com/doitsujin/dxvk
+Mesa (VirGL, Zink, Turnip)    | MIT              | https://www.mesa3d.org
+virglrenderer                 | MIT              | https://gitlab.freedesktop.org/virgl/virglrenderer
+VKD3D-Proton / vkd3d          | LGPL-2.1         | https://github.com/HansKristian-Work/vkd3d-proton
+CNC DDraw                     | MIT              | https://github.com/FunkyFr3sh/cnc-ddraw
+PulseAudio                    | LGPL-2.1+        | https://www.freedesktop.org/wiki/Software/PulseAudio/
+alsa-lib                      | LGPL-2.1+        | https://github.com/alsa-project/alsa-lib
+zstd-jni                      | BSD-2-Clause     | https://github.com/luben/zstd-jni
+Apache Commons Compress       | Apache-2.0       | https://commons.apache.org/proper/commons-compress/
+XZ for Java                   | Public domain    | https://tukaani.org/xz/java.html
+AndroidX, Material Components | Apache-2.0       | https://developer.android.com/jetpack/androidx
+----------------------------------------------------------------------------
+
+LGPL-2.1 obligations: the complete corresponding source code of the modified
+Winlator application is published in this repository (and its "app"
+submodule). Users may replace the LGPL components with modified versions.
+
+Bileşenler sonraki aşamalarda APK'dan çıkarıldıkça (ör. Turnip, Zink, VKD3D,
+CNC DDraw) bu liste güncellenecektir.
