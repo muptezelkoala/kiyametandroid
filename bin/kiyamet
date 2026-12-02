@@ -514,6 +514,7 @@ cmd_wine_version() {
 
 # --- WebView2 -----------------------------------------------------------------
 WV2_GUID="{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"   # Microsoft'un belgelediği WebView2 Runtime istemci kimliği
+WV2_APP_EXE="kiyamet-launcher.exe"                  # kurulan launcher'ın dosya adı (tablet logu)
 # --js-flags=--jitless: V8 çalışma anında makine kodu üretmez; Box64 bu kodu da çevirmek zorunda
 # kalmadığı için bellek ve CPU kullanımı belirgin düşer (tablette WebView2 süreçleri 0,7-1,3 GB RSS).
 WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --single-process --renderer-process-limit=1 --js-flags=--jitless"
@@ -581,9 +582,19 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             msg "3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=$win (sürüm $ver, $arch)"
             ;;
         arguman)   # 3b: Chromium bayrakları
+            # İki kanal: ortam değişkeni ve Microsoft'un belgelediği ilke kaydı
+            # HKCU\Software\Policies\Microsoft\Edge\WebView2\AdditionalBrowserArguments
+            # (değer adı = uygulama exe adı). Tablette ortam değişkeni Windows tarafına ulaştığı
+            # halde bayraklar WebView2 süreçlerinde görünmedi; ilke kaydı uygulamanın kendi
+            # bayraklarına eklenir.
+            local pol="HKCU\\Software\\Policies\\Microsoft\\Edge\\WebView2\\AdditionalBrowserArguments"
             case "${1:-ac}" in
-                ac)     conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"; msg "3b açık: $WV2_ARGS_DEFAULT" ;;
-                kapat)  conf_set WEBVIEW2_ARGS ""; msg "3b kapalı." ;;
+                ac)     conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"
+                        wine_cmd reg add "$pol" /v "$WV2_APP_EXE" /t REG_SZ /d "$WV2_ARGS_DEFAULT" /f >/dev/null
+                        msg "3b açık (ortam + ilke kaydı, $WV2_APP_EXE): $WV2_ARGS_DEFAULT" ;;
+                kapat)  conf_set WEBVIEW2_ARGS ""
+                        wine_cmd reg delete "$pol" /v "$WV2_APP_EXE" /f >/dev/null 2>&1
+                        msg "3b kapalı." ;;
                 *) die "Kullanım: kiyamet webview2 arguman [ac|kapat]" ;;
             esac
             ;;
@@ -615,7 +626,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             done
             echo "--- Kayıt: WebView2 ilkeleri (Policies\\Microsoft\\Edge\\WebView2) ---"
             for k in "HKLM\\SOFTWARE\\Policies\\Microsoft\\Edge\\WebView2" "HKCU\\Software\\Policies\\Microsoft\\Edge\\WebView2"; do
-                echo "$k:"; wine_cmd reg query "$k" /s 2>/dev/null | tr -d '\r' | grep -v '^$' || echo "  yok"
+                echo "$k:"; wine_cmd reg query "$k" /s 2>/dev/null | tr -d '\r' | grep -av '^$' || echo "  yok"
             done
             echo "--- EdgeUpdate servisi (kurulum sırasında yarım kalan) ---"
             wine_cmd sc qc edgeupdate 2>/dev/null | tr -d '\r' | grep -E 'START_TYPE|BINARY' || echo "  yok"
