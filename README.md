@@ -44,6 +44,7 @@ Kurulum sırasında depolama izni istenir. İzin verin; İndirilenler klasörün
 | `kiyamet` | Launcher'ı açar (oyna) |
 | `kiyamet logs` | Logları zip'leyip `İndirilenler/KiyametLoglari` klasörüne koyar |
 | `kiyamet stop` | Wine, X11, VirGL ve sesi kapatır |
+| `kiyamet webview2 ...` | WebView2: `durum`, `kur <cab>`, `arguman ac/kapat`, `kayit`, `kayit-sil` |
 | `kiyamet wine-surum [sürüm]` | Wine sürümünü gösterir/değiştirir (ör. `proton-11.0-3`) |
 
 Ayarlar `~/.config/kiyamet/kiyamet.conf` dosyasında: çözünürlük, FPS limiti, grafik yolu,

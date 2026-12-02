@@ -23,6 +23,7 @@ load_config() {
     LAUNCHER_EXE=""; RESOLUTION="1280x720"; FPS_LIMIT="60"; GRAPHICS="virgl"
     VIRGL_GL_VERSION="4.0"; VIRGL_GLSL_VERSION="400"; BOX64_PRESET="dengeli"; BOX64_LOG_LEVEL="1"
     AUDIO="1"; WINE_LOCALE="tr_TR.UTF-8"; LOG_DIR="$HOME/kiyamet-logs"; LOG_KEEP="30"; EXTRA_ENV=""
+    WEBVIEW2_DIR=""; WEBVIEW2_ARGS=""
     LOG_REPO=""; LOG_BRANCH="loglar"
     # shellcheck source=/dev/null
     [ -f "$KIYAMET_CONF" ] && . "$KIYAMET_CONF"
@@ -123,6 +124,9 @@ setup_wine_env() {
     esac
     if [ "${FPS_LIMIT:-0}" != "0" ]; then export DXVK_FRAME_RATE="$FPS_LIMIT"; fi
     if [ "$AUDIO" = "1" ]; then export PULSE_SERVER=tcp:127.0.0.1:4713; fi
+    # WebView2 (bkz. "kiyamet webview2"): Fixed Version runtime klasörü ve Chromium bayrakları
+    [ -n "$WEBVIEW2_DIR" ] && export WEBVIEW2_BROWSER_EXECUTABLE_FOLDER="$WEBVIEW2_DIR"
+    [ -n "$WEBVIEW2_ARGS" ] && export WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS="$WEBVIEW2_ARGS"
     local kv
     for kv in $EXTRA_ENV; do export "${kv?}"; done
 }

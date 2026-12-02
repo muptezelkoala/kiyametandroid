@@ -24,6 +24,7 @@ Kullanım: kiyamet [komut]
   logs                Logları zip'le (İndirilenler/KiyametLoglari)
   logs-gonder         Logları GitHub deposunun "loglar" dalına yükle
   wine-surum [sürüm]  Wine sürümünü göster/değiştir (ör. proton-11.0-3)
+  webview2 ...        WebView2: durum | kur <cab> | arguman ac|kapat | kayit | kayit-sil
   stop                Wine, X11, VirGL ve sesi kapat
   config              Ayar dosyasının yerini göster
   update              Betikleri güncelle (git pull + install.sh)
@@ -415,6 +416,98 @@ cmd_wine_version() {
     msg "launcher'ı bu sürümde tekrar kurmanız gerekir: kiyamet setup <dosya>"
 }
 
+# --- WebView2 -----------------------------------------------------------------
+WV2_GUID="{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"   # Microsoft'un belgelediği WebView2 Runtime istemci kimliği
+WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --single-process"
+
+conf_set() {   # conf_set ANAHTAR "değer"  (ayar dosyasında satırı değiştirir, yoksa ekler)
+    local key="$1" val="$2"
+    if grep -q "^$key=" "$KIYAMET_CONF"; then
+        val="${val//\\/\\\\}"; val="${val//|/\\|}"; val="${val//&/\\&}"
+        sed -i "s|^$key=.*|$key=\"$val\"|" "$KIYAMET_CONF"
+    else
+        printf '%s="%s"\n' "$key" "$val" >> "$KIYAMET_CONF"
+    fi
+}
+
+# Kurulu Fixed Version runtime'ı bulur: "<unix klasörü>|<sürüm>|<mimari>"
+wv2_find() {
+    local d exe
+    for d in "$WINEPREFIX_DIR"/drive_c/WebView2/*/; do
+        exe="$(find "$d" -maxdepth 2 -iname msedgewebview2.exe 2>/dev/null | head -n 1)"
+        [ -n "$exe" ] || continue
+        local base; base="$(basename "$d")"     # ör. 135.0.3179.98-x86
+        echo "$(dirname "$exe")|${base%-*}|${base##*-}"; return 0
+    done
+    return 1
+}
+
+cmd_webview2() {
+    local sub="${1:-durum}"; shift 2>/dev/null
+    case "$sub" in
+        durum)
+            echo "WEBVIEW2_DIR=$WEBVIEW2_DIR"
+            echo "WEBVIEW2_ARGS=$WEBVIEW2_ARGS"
+            local f; if f="$(wv2_find)"; then echo "Kurulu Fixed Version: ${f#*|}  (${f%%|*})"; else echo "Kurulu Fixed Version runtime yok."; fi
+            echo "Kayıt (pv):"
+            wine_cmd reg query "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID" /v pv 2>/dev/null | grep -i pv || echo "  yok"
+            ;;
+        kur)   # 3a: Fixed Version runtime'ı prefix'e aç ve WEBVIEW2_BROWSER_EXECUTABLE_FOLDER ile göster
+            local cab="$1"
+            [ -f "$cab" ] || die "CAB dosyası bulunamadı: $cab
+Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/webview2/ → Fixed Version → x86"
+            local base ver arch
+            base="$(basename "$cab")"
+            [[ "$base" =~ FixedVersionRuntime\.([0-9.]+)\.(x86|x64|arm64)\.cab$ ]] \
+                || die "Beklenen ad: Microsoft.WebView2.FixedVersionRuntime.<sürüm>.<x86|x64>.cab (verilen: $base)"
+            ver="${BASH_REMATCH[1]}"; arch="${BASH_REMATCH[2]}"
+            [ "$arch" = "x86" ] || warn "Launcher 32-bit; WebView2'nin x86 sürümü gerekir (verilen: $arch)."
+            ensure_prefix
+            local dest="$WINEPREFIX_DIR/drive_c/WebView2/$ver-$arch"
+            rm -rf "$dest"; mkdir -p "$dest"
+            msg "Açılıyor: $base → C:\\WebView2\\$ver-$arch"
+            cabextract -q -d "$dest" "$cab" || die "CAB açılamadı."
+            local f; f="$(wv2_find)" || die "msedgewebview2.exe bulunamadı (CAB içeriği beklenmedik)."
+            local win; win="$(wine_cmd winepath -w "${f%%|*}" 2>/dev/null | tr -d '\r' | tail -n 1)"
+            [ -n "$win" ] || die "Windows yolu çevrilemedi."
+            conf_set WEBVIEW2_DIR "$win"
+            msg "3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=$win (sürüm $ver, $arch)"
+            ;;
+        arguman)   # 3b: Chromium bayrakları
+            case "${1:-ac}" in
+                ac)     conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"; msg "3b açık: $WV2_ARGS_DEFAULT" ;;
+                kapat)  conf_set WEBVIEW2_ARGS ""; msg "3b kapalı." ;;
+                *) die "Kullanım: kiyamet webview2 arguman [ac|kapat]" ;;
+            esac
+            ;;
+        kayit)   # 3c: Microsoft'un belgelediği EdgeUpdate\Clients anahtarları (runtime gerçekten kurulu olmalı)
+            local f; f="$(wv2_find)" || die "Önce Fixed Version runtime'ı kurun: kiyamet webview2 kur <cab>"
+            local dir="${f%%|*}" rest="${f#*|}"; local ver="${rest%%|*}"
+            # Evergreen yükleyicinin aradığı konuma kopyala; kayıtlı sürüm gerçekten orada bulunsun.
+            local ever="$WINEPREFIX_DIR/drive_c/Program Files (x86)/Microsoft/EdgeWebView/Application/$ver"
+            mkdir -p "$ever" && cp -a "$dir/." "$ever/"
+            local k
+            for k in "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID" \
+                     "HKCU\\Software\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID"; do
+                wine_cmd reg add "$k" /v pv /t REG_SZ /d "$ver" /f
+                wine_cmd reg add "$k" /v name /t REG_SZ /d "Microsoft Edge WebView2 Runtime" /f
+                wine_cmd reg add "$k" /v location /t REG_SZ \
+                    /d "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application" /f
+            done
+            msg "3c tamam: WebView2 Runtime $ver kayıtlı ve 'C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\$ver' altında."
+            ;;
+        kayit-sil)
+            local k
+            for k in "HKLM\\SOFTWARE\\WOW6432Node\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID" \
+                     "HKCU\\Software\\Microsoft\\EdgeUpdate\\Clients\\$WV2_GUID"; do
+                wine_cmd reg delete "$k" /f
+            done
+            msg "3c kayıtları silindi."
+            ;;
+        *) die "Kullanım: kiyamet webview2 [durum|kur <cab>|arguman ac|kapat|kayit|kayit-sil]" ;;
+    esac
+}
+
 # --- Giriş -------------------------------------------------------------------
 require_termux
 load_config
@@ -426,6 +519,7 @@ case "$cmd" in
     logs)   cmd_logs ;;
     logs-gonder) cmd_logs_push ;;
     wine-surum) start_log wine-surum; cmd_wine_version "$@" ;;
+    webview2)   start_log webview2;   check_wine; start_x11; cmd_webview2 "$@" ;;
     stop)   start_log stop; stop_all ;;
     inspect)    start_log inspect;    cmd_inspect "$@" ;;
     doctor)     start_log doctor;     cmd_doctor ;;
