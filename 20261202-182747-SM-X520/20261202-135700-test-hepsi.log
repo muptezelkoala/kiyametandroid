@@ -1,0 +1,79 @@
+=== kiyamet test-hepsi – 2026-12-02 13:57:00 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=10.0 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m [1/5] Kurulum kontrolü
+--- Paketler ---
+  [tamam] glibc-runner 2.0-3
+  [tamam] box64-glibc 0.4.4
+  [tamam] mesa-glibc 24.2.6
+  [tamam] mesa-demos-glibc 9.0.0
+  [tamam] libx11-glibc 1.8.11
+  [tamam] freetype-glibc 2.14.3
+  [tamam] libpulse-glibc 17.0-1
+  [tamam] termux-x11-nightly 1.03.01-6
+  [tamam] virglrenderer-android 1.3.0-3
+  [tamam] pulseaudio 17.0-5
+--- Dosyalar ---
+  [tamam] Wine: /data/data/com.termux/files/home/.kiyamet/wine/wine-10.0-amd64-wow64
+  [YOK]   Prefix: /data/data/com.termux/files/home/.kiyamet/prefix
+  [tamam] winetricks
+  [YOK]   Depolama izni: termux-setup-storage çalıştırın
+  Launcher: 
+--- Box64 ---
+Box64 arm64 v0.4.4 nogit with Dynarec built on Sep 13 2026 00:07:25
+--- Ayar dosyası: /data/data/com.termux/files/home/.config/kiyamet/kiyamet.conf ---
+[1;36m[kiyamet][0m [2/5] Grafik testi
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;31m[hata][0m Termux:X11 başlamadı. Termux:X11 uygulaması kurulu mu? (bkz. README)
+[1;33m[uyarı][0m Adım 2 başarısız
+[1;36m[kiyamet][0m [3/5] Wine testi
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;31m[hata][0m Termux:X11 başlamadı. Termux:X11 uygulaması kurulu mu? (bkz. README)
+[1;33m[uyarı][0m Adım 3 başarısız
+[1;36m[kiyamet][0m [4/5] İndirilenler'deki kurulum dosyalarının incelenmesi
+============================================================
+Dosya : Kiyamet_Launcher_Setup_v2.0.11.exe
+Boyut : 5.6 MB
+SHA256: 0ba6ea0a4625b5b1c09eaadc94e2f65669703954fb5aa2c344ba2f5653124ff9
+============================================================
+Tür   : PE EXE
+Mimari: x86 (32-bit)
+Arayüz: GUI (pencereli)
+.NET  : hayır
+Bölümler: .text, .rdata, .data, .ndata, .rsrc
+Ek veri (overlay): 5.6 MB  -> içinde sıkıştırılmış dosyalar olabilir
+İçe aktarılan DLL'ler: ADVAPI32.dll, SHELL32.dll, ole32.dll, COMCTL32.dll, USER32.dll, GDI32.dll, KERNEL32.dll
+
+Kurulum paketleyicisi: NSIS (Nullsoft)
+  Not: paketin içindeki launcher sıkıştırılmış olabilir; WebView2/.NET izleri
+  ancak kurulumdan sonra launcher'ın kendisi incelenince kesinleşir.
+
+WebView2 / Edge izleri: yok
+.NET hedef/çalışma zamanı izleri: yok
+
+Bilinen koruma yazılımı adları: geçmiyor
+
+Bu raporu kopyalayıp gönderebilirsiniz (log: ~/kiyamet-logs/).
+[1;36m[kiyamet][0m Kapatılıyor…
+[1;36m[kiyamet][0m Temizlendi.
+[1;36m[kiyamet][0m [5/5] Loglar paketleniyor ve GitHub'a gönderiliyor
+[1;36m[kiyamet][0m Loglar hazır: /data/data/com.termux/files/home/storage/downloads/KiyametLoglari/kiyamet-loglari-20261202-135734.zip
+[1;36m[kiyamet][0m Telefonda: İndirilenler/KiyametLoglari klasörü
+[1;36m[kiyamet][0m Bir kereliğine GitHub girişi gerekiyor.
+[1;36m[kiyamet][0m Ekranda 8 haneli bir kod çıkacak; açılan tarayıcıda o kodu girip onaylayın.
+
+! Failed to copy one-time code to clipboard
+  No clipboard utilities available. Please install xsel, xclip, wl-clipboard or Termux:API add-on for termux-clipboard-get/set.
+! First copy your one-time code: DB2E-7B4B
+Open this URL to continue in your web browser: https://github.com/login/device
+✓ Authentication complete.
+- gh config set -h github.com git_protocol https
+✓ Configured git protocol
+! Authentication credentials saved in plain text
+✓ Logged in as muptezelkoala
+remote: 
+remote: Create a pull request for 'loglar' on GitHub by visiting:        
+remote:      https://github.com/muptezelkoala/kiyametandroid/pull/new/loglar        
+remote: 
+[1;36m[kiyamet][0m Loglar gönderildi: https://github.com/muptezelkoala/kiyametandroid/tree/loglar/20261202-140306-SM-X520
