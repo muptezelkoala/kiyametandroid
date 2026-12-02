@@ -37,7 +37,7 @@ apt-get -y -o Dpkg::Options::=--force-confnew full-upgrade
 pkg install -y x11-repo glibc-repo
 pkg update -y
 pkg install -y termux-x11-nightly pulseaudio virglrenderer-android \
-               git wget curl tar xz-utils zip unzip cabextract p7zip python
+               git gh wget curl tar xz-utils zip unzip cabextract p7zip python
 
 # --- 2. glibc ortamı + Box64 + Mesa -------------------------------------------
 msg "2/6 glibc ortamı, Box64 ve Mesa kuruluyor…"

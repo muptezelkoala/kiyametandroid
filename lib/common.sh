@@ -22,6 +22,7 @@ load_config() {
     LAUNCHER_EXE=""; RESOLUTION="1280x720"; FPS_LIMIT="60"; GRAPHICS="virgl"
     VIRGL_GL_VERSION="4.0"; VIRGL_GLSL_VERSION="400"; BOX64_PRESET="dengeli"; BOX64_LOG_LEVEL="1"
     AUDIO="1"; WINE_LOCALE="tr_TR.UTF-8"; LOG_DIR="$HOME/kiyamet-logs"; LOG_KEEP="30"; EXTRA_ENV=""
+    LOG_REPO=""; LOG_BRANCH="loglar"
     # shellcheck source=/dev/null
     [ -f "$KIYAMET_CONF" ] && . "$KIYAMET_CONF"
     WINE_DIR="$KIYAMET_HOME/wine/wine-$WINE_VERSION-amd64-wow64"
@@ -33,8 +34,10 @@ start_log() {
     mkdir -p "$LOG_DIR"
     LOG_FILE="$LOG_DIR/$(date +%Y%m%d-%H%M%S)-$1.log"
     # Eski logları temizle
-    # shellcheck disable=SC2012
-    ls -1t "$LOG_DIR"/*.log 2>/dev/null | tail -n +"$((LOG_KEEP + 1))" | xargs -r rm -f
+    # Eski logları temizle (klasör boşken hata vermemeli: set -e + pipefail altında da çalışır)
+    local old_logs
+    old_logs="$(find "$LOG_DIR" -maxdepth 1 -name '*.log' -printf '%T@ %p\n' 2>/dev/null | sort -rn | tail -n +"$((LOG_KEEP + 1))" | cut -d' ' -f2-)" || true
+    if [ -n "$old_logs" ]; then printf '%s\n' "$old_logs" | xargs -r -d '\n' rm -f; fi
     exec > >(tee -a "$LOG_FILE") 2>&1
     echo "=== kiyamet $1 – $(date '+%Y-%m-%d %H:%M:%S') ==="
     echo "Cihaz: $(getprop ro.product.manufacturer 2>/dev/null) $(getprop ro.product.model 2>/dev/null)," \

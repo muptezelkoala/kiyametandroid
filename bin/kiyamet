@@ -22,6 +22,7 @@ Kullanım: kiyamet [komut]
   test-hepsi          Tüm testleri soru sormadan çalıştır ve log zip'i üret
   doctor              Kurulumu kontrol et ve rapor ver
   logs                Logları zip'le (İndirilenler/KiyametLoglari)
+  logs-gonder         Logları GitHub deposunun "loglar" dalına yükle
   stop                Wine, X11, VirGL ve sesi kapat
   config              Ayar dosyasının yerini göster
   update              Betikleri güncelle (git pull + install.sh)
@@ -263,9 +264,9 @@ cmd_test_all() {
     done
     [ "$seen" = 1 ] || warn "İndirilenler'de .exe/.msi bulunamadı (depolama izni verildi mi?)"
     stop_all
-    msg "[5/5] Loglar paketleniyor"
+    msg "[5/5] Loglar paketleniyor ve GitHub'a gönderiliyor"
     cmd_logs
-    msg "Bitti. Yukarıda yazan zip dosyasını gönderin."
+    cmd_logs_push || warn "GitHub'a gönderilemedi; zip dosyasını elle gönderin."
     return $ok
 }
 
@@ -298,6 +299,39 @@ cmd_logs() {
     [ "$outdir" = "$HOME" ] || msg "Telefonda: İndirilenler/KiyametLoglari klasörü"
 }
 
+# Logları GitHub'daki LOG_BRANCH dalına yükler (geliştiricinin uzaktan okuyabilmesi için).
+cmd_logs_push() {
+    command -v gh >/dev/null 2>&1 || pkg install -y gh || die "GitHub CLI (gh) kurulamadı."
+    if ! gh auth status >/dev/null 2>&1; then
+        msg "Bir kereliğine GitHub girişi gerekiyor."
+        msg "Ekranda 8 haneli bir kod çıkacak; açılan tarayıcıda o kodu girip onaylayın."
+        gh auth login --hostname github.com --git-protocol https --web || die "GitHub girişi yapılamadı."
+    fi
+    gh auth setup-git >/dev/null 2>&1
+    local repo="$LOG_REPO"
+    if [ -z "$repo" ]; then
+        repo="$(git -C "$KIYAMET_SRC" remote get-url origin 2>/dev/null | sed -E 's#^https://github.com/##; s#\.git$##')"
+    fi
+    [ -n "$repo" ] || die "Log deposu belirlenemedi; ayar dosyasında LOG_REPO'yu doldurun."
+    local login; login="$(gh api user --jq .login 2>/dev/null)" || die "GitHub kullanıcısı okunamadı."
+    local dir="$KIYAMET_HOME/loglar-repo" url="https://github.com/$repo"
+    rm -rf "$dir"
+    if ! git clone -q --depth 1 --branch "$LOG_BRANCH" "$url" "$dir" 2>/dev/null; then
+        git init -q "$dir" && git -C "$dir" checkout -q --orphan "$LOG_BRANCH" && git -C "$dir" remote add origin "$url"
+    fi
+    local dest; dest="$dir/$(date +%Y%m%d-%H%M%S)-$(getprop ro.product.model 2>/dev/null | tr ' ' '_')"
+    mkdir -p "$dest"
+    cp "$LOG_DIR"/*.log "$dest"/ 2>/dev/null || die "Gönderilecek log yok ($LOG_DIR)."
+    git -C "$dir" add -A
+    git -C "$dir" -c user.name="$login" -c user.email="$login@users.noreply.github.com" \
+        commit -q -m "Loglar: $(basename "$dest")" || die "Commit oluşturulamadı."
+    if git -C "$dir" push -q origin "$LOG_BRANCH"; then
+        msg "Loglar gönderildi: $url/tree/$LOG_BRANCH/$(basename "$dest")"
+    else
+        die "Loglar gönderilemedi (deponun yazma izni var mı?)."
+    fi
+}
+
 # --- Giriş -------------------------------------------------------------------
 require_termux
 load_config
@@ -307,6 +341,7 @@ case "$cmd" in
     config) echo "$KIYAMET_CONF" ;;
     update) cd "$KIYAMET_SRC" && git pull --ff-only && bash ./install.sh ;;
     logs)   cmd_logs ;;
+    logs-gonder) cmd_logs_push ;;
     stop)   start_log stop; stop_all ;;
     inspect)    start_log inspect;    cmd_inspect "$@" ;;
     doctor)     start_log doctor;     cmd_doctor ;;
