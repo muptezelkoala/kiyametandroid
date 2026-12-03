@@ -1,0 +1,13 @@
+[384:388:1203/044826.351:ERROR:win_util.cc(1585)] failed to set WebView dpi awareness of 2: Başarılı. (0x0)
+[384:388:1203/044827.863:ERROR:network_change_notifier_win.cc(256)] WSALookupServiceBegin failed with: 8
+[384:388:1203/044828.796:ERROR:system_network_context_manager.cc(918)] Cannot use V8 Proxy resolver in single process mode.
+[384:584:1203/044829.660:ERROR:angle_platform_impl.cc(49)] Display.cpp:1085 (egl::Display::initialize): ANGLE Display::initialize error 0: Internal Vulkan error (-7): A requested extension is not supported, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2453.
+[384:584:1203/044829.668:ERROR:gl_display.cc(495)] EGL Driver message (Critical) eglInitialize: Internal Vulkan error (-7): A requested extension is not supported, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2453.
+[384:584:1203/044829.669:ERROR:gl_display.cc(767)] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+[384:584:1203/044829.671:ERROR:gl_display.cc(802)] Initialization of all EGL display types failed.
+[384:584:1203/044829.672:ERROR:gl_initializer_win.cc(145)] GLDisplayEGL::Initialize failed.
+[384:584:1203/044829.681:ERROR:angle_platform_impl.cc(49)] Display.cpp:1085 (egl::Display::initialize): ANGLE Display::initialize error 0: Internal Vulkan error (-7): A requested extension is not supported, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2453.
+[384:584:1203/044829.684:ERROR:gl_display.cc(495)] EGL Driver message (Critical) eglInitialize: Internal Vulkan error (-7): A requested extension is not supported, in ..\..\third_party\angle\src\libANGLE\renderer\vulkan\vk_renderer.cpp, rx::vk::Renderer::initialize:2453.
+[384:584:1203/044829.685:ERROR:gl_display.cc(767)] eglInitialize SwANGLE failed with error EGL_NOT_INITIALIZED
+[384:584:1203/044829.687:ERROR:gl_display.cc(802)] Initialization of all EGL display types failed.
+[384:584:1203/044829.688:ERROR:gl_initializer_win.cc(145)] GLDisplayEGL::Initialize failed.
