@@ -46,7 +46,7 @@ OPTIONAL_GLIBC="mesa-demos-glibc freetype-glibc fontconfig-glibc libpulse-glibc 
  libxext-glibc libxrender-glibc libxrandr-glibc libxi-glibc libxcursor-glibc libxinerama-glibc libxcomposite-glibc
  libxfixes-glibc libxxf86vm-glibc libxkbcommon-glibc vulkan-icd-loader-glibc"
 # Tanı araçları (bionic): X eklenti listesi ve Termux'un kendi Mesa'sı ile glxinfo
-OPTIONAL_GLIBC="$OPTIONAL_GLIBC xorg-xdpyinfo mesa-demos"
+OPTIONAL_GLIBC="$OPTIONAL_GLIBC xorg-xdpyinfo mesa-demos imagemagick"
 for p in $OPTIONAL_GLIBC; do
     if pkg install -y "$p" >/dev/null 2>&1; then echo "  [tamam] $p"; else warn "  $p kurulamadı (isteğe bağlı)"; fi
 done

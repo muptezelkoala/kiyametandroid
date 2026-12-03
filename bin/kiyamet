@@ -533,6 +533,9 @@ cmd_logs_push() {
     local dest; dest="$dir/$(date +%Y%m%d-%H%M%S)-$(getprop ro.product.model 2>/dev/null | tr ' ' '_')"
     mkdir -p "$dest"
     cp "$LOG_DIR"/*.log "$dest"/ 2>/dev/null || die "Gönderilecek log yok ($LOG_DIR)."
+    # Son 12 ekran görüntüsü
+    find "$LOG_DIR" -maxdepth 1 -name '*-ekran-*.png' -printf '%T@ %p\n' 2>/dev/null | sort -rn | head -n 12 \
+        | cut -d' ' -f2- | while IFS= read -r f; do cp "$f" "$dest"/; done
     # WebView2/Chromium'un kendi logu (--enable-logging ile EBWebView\chrome_debug.log)
     local cl i=0
     while IFS= read -r -d '' cl; do
@@ -784,12 +787,20 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
 # çalıştırır ve logları "loglar" dalına gönderir. Rastgele kabuk komutu ÇALIŞTIRILMAZ: yalnızca
 # aşağıdaki alt komutlar, yalnızca harf/rakam/._=- içeren argümanlarla kabul edilir.
 REMOTE_BRANCH="kontrol"
-REMOTE_ALLOWED=" stop update webview2 wine-surum test-hepsi test-gl test-wine doctor prefix-init logs-gonder oyna bekle "
+REMOTE_ALLOWED=" stop update webview2 wine-surum test-hepsi test-gl test-wine doctor prefix-init logs-gonder oyna bekle ekran "
 
 remote_repo_url() {
     local repo="$LOG_REPO"
     [ -n "$repo" ] || repo="$(git -C "$KIYAMET_SRC" remote get-url origin 2>/dev/null | sed -E 's#^https://github.com/##; s#\.git$##')"
     echo "https://github.com/$repo"
+}
+
+# Termux:X11 ekranının görüntüsü (ImageMagick "import"); logs-gonder PNG'leri de yükler.
+take_screenshot() {
+    command -v import >/dev/null 2>&1 || return 0
+    [ -S "$X11_SOCKET" ] || return 0
+    local f; f="$LOG_DIR/$(date +%Y%m%d-%H%M%S)-ekran-$1.png"
+    DISPLAY=:0 timeout 20 import -window root -resize 50% "$f" 2>/dev/null && msg "Ekran görüntüsü: $(basename "$f")"
 }
 
 # Tek bir komut satırını doğrulayıp çalıştırır.
@@ -806,14 +817,20 @@ remote_run_line() {
     done
     msg "UZAKTAN ▶ $line"
     case "$sub" in
-        oyna)   # oyna <dakika>: launcher'ı başlat, süre dolunca kapat
+        oyna)   # oyna <dakika>: launcher'ı başlat, her 2 dk'da ekran görüntüsü al, süre dolunca kapat
             local mins="${w[2]:-5}"; [[ "$mins" =~ ^[0-9]+$ ]] || mins=5
             "$KIYAMET_SRC/bin/kiyamet" play </dev/null &
             local pid=$!
-            local i; for i in $(seq 1 $((mins * 6))); do kill -0 "$pid" 2>/dev/null || break; sleep 10; done
+            local i; for i in $(seq 1 $((mins * 6))); do
+                kill -0 "$pid" 2>/dev/null || { take_screenshot "bitti"; break; }
+                sleep 10
+                [ $((i % 12)) -eq 0 ] && take_screenshot "$((i / 6))dk"
+            done
+            take_screenshot "son"
             "$KIYAMET_SRC/bin/kiyamet" stop </dev/null
             wait "$pid" 2>/dev/null ;;
         bekle)  sleep "$(( ${w[2]:-1} * 60 ))" ;;
+        ekran)  take_screenshot "elle" ;;
         update) (cd "$KIYAMET_SRC" && git pull --ff-only && bash ./install.sh </dev/null) ;;
         *)      yes e | "$KIYAMET_SRC/bin/kiyamet" "${w[@]:1}" ;;
     esac
