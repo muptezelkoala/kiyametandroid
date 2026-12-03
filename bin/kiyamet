@@ -585,24 +585,40 @@ wv2_find() {
     return 1
 }
 
-# Prefix'teki WebView2 runtime klasörleri (gerçek ya da aracıya alınmış msedgewebview2.exe içeren)
+# Prefix'teki WebView2 runtime klasörleri (msedgewebview2.exe içeren; aracının kendi alt klasörü hariç)
 wv2_runtime_dirs() {
     find "$WINEPREFIX_DIR/drive_c/WebView2" "$WINEPREFIX_DIR/drive_c/Program Files (x86)/Microsoft/EdgeWebView/Application" \
-         -maxdepth 3 \( -iname 'msedgewebview2.exe' -o -iname 'msedgewebview2_real.exe' \) -printf '%h\n' 2>/dev/null | sort -u
+         -maxdepth 3 -iname 'msedgewebview2.exe' -not -path '*/kiyamet-real/*' -printf '%h\n' 2>/dev/null | sort -u
 }
 
-# Aracı (tools/wv2wrap): gerçek exe msedgewebview2_real.exe olur, aracı onun yerine geçer ve
-# kiyamet-wv2-args.txt'deki bayrakları ekleyip gerçek exe'yi başlatır. Runtime dosyalarının
-# içeriği değişmez; "arguman kapat" her şeyi geri alır.
+# Aracı (tools/wv2wrap): gerçek exe adı DEĞİŞMEDEN kiyamet-real/ alt klasörüne taşınır; runtime'ın
+# diğer dosyalarına oradan sembolik bağlantı verilir (Android sabit bağlantıya izin vermiyor,
+# sembolik bağlantıya veriyor). Aracı msedgewebview2.exe olarak yerine geçer, kiyamet-wv2-args.txt'deki
+# bayrakları ekleyip gerçek exe'yi başlatır. Runtime dosyalarının içeriği değişmez; "arguman kapat" geri alır.
+wv2_wrap_dir() {
+    local d="$1" wv2args="$2" wrapper="$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe"
+    # Eski düzen (msedgewebview2_real.exe) varsa önce geri al
+    if [ -f "$d/msedgewebview2_real.exe" ]; then mv -f "$d/msedgewebview2_real.exe" "$d/msedgewebview2.exe"; fi
+    if [ ! -f "$d/kiyamet-real/msedgewebview2.exe" ]; then
+        mkdir -p "$d/kiyamet-real" || return 1
+        mv "$d/msedgewebview2.exe" "$d/kiyamet-real/msedgewebview2.exe" || return 1
+    fi
+    local e name
+    for e in "$d"/* "$d"/.[!.]*; do
+        [ -e "$e" ] || [ -L "$e" ] || continue
+        name="$(basename "$e")"
+        case "$name" in kiyamet-real|msedgewebview2.exe|kiyamet-wv2-args.txt) continue ;; esac
+        [ -e "$d/kiyamet-real/$name" ] || ln -s "../$name" "$d/kiyamet-real/$name"
+    done
+    cp -f "$wrapper" "$d/msedgewebview2.exe"
+    printf '%s\n' "$wv2args" > "$d/kiyamet-wv2-args.txt"
+}
+
 wv2_wrap_all() {
-    local wv2args="$1" wrapper="$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe" d n=0
-    [ -f "$wrapper" ] || die "Aracı program bulunamadı: $wrapper"
+    local wv2args="$1" d n=0
+    [ -f "$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe" ] || die "Aracı program bulunamadı."
     while IFS= read -r d; do
-        if [ ! -f "$d/msedgewebview2_real.exe" ]; then
-            mv "$d/msedgewebview2.exe" "$d/msedgewebview2_real.exe" || die "Yeniden adlandırılamadı: $d"
-        fi
-        cp -f "$wrapper" "$d/msedgewebview2.exe"
-        printf '%s\n' "$wv2args" > "$d/kiyamet-wv2-args.txt"
+        wv2_wrap_dir "$d" "$wv2args" || die "Aracı kurulamadı: $d"
         n=$((n+1)); msg "  aracı kuruldu: ${d#"$WINEPREFIX_DIR"/drive_c/}"
     done < <(wv2_runtime_dirs)
     [ "$n" -gt 0 ] || warn "WebView2 runtime bulunamadı; önce: kiyamet webview2 kur"
@@ -611,11 +627,16 @@ wv2_wrap_all() {
 wv2_unwrap_all() {
     local d
     while IFS= read -r d; do
-        if [ -f "$d/msedgewebview2_real.exe" ]; then
+        if [ -f "$d/kiyamet-real/msedgewebview2.exe" ]; then
+            mv -f "$d/kiyamet-real/msedgewebview2.exe" "$d/msedgewebview2.exe"
+            rm -rf "$d/kiyamet-real"   # yalnızca sembolik bağlantılar kaldı
+        elif [ -f "$d/msedgewebview2_real.exe" ]; then
             mv -f "$d/msedgewebview2_real.exe" "$d/msedgewebview2.exe"
-            rm -f "$d/kiyamet-wv2-args.txt"
-            msg "  aracı kaldırıldı: ${d#"$WINEPREFIX_DIR"/drive_c/}"
+        else
+            continue
         fi
+        rm -f "$d/kiyamet-wv2-args.txt"
+        msg "  aracı kaldırıldı: ${d#"$WINEPREFIX_DIR"/drive_c/}"
     done < <(wv2_runtime_dirs)
 }
 
@@ -712,7 +733,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             wine_cmd sc qc edgeupdate 2>/dev/null | tr -d '\r' | grep -E 'START_TYPE|BINARY' || echo "  yok"
             echo "--- Aracı (bayrak ekleyici) durumu ---"
             local d; while IFS= read -r d; do
-                if [ -f "$d/msedgewebview2_real.exe" ]; then echo "  AÇIK: ${d#"$WINEPREFIX_DIR"/drive_c/} → $(cat "$d/kiyamet-wv2-args.txt" 2>/dev/null)"
+                if [ -f "$d/kiyamet-real/msedgewebview2.exe" ]; then echo "  AÇIK: ${d#"$WINEPREFIX_DIR"/drive_c/} → $(cat "$d/kiyamet-wv2-args.txt" 2>/dev/null)"
                 else echo "  kapalı: ${d#"$WINEPREFIX_DIR"/drive_c/}"; fi
             done < <(wv2_runtime_dirs)
             echo "--- Kurulu dosyalar ---"

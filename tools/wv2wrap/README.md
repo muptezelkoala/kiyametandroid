@@ -13,6 +13,6 @@ başlatır, bitmesini bekler ve onun çıkış kodunu döndürür. Runtime dosya
 
 Derleme (depodaki `msedgewebview2.exe` bununla üretildi):
 
-    x86_64-w64-mingw32-gcc -municode -O2 -s -Wall -o msedgewebview2.exe wv2wrap.c
+    x86_64-w64-mingw32-gcc -municode -mwindows -O2 -s -Wall -o msedgewebview2.exe wv2wrap.c
 
 Lisans: MIT (depo kökündeki LICENSE).

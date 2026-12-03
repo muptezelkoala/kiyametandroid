@@ -16,4 +16,4 @@ jobs:
       - name: wv2wrap derlenebiliyor mu
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq gcc-mingw-w64-x86-64 >/dev/null
-          x86_64-w64-mingw32-gcc -municode -O2 -s -Wall -Werror -o /tmp/msedgewebview2.exe tools/wv2wrap/wv2wrap.c
+          x86_64-w64-mingw32-gcc -municode -mwindows -O2 -s -Wall -Werror -o /tmp/msedgewebview2.exe tools/wv2wrap/wv2wrap.c

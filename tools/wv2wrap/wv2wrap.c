@@ -6,20 +6,23 @@
  * değişkenini ve ilke kaydını yok sayıyor (tablet logları). Wine'ın Chromium sandbox'ını
  * desteklememesi nedeniyle sayfa çizici süreç ancak --no-sandbox ile başlayabiliyor.
  *
- * Nasıl: WebView2 Fixed Version runtime klasöründe gerçek msedgewebview2.exe,
- * msedgewebview2_real.exe olarak yeniden adlandırılır; bu program onun yerine
- * msedgewebview2.exe adıyla konur. Çalıştırıldığında aynı klasördeki
- * kiyamet-wv2-args.txt dosyasındaki bayrakları, gelen komut satırının program adından
- * hemen sonrasına ekleyip gerçek programı başlatır, bitmesini bekler ve çıkış kodunu
- * aynen döndürür. Runtime dosyalarının içeriği değiştirilmez.
+ * Nasıl: WebView2 runtime klasöründeki gerçek msedgewebview2.exe, adı DEĞİŞMEDEN
+ * kiyamet-real\ alt klasörüne taşınır (runtime'ın diğer dosyalarına oradan sembolik
+ * bağlantı verilir); bu program onun yerine msedgewebview2.exe olarak konur. Çalıştırıldığında
+ * aynı klasördeki kiyamet-wv2-args.txt dosyasındaki bayrakları gelen komut satırının program
+ * adından hemen sonrasına ekleyip kiyamet-real\msedgewebview2.exe'yi başlatır, bitmesini
+ * bekler ve çıkış kodunu aynen döndürür. Runtime dosyalarının içeriği değiştirilmez.
+ * (İlk sürümde gerçek exe msedgewebview2_real.exe'ye yeniden adlandırılıyordu; tablette
+ * tarayıcı süreci bununla hemen kapandı.)
  *
- * Derleme: x86_64-w64-mingw32-gcc -municode -O2 -s -o msedgewebview2.exe wv2wrap.c
+ * GUI alt sistemi: Wine'ın konsol penceresi açmaması için.
+ * Derleme: x86_64-w64-mingw32-gcc -municode -mwindows -O2 -s -o msedgewebview2.exe wv2wrap.c
  */
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <wchar.h>
 
-#define REAL_NAME L"msedgewebview2_real.exe"
+#define REAL_NAME L"kiyamet-real\\msedgewebview2.exe"
 #define ARGS_NAME L"kiyamet-wv2-args.txt"
 
 /* Komut satırında program adını (tırnaklı ya da tırnaksız) atlar. */
@@ -55,8 +58,9 @@ static wchar_t *read_args(const wchar_t *dir)
     return w;
 }
 
-int wmain(void)
+int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR cmdline, int show)
 {
+    (void)inst; (void)prev; (void)cmdline; (void)show;
     wchar_t self[MAX_PATH * 2];
     DWORD len = GetModuleFileNameW(NULL, self, MAX_PATH * 2);
     if (!len) return 1;
