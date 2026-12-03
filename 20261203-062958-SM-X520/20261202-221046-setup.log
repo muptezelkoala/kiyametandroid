@@ -1,0 +1,12 @@
+=== kiyamet setup – 2026-12-02 22:10:46 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=proton-11.0-3 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+Bulunan kurulum dosyaları:
+  1) Kiyamet Launcher/kiyamet-launcher.exe  (kurulu launcher klasörü – kopyalanır)
+  2) Kiyamet_Launcher_Setup_v2.0.11.exe
+Hangisi kurulsun? [1] 
+Bu, zaten kurulmuş launcher klasörü: /data/data/com.termux/files/home/storage/downloads/Kiyamet Launcher
+Kurulum sihirbazı çalıştırılmaz; klasör Wine'ın içine olduğu gibi kopyalanır.
+Devam edilsin mi? [e/H] [1;36m[kiyamet][0m Kurulu launcher klasörü kopyalanıyor: Kiyamet Launcher → C:\users\steamuser\AppData\Local\Kiyamet Launcher
+[1;36m[kiyamet][0m Launcher hazır (7.9M). Açmak için: kiyamet
