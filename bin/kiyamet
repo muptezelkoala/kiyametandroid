@@ -581,7 +581,10 @@ WV2_APP_EXE="kiyamet-launcher.exe"                  # kurulan launcher'ın dosya
 #   tarayıcı daveti bu sürede gönderemiyor. Tarayıcı bu bayrağı renderer ve diğer alt süreçlere aktarır
 #   (render_process_host_impl.cc, browser_child_process_host_impl.cc).
 # --disable-hang-monitor / --disable-gpu-watchdog: yavaşlığı donma sanan zamanlayıcıları kapatır.
-WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --ipc-connection-timeout=600 --disable-hang-monitor --disable-gpu-watchdog --disable-dev-shm-usage --disable-background-networking --disable-component-update --disable-domain-reliability --disable-sync --disable-breakpad --no-first-run --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --enable-logging --v=0"
+# --disable-software-rasterizer: --disable-gpu'ya rağmen SwiftShader/ANGLE (Vulkan) denenip
+#   "A requested extension is not supported" ile tüm EGL ekranları başarısız oluyordu (WebView2 135
+#   chrome_debug.log); yazılımsal GL hiç denenmesin, sayfa yazılım derleyicisiyle çizilsin.
+WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --disable-software-rasterizer --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --ipc-connection-timeout=600 --disable-hang-monitor --disable-gpu-watchdog --disable-dev-shm-usage --disable-background-networking --disable-component-update --disable-domain-reliability --disable-sync --disable-breakpad --no-first-run --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --enable-logging --v=0"
 # Komut satırının SONUNA eklenir (Chromium'da tekrarlanan bayrakta sondaki geçerli): launcher'ın kendi
 # --disable-features listesi + Wine'da WebView2 için gerekenler. RendererCodeIntegrity, sayfa çizicinin
 # yalnızca Microsoft imzalı DLL yüklemesini zorunlu kılar; Wine'ın DLL'leri imzasız olduğu için kapatılır
