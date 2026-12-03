@@ -704,8 +704,15 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             # halde bayraklar WebView2 süreçlerinde görünmedi; ilke kaydı uygulamanın kendi
             # bayraklarına eklenir.
             local pol="HKCU\\Software\\Policies\\Microsoft\\Edge\\WebView2\\AdditionalBrowserArguments"
-            case "${1:-ac}" in
-                ac)     conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"
+            local mode="${1:-ac}" wanted="$WV2_ARGS_DEFAULT"
+            # "tek": ağ servisi ve sayfa çizici tarayıcı sürecinin içinde (Box64 altında her Chromium
+            # süreci ~1,2 GB RSS; tablette 3 süreç sığmadı). Chromium bunu kararsız sayıyor.
+            if [ "$mode" = "tek" ]; then
+                wanted="$WV2_ARGS_DEFAULT --single-process --enable-features=NetworkServiceInProcess2"; mode=ac
+            fi
+            case "$mode" in
+                ac)     WV2_ARGS_DEFAULT="$wanted"
+                        conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"
                         wine_cmd reg add "$pol" /v "$WV2_APP_EXE" /t REG_SZ /d "$WV2_ARGS_DEFAULT" /f >/dev/null
                         wv2_wrap_all "$WV2_ARGS_DEFAULT"
                         msg "3b açık: $WV2_ARGS_DEFAULT" ;;
@@ -713,7 +720,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
                         wine_cmd reg delete "$pol" /v "$WV2_APP_EXE" /f >/dev/null 2>&1
                         wv2_unwrap_all
                         msg "3b kapalı." ;;
-                *) die "Kullanım: kiyamet webview2 arguman [ac|kapat]" ;;
+                *) die "Kullanım: kiyamet webview2 arguman [ac|tek|kapat]" ;;
             esac
             ;;
         kayit)   # 3c: Microsoft'un belgelediği EdgeUpdate\Clients anahtarları (runtime gerçekten kurulu olmalı)
