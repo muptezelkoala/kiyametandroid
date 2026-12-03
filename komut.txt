@@ -1,5 +1,3 @@
-paket-007-wv2-135
+paket-008-guncelle
 kiyamet stop
-kiyamet webview2 kur-nuget
-kiyamet webview2 arguman tek
-kiyamet oyna 12
+kiyamet update
