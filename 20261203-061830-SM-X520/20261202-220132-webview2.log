@@ -1,0 +1,6 @@
+=== kiyamet webview2 – 2026-12-02 22:01:32 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=proton-11.0-3 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;36m[kiyamet][0m 3b açık: --no-sandbox --disable-gpu --disable-gpu-compositing --single-process --renderer-process-limit=1 --js-flags=--jitless
