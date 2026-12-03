@@ -18,7 +18,10 @@ PulseAudio                      LGPL-2.1+         https://www.freedesktop.org/wi
 winetricks                      LGPL-2.1+         https://github.com/Winetricks/winetricks
 Microsoft Core Fonts            Microsoft EULA    winetricks ile Microsoft/arşiv kaynaklarından
 Microsoft Edge WebView2 Runtime Microsoft lisansı https://developer.microsoft.com/microsoft-edge/webview2/
-                                                  (yalnızca Microsoft'tan indirilir, yeniden dağıtılmaz)
+                                                  (Microsoft'tan indirilir, yeniden dağıtılmaz. İstisna,
+                                                  kullanıcı onayıyla: 135.0.3179.98 artık Microsoft'ta
+                                                  sunulmadığı için nuget.org WebView2.Runtime.X64 paketinden,
+                                                  sabit SHA-256 ile; içindeki dosyalar Microsoft imzalı)
 
 Kıyametin Öncüleri oyunu ve resmi launcher'ı bu depoda yer almaz ve yeniden
 dağıtılmaz; kullanıcı tarafından resmi siteden (kiyametoyun.net) indirilir.

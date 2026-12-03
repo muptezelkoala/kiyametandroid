@@ -706,6 +706,28 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             msg "3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=$win (sürüm $ver, $arch)"
             [ -n "$WEBVIEW2_ARGS" ] && wv2_wrap_all "$WEBVIEW2_ARGS" "${WEBVIEW2_ARGS_END:-}"
             ;;
+        kur-nuget)   # 135 sürümü: Microsoft'un sitesinde artık yok (yalnızca 154+). Kullanıcı onayıyla
+            # (2026-12-03) nuget.org'daki WebView2.Runtime.X64 paketi (topluluk: ProKn1fe, Microsoft'un
+            # CAB'larından hazırlanıyor) kullanılır. İçindeki exe/dll'lerin Authenticode imzası
+            # "Microsoft Corporation" ve özetleri birebir tutuyor. Yalnızca bu sabit sürüm + SHA-256 kabul edilir.
+            local ver="135.0.3179.98" sha="a6647e22379156781d07894a59382e62bfb1b1413edbdb335ecbd811a8c72245"
+            local url="https://api.nuget.org/v3-flatcontainer/webview2.runtime.x64/$ver/webview2.runtime.x64.$ver.nupkg"
+            ensure_prefix
+            local tmp="$KIYAMET_HOME/wv2-$ver.nupkg" dest="$WINEPREFIX_DIR/drive_c/WebView2/$ver-x64"
+            msg "WebView2 $ver (x64) indiriliyor (~245 MB)…"
+            wget -q -O "$tmp" "$url" || die "İndirilemedi: $url"
+            if ! echo "$sha  $tmp" | sha256sum -c - >/dev/null 2>&1; then rm -f "$tmp"; die "SHA-256 tutmuyor; dosya kullanılmadı."; fi
+            msg "SHA-256 doğrulandı."
+            rm -rf "$dest" "$KIYAMET_HOME/wv2-x"; mkdir -p "$dest" "$KIYAMET_HOME/wv2-x"
+            unzip -q "$tmp" 'contentFiles/any/any/WebView2/*' -d "$KIYAMET_HOME/wv2-x" || die "Paket açılamadı."
+            cp -a "$KIYAMET_HOME/wv2-x/contentFiles/any/any/WebView2/." "$dest/"
+            rm -rf "$KIYAMET_HOME/wv2-x" "$tmp"
+            [ -f "$dest/msedgewebview2.exe" ] || die "msedgewebview2.exe bulunamadı."
+            local win; win="$(wine_cmd winepath -w "$dest" 2>/dev/null | tr -d '\r' | tail -n 1)"
+            conf_set WEBVIEW2_DIR "$win"
+            msg "WebView2 $ver kuruldu: $win"
+            [ -n "$WEBVIEW2_ARGS" ] && wv2_wrap_all "$WEBVIEW2_ARGS" "${WEBVIEW2_ARGS_END:-}"
+            ;;
         arguman)   # 3b: Chromium bayrakları
             # İki kanal: ortam değişkeni ve Microsoft'un belgelediği ilke kaydı
             # HKCU\Software\Policies\Microsoft\Edge\WebView2\AdditionalBrowserArguments
@@ -783,7 +805,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             done
             msg "3c kayıtları silindi."
             ;;
-        *) die "Kullanım: kiyamet webview2 [durum|test|kur <cab>|arguman ac|kapat|kayit|kayit-sil]" ;;
+        *) die "Kullanım: kiyamet webview2 [durum|test|kur <cab>|kur-nuget|arguman ac|tek|kapat|kayit|kayit-sil]" ;;
     esac
 }
 
