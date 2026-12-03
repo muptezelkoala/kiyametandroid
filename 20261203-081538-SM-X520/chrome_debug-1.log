@@ -1,0 +1,3 @@
+[384:388:1203/050347.738:ERROR:win_util.cc(1585)] failed to set WebView dpi awareness of 2: Başarılı. (0x0)
+[384:388:1203/050349.214:ERROR:network_change_notifier_win.cc(256)] WSALookupServiceBegin failed with: 8
+[384:388:1203/050349.993:ERROR:system_network_context_manager.cc(918)] Cannot use V8 Proxy resolver in single process mode.
