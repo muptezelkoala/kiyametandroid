@@ -1,0 +1,4 @@
+[396:400:1203/042620.595:ERROR:base\win\edge_dpi_util.cc:218] failed to set WebView dpi awareness of 2
+[396:400:1203/042622.284:ERROR:net\base\network_change_notifier_win.cc:324] WSALookupServiceBegin failed with: 8
+[396:400:1203/042622.781:ERROR:chrome\browser\net\system_network_context_manager.cc:1498] Cannot use V8 Proxy resolver in single process mode.
+[396:400:1203/042622.792:ERROR:components\optimization_guide\core\model_execution\performance_class.cc:103] Edge LLM: Not supported on WebView2
