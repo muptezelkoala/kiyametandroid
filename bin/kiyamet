@@ -138,10 +138,16 @@ wine_cmd() { ( setup_wine_env; glibc_run "$BOX64" "$WINE_DIR/bin/wine" "$@" ); }
 # Sanal masaüstünde (ya da RESOLUTION=off ise doğrudan) bir dosyayı çalıştırır ve bitmesini bekler.
 wine_run_file() {
     local file="$1"; shift
+    # .exe doğrudan çalıştırılır (start.exe bir konsol penceresi açıyordu); .lnk/.msi için "start".
+    local -a runargs=(start /wait /unix "$file" "$@")
+    if [[ "${file,,}" == *.exe ]]; then
+        local win; win="$(wine_cmd winepath -w "$file" 2>/dev/null | tr -d '\r' | tail -n 1)"
+        [ -n "$win" ] && runargs=("$win" "$@")
+    fi
     if [ "$RESOLUTION" != "off" ]; then
-        wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" start /wait /unix "$file" "$@"
+        wine_cmd explorer "/desktop=Kiyamet,$RESOLUTION" "${runargs[@]}"
     else
-        wine_cmd start /wait /unix "$file" "$@"
+        wine_cmd "${runargs[@]}"
     fi
     local rc=$?
     echo "Wine çıkış kodu: $rc"
@@ -526,6 +532,11 @@ cmd_logs_push() {
     local dest; dest="$dir/$(date +%Y%m%d-%H%M%S)-$(getprop ro.product.model 2>/dev/null | tr ' ' '_')"
     mkdir -p "$dest"
     cp "$LOG_DIR"/*.log "$dest"/ 2>/dev/null || die "Gönderilecek log yok ($LOG_DIR)."
+    # WebView2/Chromium'un kendi logu (--enable-logging ile EBWebView\chrome_debug.log)
+    local cl i=0
+    while IFS= read -r -d '' cl; do
+        i=$((i+1)); tail -n 3000 "$cl" > "$dest/chrome_debug-$i.log"
+    done < <(find "$WINEPREFIX_DIR/drive_c/users" -maxdepth 7 -iname 'chrome_debug.log' -print0 2>/dev/null)
     git -C "$dir" add -A
     git -C "$dir" -c user.name="$login" -c user.email="$login@users.noreply.github.com" \
         commit -q -m "Loglar: $(basename "$dest")" || die "Commit oluşturulamadı."
@@ -560,7 +571,8 @@ WV2_GUID="{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"   # Microsoft'un belgelediği 
 WV2_APP_EXE="kiyamet-launcher.exe"                  # kurulan launcher'ın dosya adı (tablet logu)
 # --js-flags=--jitless: V8 çalışma anında makine kodu üretmez; Box64 bu kodu da çevirmek zorunda
 # kalmadığı için bellek ve CPU kullanımı belirgin düşer (tablette WebView2 süreçleri 0,7-1,3 GB RSS).
-WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless"
+# --enable-logging --v=0: Chromium'un kendi logu EBWebView\chrome_debug.log'a yazılır (logs-gonder alır).
+WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --enable-logging --v=0"
 
 conf_set() {   # conf_set ANAHTAR "değer"  (ayar dosyasında satırı değiştirir, yoksa ekler)
     local key="$1" val="$2"
