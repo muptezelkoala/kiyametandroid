@@ -1,0 +1,6 @@
+=== kiyamet play – 2026-12-02 22:08:24 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=proton-11.0-3 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;33m[uyarı][0m Launcher bulunamadı. Ayar dosyasında LAUNCHER_EXE'yi elle belirtin (/data/data/com.termux/files/home/.config/kiyamet/kiyamet.conf).
+[1;31m[hata][0m Önce kurulum yapın: kiyamet setup ~/storage/downloads/<kurulum dosyası>

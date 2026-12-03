@@ -1,0 +1,310 @@
+=== kiyamet webview2 – 2026-12-02 21:35:24 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=proton-11.0-3 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m Termux:X11 başlatılıyor…
+[1;36m[kiyamet][0m Bulunan dosya: Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64.cab
+[1;33m[uyarı][0m Wine prefix henüz hazır değil; şimdi hazırlanıyor.
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m Wine prefix hazırlanıyor: /data/data/com.termux/files/home/.kiyamet/prefix-proton-11.0-3 (birkaç dakika sürebilir)
+[1;36m[kiyamet][0m Türkçe yerel ayar kontrol ediliyor (tr_TR.UTF-8)…
+[1;36m[kiyamet][0m Yerel ayar oluşturuldu: tr_TR.UTF-8
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE=""
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] Detected running wine with "wineboot"
+[BOX64] Counted 73 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="wineboot"
+[BOX64] argv[2]="-i"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+err:virtual:virtual_alloc_first_teb wine: failed to map the shared user data: c0000018
+[1;33m[uyarı][0m wineboot başarısız. Tanı için Box64 ayrıntılı log ile bir kez daha deneniyor…
+1217|0x3f0008a74b: Calling mmap(0x7fffffd50000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd60000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd70000, 0x80000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd70000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd70000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd70000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd80000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd90000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffd90000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffda0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdb0000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdb0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdb0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdc0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdd0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdd0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffde0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdf0000, 0x200000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdf0000, 0x100000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdf0000, 0x80000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdf0000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdf0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffdf0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe00000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe10000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe10000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe20000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe30000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe30000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe30000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe40000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe50000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe50000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe60000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe70000, 0x80000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe70000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe70000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe70000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe80000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe90000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffe90000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffea0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffeb0000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffeb0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffeb0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffec0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffed0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffed0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffee0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffef0000, 0x100000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffef0000, 0x80000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffef0000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffef0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7fffffef0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff00000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff10000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff10000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff20000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff30000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff30000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff30000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff40000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff50000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff50000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff60000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff70000, 0x80000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff70000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff70000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff70000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff80000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff90000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffff90000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffa0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffb0000, 0x40000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffb0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffb0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffc0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffd0000, 0x20000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffd0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f0008a74b: Calling mmap(0x7ffffffe0000, 0x10000, 0x0, 0x4022, -1, 0) =>Cannot allocate memory (12)
+ return 0xFFFFFFFFFFFFFFFF (errno=12:"Cannot allocate memory")
+1217|0x3f00093013: Calling getenv("WINEPRELOADRESERVE") => return 0x0(nil)
+1217|0x3f00093107: Calling mmap((nil), 0x401000, 0x3, 0x22, -1, 0) =>0x68000000
+ return 0x68000000
+1217|0x3f000163ff: Calling setlocale(0x0, 0x3F0009B17F, 0x110000, ...) => return 0x5443C040
+1217|0x3f00016415: Calling nl_langinfo(0xE, 0x3F0009B17F, 0x110000, ...) => return 0x78FF5F1D4C
+1217|0x3f00016b57: Calling strlen("TF-8") => return 0x4
+1217|0x3f000112fe: Calling strlen(""UTF-8"") => return 0x7
+1217|0x3f00016caf: Calling memcpy(0x3F002C4B08, 0x7900E0DE80, 0x8, ...) => return 0x3F002C4B08
+1217|0x3f00016cdb: Calling strlen("r_TR.UTF-8") => return 0xA
+1217|0x3f000112fe: Calling strlen(""tr_TR.UTF-8"") => return 0xD
+1217|0x3f00016e42: Calling memcpy(0x3F002C4B10, 0x7900E0DE80, 0xE, ...) => return 0x3F002C4B10
+1217|0x3f00016503: Calling strcmp("IBM855", "UTF8") => return 0xFFFFFFFFFFFFFFF4
+1217|0x3f00016503: Calling strcmp("ISO885915", "UTF8") => return 0xFFFFFFFFFFFFFFF4
+1217|0x3f00016503: Calling strcmp("ISO88598", "UTF8") => return 0xFFFFFFFFFFFFFFF4
+1217|0x3f00016503: Calling strcmp("SHIFTJIS", "UTF8") => return 0xFFFFFFFFFFFFFFFE
+1217|0x3f00016503: Calling strcmp("TIS620", "UTF8") => return 0xFFFFFFFFFFFFFF7A
+1217|0x3f00016503: Calling strcmp("UTF8", "UTF8") => return 0x0
+1217|0x3f00016534: Calling setlocale(0x6, 0x3F0009B17F, 0x78FF5F1D51, ...) => return 0x5447E3C0
+1217|0x3f0001654b: Calling setlocale(0x0, 0x3F0009B17F, 0x78FF5F1D51, ...) => return 0x5447E4E0
+1217|0x3f00016568: Calling setlocale(0x5, 0x3F0009B17F, 0x78FF5F1D51, ...) => return 0x5447E3C0
+1217|0x3f0001218b: Calling strlen("tr_TR.UTF-8") => return 0xB
+1217|0x3f000121fa: Calling strpbrk(0x7900E0DDD0, 0x3F0009CC26, 0xC, ...) => return 0x7900E0DDD2
+1217|0x3f00012472: Calling strpbrk(0x7900E0DDD3, 0x3F0009CC27, 0x5F, ...) => return 0x7900E0DDD5
+1217|0x3f000124a5: Calling strchr(0x7900E0DDD6, 0x40, 0x2E, ...) => return 0x0
+1217|0x3f000124bd: Calling strcpy(0x3F002C53C0, 0x7900E0DDD0, 0x2E, ...) => return 0x3F002C53C0
+1217|0x3f00012583: Calling strlen("tr") => return 0x2
+1217|0x3f00012595: Calling strcpy(0x3F002C53C3, 0x7900E0DDD3, 0x2E, ...) => return 0x3F002C53C3
+1217|0x3f000165bb: Calling strstr(0x7900E0E6D5, 0x3F0009BC04, 0x2E, ...) => return 0x0
+1217|0x3f000169a7: Calling strstr(0x7900E0E6D5, 0x3F0009BC1D, 0x2E, ...) => return 0x0
+1217|0x3f000169bc: Calling getenv("SteamGameId") => return 0x0(nil)
+1217|0x3f0001218b: Calling strlen("tr_TR.UTF-8") => return 0xB
+1217|0x3f000121fa: Calling strpbrk(0x7900E0DDD0, 0x3F0009CC26, 0xC, ...) => return 0x7900E0DDD2
+1217|0x3f00012472: Calling strpbrk(0x7900E0DDD3, 0x3F0009CC27, 0x5F, ...) => return 0x7900E0DDD5
+1217|0x3f000124a5: Calling strchr(0x7900E0DDD6, 0x40, 0x2E, ...) => return 0x0
+1217|0x3f000124bd: Calling strcpy(0x3F002C5360, 0x7900E0DDD0, 0x2E, ...) => return 0x3F002C5360
+1217|0x3f00012583: Calling strlen("tr") => return 0x2
+1217|0x3f00012595: Calling strcpy(0x3F002C5363, 0x7900E0DDD3, 0x2E, ...) => return 0x3F002C5363
+1217|0x3f000127a2: Calling asprintf(0x7900E0DDA8, 0x3F0009BA70, 0x5445BAA0, ...) => return 0x76
+1217|0x3f000127b9: Calling __open64(0x54439930, 0x0, 0x5445BAA0, ...) => return 0x3
+1217|0x3f00012801: Calling __fxstat64(0x1, 0x3, 0x7900E0DDB0, ...) => return 0x0
+1217|0x3f00012813: Calling malloc(0xC2122, 0x3, 0xC2122, ...) => return 0x5449E660
+1217|0x3f0001288a: Calling read(3, 0x5449e660, 794914) => return 0xC2122[20 00 00 00 00 00 00 00 00 00 ...] 
+1217|0x3f0001283a: Calling close(0x3, 0x5449E660, 0xC2122, ...) => return 0x0
+1217|0x3f000127d9: Calling free(0x54439930, 0x5449E660, 0xC2122, ...) => return 0x0
+1217|0x3f00011eaf: Calling strlen("tr-TR") => return 0x5
+1217|0x3f00011eaf: Calling strlen("tr-TR") => return 0x5
+1217|0x3f000166b3: Calling free(0x5449E660, 0x7900E0DD7C, 0x148, ...) => return 0x544EB3B4
+1217|0x3f000166ea: Calling setlocale(0x1, 0x3F000A33B3, 0x148, ...) => return 0x79012065A0
+1217|0x3f000127a2: Calling asprintf(0x7900E0DDA8, 0x3F0009BA70, 0x5445BAA0, ...) => return 0x76
+1217|0x3f000127b9: Calling __open64(0x54439930, 0x0, 0x5445BAA0, ...) => return 0x3
+1217|0x3f00012801: Calling __fxstat64(0x1, 0x3, 0x7900E0DDB0, ...) => return 0x0
+1217|0x3f00012813: Calling malloc(0x15BC, 0x3, 0x15BC, ...) => return 0x5447E720
+1217|0x3f0001288a: Calling read(3, 0x5447e720, 5564) => return 0x15BC[01 00 99 05 00 01 10 01 20 01 ...] 
+1217|0x3f0001283a: Calling close(0x3, 0x5447E720, 0x15BC, ...) => return 0x0
+1217|0x3f000127d9: Calling free(0x54439930, 0x5447E720, 0x15BC, ...) => return 0x0
+1217|0x3f0004e155: Calling pthread_sigmask(0x0, 0x3F002DEA20, 0x7900E0DD90, ...) => return 0x0
+1217|0x3f0009227e: Calling pthread_mutex_lock(0x3F00307C80, 0x3F002DEA20, 0x7900E0DD90, ...) => return 0x0
+1217|0x3f0008ef03: Calling getenv("PROTON_LIMIT_ADDRESS_SPACE") => return 0x0(nil)
+1217|0x3f0008ef14: Calling getenv("SteamGameId") => return 0x0(nil)
+1217|0x3f0008ab9f: Calling mmap(0x7ffe0000, 0x1000, 0x1, 0x22, -1, 0) =>0x82000000
+ return 0x82000000
+1217|0x3f0008ac73: Calling munmap(0x82000000, 0x1000, 0x1, ...) =>[[31mBOX64[0m] munmap(0x82000000, 0x1000)
+ return 0x0
+1217|0x3f0008ac38: Calling __errno_location() => return 0x7901294C10 (errno=17:"Dosya var")
+1217|0x3f0008f4f3: Calling __errno_location() => return 0x7901294C10 (errno=17:"Dosya var")
+1217|0x3f0004e1ae: Calling pthread_mutex_unlock(0x3F00307C80, 0x7900E0DD90, 0x0, ...) => return 0x0
+1217|0x3f000924fd: Calling pthread_sigmask(0x2, 0x7900E0DD90, 0x0, ...) => return 0x0
+1217|0x3f000118fe: Calling snprintf(0x3f002c4f04, 1020, "%s:%s:%s " (,0x3f0009b6b8)) => return 0x24(err:virtual:virtual_alloc_first_teb )
+1217|0x3f000873eb: Calling __vsnprintf(0x7900E0DAC0, 0x400, 0x3F000B1A00, ...) => return 0x33
+1217|0x3f000113d9: Calling strrchr(0x7900E0DAC0, 0xA, 0x3F000B1A00, ...) => return 0x7900E0DAF2
+1217|0x3f00011411: Calling memcpy(0x3F002C4F28, 0x7900E0DAC0, 0x33, ...) => return 0x3F002C4F28
+1217|0x3f00011427: Calling write(2, 0x3f002c4f04"err:virtual:virtual_alloc_first_teb wine: failed to map the shared user data: c0000018
+", 87) =>err:virtual:virtual_alloc_first_teb wine: failed to map the shared user data: c0000018
+ return 0x57
+1217|0x3f00096b7e: Calling exit(0x1, 0x3F002C4F04, 0xFFFFFFFF, ...) =>[BOX64] Calling atexit registered functions (exiting box64)
+[BOX64] Calling atexit registered functions
+[BOX64] Calling fini for all loaded elfs and unload native libs
+[BOX64] Calling atexit registered functions for elf: 0x5442b4b0//data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wine
+[BOX64] Calling Fini[0] for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wine @0x100001090
+1217|0x1000010b3: Calling __cxa_finalize(0x100202008, 0x3F002C4F04, 0xFFFFFFFF, ...) =>[BOX64] Calling atexit registered functions for elf: 0x5442b4b0//data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wine
+ return 0x57
+[BOX64] Calling Fini for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wine @0x100001324
+[BOX64] Finished calling fini for dlopened libs
+[BOX64] Calling atexit registered functions for elf: 0x544297f0//data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Calling Fini[0] for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so @0x3f0000ca10
+1217|0x3f0000ca33: Calling __cxa_finalize(0x3F002C2620, 0x3F002C4F04, 0xFFFFFFFF, ...) =>[BOX64] Calling atexit registered functions for elf: 0x544297f0//data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+ return 0x100202010
+[BOX64] Calling Fini for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so @0x3f0009a974
+[BOX64] Unloaded main elf: Will Dec RefCount of 2 libs
+[BOX64] 1217|Free a X86_64 Emu (0x5442d510)
+[1;31m[hata][0m wineboot başarısız oldu (log: /data/data/com.termux/files/home/kiyamet-logs/20261202-213524-webview2.log)
