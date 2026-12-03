@@ -581,7 +581,12 @@ WV2_APP_EXE="kiyamet-launcher.exe"                  # kurulan launcher'ın dosya
 #   tarayıcı daveti bu sürede gönderemiyor. Tarayıcı bu bayrağı renderer ve diğer alt süreçlere aktarır
 #   (render_process_host_impl.cc, browser_child_process_host_impl.cc).
 # --disable-hang-monitor / --disable-gpu-watchdog: yavaşlığı donma sanan zamanlayıcıları kapatır.
-WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --ipc-connection-timeout=600 --disable-hang-monitor --disable-gpu-watchdog --enable-logging --v=0"
+WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --ipc-connection-timeout=600 --disable-hang-monitor --disable-gpu-watchdog --disable-dev-shm-usage --disable-background-networking --disable-component-update --disable-domain-reliability --disable-sync --disable-breakpad --no-first-run --disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows --enable-logging --v=0"
+# Komut satırının SONUNA eklenir (Chromium'da tekrarlanan bayrakta sondaki geçerli): launcher'ın kendi
+# --disable-features listesi + Wine'da WebView2 için gerekenler. RendererCodeIntegrity, sayfa çizicinin
+# yalnızca Microsoft imzalı DLL yüklemesini zorunlu kılar; Wine'ın DLL'leri imzasız olduğu için kapatılır
+# (Wine 10'da WebView2 çalıştıran webees/winforms-wine-runtime ile aynı ayar).
+WV2_ARGS_END_DEFAULT="--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection,RendererCodeIntegrity,NetworkServiceSandbox"
 
 conf_set() {   # conf_set ANAHTAR "değer"  (ayar dosyasında satırı değiştirir, yoksa ekler)
     local key="$1" val="$2"
@@ -617,7 +622,7 @@ wv2_runtime_dirs() {
 # sembolik bağlantıya veriyor). Aracı msedgewebview2.exe olarak yerine geçer, kiyamet-wv2-args.txt'deki
 # bayrakları ekleyip gerçek exe'yi başlatır. Runtime dosyalarının içeriği değişmez; "arguman kapat" geri alır.
 wv2_wrap_dir() {
-    local d="$1" wv2args="$2" wrapper="$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe"
+    local d="$1" wv2args="$2" wv2end="$3" wrapper="$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe"
     # Eski düzen (msedgewebview2_real.exe) varsa önce geri al
     if [ -f "$d/msedgewebview2_real.exe" ]; then mv -f "$d/msedgewebview2_real.exe" "$d/msedgewebview2.exe"; fi
     if [ ! -f "$d/kiyamet-real/msedgewebview2.exe" ]; then
@@ -632,14 +637,14 @@ wv2_wrap_dir() {
         [ -e "$d/kiyamet-real/$name" ] || ln -s "../$name" "$d/kiyamet-real/$name"
     done
     cp -f "$wrapper" "$d/msedgewebview2.exe"
-    printf '%s\n' "$wv2args" > "$d/kiyamet-wv2-args.txt"
+    printf '%s\n%s\n' "$wv2args" "$wv2end" > "$d/kiyamet-wv2-args.txt"
 }
 
 wv2_wrap_all() {
-    local wv2args="$1" d n=0
+    local wv2args="$1" wv2end="${2:-}" d n=0
     [ -f "$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe" ] || die "Aracı program bulunamadı."
     while IFS= read -r d; do
-        wv2_wrap_dir "$d" "$wv2args" || die "Aracı kurulamadı: $d"
+        wv2_wrap_dir "$d" "$wv2args" "$wv2end" || die "Aracı kurulamadı: $d"
         n=$((n+1)); msg "  aracı kuruldu: ${d#"$WINEPREFIX_DIR"/drive_c/}"
     done < <(wv2_runtime_dirs)
     [ "$n" -gt 0 ] || warn "WebView2 runtime bulunamadı; önce: kiyamet webview2 kur"
@@ -699,7 +704,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             [ -n "$win" ] || die "Windows yolu çevrilemedi."
             conf_set WEBVIEW2_DIR "$win"
             msg "3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=$win (sürüm $ver, $arch)"
-            [ -n "$WEBVIEW2_ARGS" ] && wv2_wrap_all "$WEBVIEW2_ARGS"
+            [ -n "$WEBVIEW2_ARGS" ] && wv2_wrap_all "$WEBVIEW2_ARGS" "${WEBVIEW2_ARGS_END:-}"
             ;;
         arguman)   # 3b: Chromium bayrakları
             # İki kanal: ortam değişkeni ve Microsoft'un belgelediği ilke kaydı
@@ -718,9 +723,10 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
                 ac)     WV2_ARGS_DEFAULT="$wanted"
                         conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"
                         wine_cmd reg add "$pol" /v "$WV2_APP_EXE" /t REG_SZ /d "$WV2_ARGS_DEFAULT" /f >/dev/null
-                        wv2_wrap_all "$WV2_ARGS_DEFAULT"
-                        msg "3b açık: $WV2_ARGS_DEFAULT" ;;
-                kapat)  conf_set WEBVIEW2_ARGS ""
+                        conf_set WEBVIEW2_ARGS_END "$WV2_ARGS_END_DEFAULT"
+                        wv2_wrap_all "$WV2_ARGS_DEFAULT" "$WV2_ARGS_END_DEFAULT"
+                        msg "3b açık: $WV2_ARGS_DEFAULT … $WV2_ARGS_END_DEFAULT" ;;
+                kapat)  conf_set WEBVIEW2_ARGS ""; conf_set WEBVIEW2_ARGS_END ""
                         wine_cmd reg delete "$pol" /v "$WV2_APP_EXE" /f >/dev/null 2>&1
                         wv2_unwrap_all
                         msg "3b kapalı." ;;

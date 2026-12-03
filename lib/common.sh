@@ -23,7 +23,7 @@ load_config() {
     LAUNCHER_EXE=""; RESOLUTION="1280x720"; FPS_LIMIT="60"; GRAPHICS="virgl"
     VIRGL_GL_VERSION="4.0"; VIRGL_GLSL_VERSION="400"; BOX64_PRESET="dengeli"; BOX64_LOG_LEVEL="1"
     AUDIO="1"; WINE_LOCALE="tr_TR.UTF-8"; LOG_DIR="$HOME/kiyamet-logs"; LOG_KEEP="30"; EXTRA_ENV=""
-    WEBVIEW2_DIR=""; WEBVIEW2_ARGS=""
+    WEBVIEW2_DIR=""; WEBVIEW2_ARGS=""; WEBVIEW2_ARGS_END=""
     LOG_REPO=""; LOG_BRANCH="loglar"
     # shellcheck source=/dev/null
     [ -f "$KIYAMET_CONF" ] && . "$KIYAMET_CONF"

@@ -21,6 +21,7 @@
 #define WIN32_LEAN_AND_MEAN
 #include <windows.h>
 #include <wchar.h>
+#include <string.h>
 
 #define REAL_NAME L"kiyamet-real\\msedgewebview2.exe"
 #define ARGS_NAME L"kiyamet-wv2-args.txt"
@@ -38,24 +39,35 @@ static const wchar_t *skip_program_name(const wchar_t *cmd)
     return cmd; /* boşlukla ya da sonla başlar */
 }
 
-/* kiyamet-wv2-args.txt'yi (UTF-8, tek satır) okur. */
-static wchar_t *read_args(const wchar_t *dir)
+/* kiyamet-wv2-args.txt'yi (UTF-8) okur: 1. satır program adından hemen sonra, 2. satır (varsa)
+ * komut satırının SONUNA eklenir. Chromium'da aynı bayrak iki kez geçerse sondaki geçerli olduğundan
+ * --disable-features gibi uygulamanın da verdiği bayraklar 2. satıra (birleştirilmiş olarak) konur. */
+static void read_args(const wchar_t *dir, wchar_t **first, wchar_t **last)
 {
+    *first = *last = NULL;
     wchar_t path[MAX_PATH * 2];
     _snwprintf(path, MAX_PATH * 2, L"%ls\\%ls", dir, ARGS_NAME);
     HANDLE f = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
-    if (f == INVALID_HANDLE_VALUE) return NULL;
-    char buf[4096];
+    if (f == INVALID_HANDLE_VALUE) return;
+    char buf[8192];
     DWORD n = 0;
     BOOL ok = ReadFile(f, buf, sizeof(buf) - 1, &n, NULL);
     CloseHandle(f);
-    if (!ok) return NULL;
-    while (n > 0 && (buf[n - 1] == '\n' || buf[n - 1] == '\r' || buf[n - 1] == ' ')) n--;
+    if (!ok) return;
     buf[n] = 0;
-    int wn = MultiByteToWideChar(CP_UTF8, 0, buf, -1, NULL, 0);
-    wchar_t *w = HeapAlloc(GetProcessHeap(), 0, wn * sizeof(wchar_t));
-    MultiByteToWideChar(CP_UTF8, 0, buf, -1, w, wn);
-    return w;
+    char *lines[2] = { buf, NULL };
+    char *nl = strchr(buf, '\n');
+    if (nl) { *nl = 0; lines[1] = nl + 1; }
+    for (int i = 0; i < 2; i++) {
+        if (!lines[i]) continue;
+        size_t len = strlen(lines[i]);
+        while (len > 0 && (lines[i][len - 1] == '\n' || lines[i][len - 1] == '\r' || lines[i][len - 1] == ' ')) lines[i][--len] = 0;
+        if (!len) continue;
+        int wn = MultiByteToWideChar(CP_UTF8, 0, lines[i], -1, NULL, 0);
+        wchar_t *w = HeapAlloc(GetProcessHeap(), 0, wn * sizeof(wchar_t));
+        MultiByteToWideChar(CP_UTF8, 0, lines[i], -1, w, wn);
+        if (i == 0) *first = w; else *last = w;
+    }
 }
 
 int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR cmdline, int show)
@@ -72,14 +84,14 @@ int WINAPI wWinMain(HINSTANCE inst, HINSTANCE prev, PWSTR cmdline, int show)
     _snwprintf(real, MAX_PATH * 2, L"%ls\\%ls", self, REAL_NAME);
 
     const wchar_t *rest = skip_program_name(GetCommandLineW());
-    wchar_t *extra = read_args(self);
+    wchar_t *first, *last;
+    read_args(self, &first, &last);
 
-    size_t total = wcslen(real) + wcslen(rest) + (extra ? wcslen(extra) : 0) + 16;
+    size_t total = wcslen(real) + wcslen(rest) + (first ? wcslen(first) : 0) + (last ? wcslen(last) : 0) + 16;
     wchar_t *cmd = HeapAlloc(GetProcessHeap(), 0, total * sizeof(wchar_t));
-    if (extra && *extra)
-        _snwprintf(cmd, total, L"\"%ls\" %ls%ls", real, extra, rest);
-    else
-        _snwprintf(cmd, total, L"\"%ls\"%ls", real, rest);
+    _snwprintf(cmd, total, L"\"%ls\"%ls%ls%ls%ls%ls", real,
+               first ? L" " : L"", first ? first : L"", rest,
+               last ? L" " : L"", last ? last : L"");
 
     STARTUPINFOW si;
     GetStartupInfoW(&si);
