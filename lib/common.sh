@@ -49,25 +49,6 @@ start_log() {
     echo "Ayarlar: WINE=$WINE_VERSION GRAPHICS=$GRAPHICS BOX64_PRESET=$BOX64_PRESET RES=$RESOLUTION AUDIO=$AUDIO"
 }
 
-# --- Box64 ayar dosyası ----------------------------------------------------
-# Paketin box64rc'si + bizim program bölümlerimiz. Box64, Wine altında çalışan programın exe adıyla
-# ("msedgewebview2.exe") eşleşen bölümü uygular (core.c: ApplyEnvFileEntry(box64_wine_guest_name)).
-# BOX64_INSERT_ARGS bayrakları o programın komut satırına ekler. Tablette WebView2 ne
-# WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS'ı ne de ilke kaydını uyguladı; bu yol WebView2'den bağımsız.
-write_box64rc() {
-    local out="$KIYAMET_HOME/box64.box64rc" base="$GLIBC_PREFIX/etc/box64.box64rc"
-    mkdir -p "$KIYAMET_HOME" || return 1
-    {
-        [ -f "$base" ] && cat "$base"
-        echo
-        echo "# --- kiyamet (otomatik üretildi; elle değiştirmeyin) ---"
-        if [ -n "$WEBVIEW2_ARGS" ]; then
-            echo "[msedgewebview2.exe]"
-            echo "BOX64_INSERT_ARGS=$WEBVIEW2_ARGS"
-        fi
-    } > "$out.tmp" && mv -f "$out.tmp" "$out"
-}
-
 # --- Box64 ön ayarları ------------------------------------------------------
 box64_preset_env() {
     case "$BOX64_PRESET" in
@@ -85,7 +66,6 @@ box64_preset_env() {
                    BOX64_DYNAREC_CALLRET=0 BOX64_DYNAREC_WAIT=1 ;;
     esac
     export BOX64_DYNAREC=1 BOX64_MMAP32=1 BOX64_LOG="$BOX64_LOG_LEVEL" BOX64_SHOWSEGV=1
-    write_box64rc && export BOX64_RCFILE="$KIYAMET_HOME/box64.box64rc"
     [ "$BOX64_LOG_LEVEL" = "0" ] && export BOX64_NOBANNER=1
 }
 

@@ -585,6 +585,40 @@ wv2_find() {
     return 1
 }
 
+# Prefix'teki WebView2 runtime klasörleri (gerçek ya da aracıya alınmış msedgewebview2.exe içeren)
+wv2_runtime_dirs() {
+    find "$WINEPREFIX_DIR/drive_c/WebView2" "$WINEPREFIX_DIR/drive_c/Program Files (x86)/Microsoft/EdgeWebView/Application" \
+         -maxdepth 3 \( -iname 'msedgewebview2.exe' -o -iname 'msedgewebview2_real.exe' \) -printf '%h\n' 2>/dev/null | sort -u
+}
+
+# Aracı (tools/wv2wrap): gerçek exe msedgewebview2_real.exe olur, aracı onun yerine geçer ve
+# kiyamet-wv2-args.txt'deki bayrakları ekleyip gerçek exe'yi başlatır. Runtime dosyalarının
+# içeriği değişmez; "arguman kapat" her şeyi geri alır.
+wv2_wrap_all() {
+    local wv2args="$1" wrapper="$KIYAMET_SRC/tools/wv2wrap/msedgewebview2.exe" d n=0
+    [ -f "$wrapper" ] || die "Aracı program bulunamadı: $wrapper"
+    while IFS= read -r d; do
+        if [ ! -f "$d/msedgewebview2_real.exe" ]; then
+            mv "$d/msedgewebview2.exe" "$d/msedgewebview2_real.exe" || die "Yeniden adlandırılamadı: $d"
+        fi
+        cp -f "$wrapper" "$d/msedgewebview2.exe"
+        printf '%s\n' "$wv2args" > "$d/kiyamet-wv2-args.txt"
+        n=$((n+1)); msg "  aracı kuruldu: ${d#"$WINEPREFIX_DIR"/drive_c/}"
+    done < <(wv2_runtime_dirs)
+    [ "$n" -gt 0 ] || warn "WebView2 runtime bulunamadı; önce: kiyamet webview2 kur"
+}
+
+wv2_unwrap_all() {
+    local d
+    while IFS= read -r d; do
+        if [ -f "$d/msedgewebview2_real.exe" ]; then
+            mv -f "$d/msedgewebview2_real.exe" "$d/msedgewebview2.exe"
+            rm -f "$d/kiyamet-wv2-args.txt"
+            msg "  aracı kaldırıldı: ${d#"$WINEPREFIX_DIR"/drive_c/}"
+        fi
+    done < <(wv2_runtime_dirs)
+}
+
 cmd_webview2() {
     local sub="${1:-durum}"; shift 2>/dev/null
     case "$sub" in
@@ -623,6 +657,7 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             [ -n "$win" ] || die "Windows yolu çevrilemedi."
             conf_set WEBVIEW2_DIR "$win"
             msg "3a tamam: WEBVIEW2_BROWSER_EXECUTABLE_FOLDER=$win (sürüm $ver, $arch)"
+            [ -n "$WEBVIEW2_ARGS" ] && wv2_wrap_all "$WEBVIEW2_ARGS"
             ;;
         arguman)   # 3b: Chromium bayrakları
             # İki kanal: ortam değişkeni ve Microsoft'un belgelediği ilke kaydı
@@ -634,9 +669,11 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             case "${1:-ac}" in
                 ac)     conf_set WEBVIEW2_ARGS "$WV2_ARGS_DEFAULT"
                         wine_cmd reg add "$pol" /v "$WV2_APP_EXE" /t REG_SZ /d "$WV2_ARGS_DEFAULT" /f >/dev/null
-                        msg "3b açık (ortam + ilke kaydı, $WV2_APP_EXE): $WV2_ARGS_DEFAULT" ;;
+                        wv2_wrap_all "$WV2_ARGS_DEFAULT"
+                        msg "3b açık: $WV2_ARGS_DEFAULT" ;;
                 kapat)  conf_set WEBVIEW2_ARGS ""
                         wine_cmd reg delete "$pol" /v "$WV2_APP_EXE" /f >/dev/null 2>&1
+                        wv2_unwrap_all
                         msg "3b kapalı." ;;
                 *) die "Kullanım: kiyamet webview2 arguman [ac|kapat]" ;;
             esac
@@ -673,6 +710,11 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
             done
             echo "--- EdgeUpdate servisi (kurulum sırasında yarım kalan) ---"
             wine_cmd sc qc edgeupdate 2>/dev/null | tr -d '\r' | grep -E 'START_TYPE|BINARY' || echo "  yok"
+            echo "--- Aracı (bayrak ekleyici) durumu ---"
+            local d; while IFS= read -r d; do
+                if [ -f "$d/msedgewebview2_real.exe" ]; then echo "  AÇIK: ${d#"$WINEPREFIX_DIR"/drive_c/} → $(cat "$d/kiyamet-wv2-args.txt" 2>/dev/null)"
+                else echo "  kapalı: ${d#"$WINEPREFIX_DIR"/drive_c/}"; fi
+            done < <(wv2_runtime_dirs)
             echo "--- Kurulu dosyalar ---"
             find "$WINEPREFIX_DIR/drive_c/WebView2" "$WINEPREFIX_DIR/drive_c/Program Files (x86)/Microsoft" \
                  -maxdepth 3 -iname 'msedgewebview2.exe' -o -maxdepth 3 -iname 'MicrosoftEdgeUpdate.exe' 2>/dev/null \
