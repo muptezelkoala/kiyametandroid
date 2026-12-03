@@ -1,5 +1,3 @@
-paket-002-ekran-goruntusu
+paket-002-guncelle
 kiyamet stop
 kiyamet update
-kiyamet webview2 arguman tek
-kiyamet oyna 10
