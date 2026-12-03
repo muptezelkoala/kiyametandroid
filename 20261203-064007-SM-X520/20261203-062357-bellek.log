@@ -1,0 +1,4 @@
+zaman | boş bellek (MB) | toplam (MB) | wine/box64 süreç sayısı | wine/box64 RSS (MB) | en büyük 3 süreç
+06:24:04 | 2582 | 7656 | 20 | 2258 | 820MB:msedgewebview2.exe 263MB:kiyamet-launcher.exe 219MB:msedgewebview2.exe
+06:24:10 | 1531 | 7656 | 19 | 3603 | 1287MB:msedgewebview2.exe 1181MB:msedgewebview2.exe 220MB:msedgewebview2.exe
+06:24:17 | 1426 | 7656 | 12 | 2855 | 1180MB:msedgewebview2.exe 1177MB:msedgewebview2.exe 220MB:msedgewebview2.exe

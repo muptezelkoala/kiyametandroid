@@ -1,0 +1,13 @@
+zaman | boş bellek (MB) | toplam (MB) | wine/box64 süreç sayısı | wine/box64 RSS (MB) | en büyük 3 süreç
+06:37:36 | 4333 | 7656 | 3 | 143 | 76MB:wineboot.exe 34MB:? 33MB:kiyamet-launcher.exe
+06:37:41 | 3472 | 7656 | 10 | 1106 | 188MB:kiyamet-launcher.exe 174MB:explorer.exe 121MB:start.exe
+06:37:48 | 1908 | 7656 | 16 | 3115 | 1265MB:msedgewebview2.exe 270MB:kiyamet-launcher.exe 223MB:msedgewebview2.exe
+06:37:54 | 1008 | 7656 | 17 | 4245 | 1293MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 267MB:kiyamet-launcher.exe
+06:38:00 | 990 | 7656 | 17 | 4209 | 1282MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 267MB:kiyamet-launcher.exe
+06:38:07 | 972 | 7656 | 17 | 4208 | 1282MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
+06:38:13 | 939 | 7656 | 17 | 4208 | 1282MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
+06:38:19 | 918 | 7656 | 17 | 4214 | 1281MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
+06:38:26 | 945 | 7656 | 17 | 4214 | 1281MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
+06:38:32 | 926 | 7656 | 17 | 4214 | 1281MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
+06:38:38 | 919 | 7656 | 17 | 4214 | 1281MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
+06:38:45 | 917 | 7656 | 17 | 4214 | 1281MB:msedgewebview2.exe 1185MB:msedgewebview2.exe 266MB:kiyamet-launcher.exe
