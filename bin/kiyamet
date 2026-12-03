@@ -572,7 +572,12 @@ WV2_APP_EXE="kiyamet-launcher.exe"                  # kurulan launcher'ın dosya
 # --js-flags=--jitless: V8 çalışma anında makine kodu üretmez; Box64 bu kodu da çevirmek zorunda
 # kalmadığı için bellek ve CPU kullanımı belirgin düşer (tablette WebView2 süreçleri 0,7-1,3 GB RSS).
 # --enable-logging --v=0: Chromium'un kendi logu EBWebView\chrome_debug.log'a yazılır (logs-gonder alır).
-WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --enable-logging --v=0"
+# --ipc-connection-timeout=600: alt süreçler tarayıcıya bağlanamazsa 15 sn sonra kendini kapatıyor
+#   (chrome_debug.log: "Terminating current process after 15 seconds with no connection"); Box64 altında
+#   tarayıcı daveti bu sürede gönderemiyor. Tarayıcı bu bayrağı renderer ve diğer alt süreçlere aktarır
+#   (render_process_host_impl.cc, browser_child_process_host_impl.cc).
+# --disable-hang-monitor / --disable-gpu-watchdog: yavaşlığı donma sanan zamanlayıcıları kapatır.
+WV2_ARGS_DEFAULT="--no-sandbox --disable-gpu --disable-gpu-compositing --in-process-gpu --renderer-process-limit=1 --js-flags=--jitless --ipc-connection-timeout=600 --disable-hang-monitor --disable-gpu-watchdog --enable-logging --v=0"
 
 conf_set() {   # conf_set ANAHTAR "değer"  (ayar dosyasında satırı değiştirir, yoksa ekler)
     local key="$1" val="$2"
