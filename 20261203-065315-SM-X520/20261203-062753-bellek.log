@@ -1,0 +1,19 @@
+zaman | boş bellek (MB) | toplam (MB) | wine/box64 süreç sayısı | wine/box64 RSS (MB) | en büyük 3 süreç
+06:27:59 | 3336 | 7656 | 7 | 537 | 117MB:plugplay.exe 97MB:winedevice.exe 91MB:services.exe
+06:28:06 | 2726 | 7656 | 13 | 1648 | 275MB:kiyamet-launcher.exe 182MB:explorer.exe 162MB:tabtip.exe
+06:28:13 | 1908 | 7656 | 16 | 2636 | 1169MB:msedgewebview2.exe 269MB:kiyamet-launcher.exe 217MB:msedgewebview2.exe
+06:28:19 | 1628 | 7656 | 17 | 3427 | 1180MB:msedgewebview2.exe 1163MB:msedgewebview2.exe 218MB:kiyamet-launcher.exe
+06:28:26 | 1685 | 7656 | 17 | 3080 | 1160MB:msedgewebview2.exe 1122MB:msedgewebview2.exe 213MB:msedgewebview2.exe
+06:28:32 | 1693 | 7656 | 17 | 3020 | 1160MB:msedgewebview2.exe 1110MB:msedgewebview2.exe 213MB:msedgewebview2.exe
+06:28:38 | 2935 | 7656 | 16 | 1860 | 1110MB:msedgewebview2.exe 213MB:msedgewebview2.exe 87MB:services.exe
+06:28:45 | 3100 | 7656 | 16 | 1863 | 1110MB:msedgewebview2.exe 216MB:msedgewebview2.exe 87MB:services.exe
+06:28:51 | 3111 | 7656 | 16 | 1863 | 1110MB:msedgewebview2.exe 216MB:msedgewebview2.exe 87MB:services.exe
+06:28:57 | 3178 | 7656 | 16 | 1863 | 1110MB:msedgewebview2.exe 216MB:msedgewebview2.exe 87MB:services.exe
+06:29:04 | 3193 | 7656 | 16 | 1863 | 1110MB:msedgewebview2.exe 216MB:msedgewebview2.exe 87MB:services.exe
+06:29:10 | 3011 | 7656 | 16 | 1863 | 1110MB:msedgewebview2.exe 216MB:msedgewebview2.exe 87MB:services.exe
+06:29:16 | 2378 | 7656 | 17 | 1989 | 1171MB:msedgewebview2.exe 217MB:msedgewebview2.exe 174MB:msedgewebview2.exe
+06:29:22 | 3499 | 7656 | 16 | 1813 | 1171MB:msedgewebview2.exe 217MB:msedgewebview2.exe 78MB:msedgewebview2.exe
+06:29:29 | 3506 | 7656 | 16 | 1813 | 1171MB:msedgewebview2.exe 217MB:msedgewebview2.exe 78MB:msedgewebview2.exe
+06:29:35 | 3495 | 7656 | 16 | 1813 | 1171MB:msedgewebview2.exe 217MB:msedgewebview2.exe 78MB:msedgewebview2.exe
+06:29:41 | 3278 | 7656 | 16 | 1791 | 1171MB:msedgewebview2.exe 217MB:msedgewebview2.exe 78MB:msedgewebview2.exe
+06:29:47 | 3298 | 7656 | 16 | 1792 | 1171MB:msedgewebview2.exe 220MB:msedgewebview2.exe 78MB:msedgewebview2.exe
