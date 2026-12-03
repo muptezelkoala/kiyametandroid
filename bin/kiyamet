@@ -24,6 +24,7 @@ Kullanım: kiyamet [komut]
   doctor              Kurulumu kontrol et ve rapor ver
   logs                Logları zip'le (İndirilenler/KiyametLoglari)
   logs-gonder         Logları GitHub deposunun "loglar" dalına yükle
+  uzaktan             Depodaki "kontrol" dalından gelen (izinli) komutları çalıştır, logları gönder
   wine-surum [sürüm]  Wine sürümünü göster/değiştir (ör. proton-11.0-3)
   webview2 ...        WebView2: durum | kur <cab> | arguman ac|kapat | kayit | kayit-sil
   stop                Wine, X11, VirGL ve sesi kapat
@@ -777,6 +778,74 @@ Microsoft'un sitesinden indirin: https://developer.microsoft.com/microsoft-edge/
     esac
 }
 
+# --- Uzaktan çalıştırma -------------------------------------------------------
+# GitHub deposunun "kontrol" dalındaki komut.txt'yi her dakika okur; ilk satır benzersiz bir kimlik,
+# sonraki satırlar izin verilen kiyamet komutlarıdır. Yeni bir kimlik görünce komutları sırayla
+# çalıştırır ve logları "loglar" dalına gönderir. Rastgele kabuk komutu ÇALIŞTIRILMAZ: yalnızca
+# aşağıdaki alt komutlar, yalnızca harf/rakam/._=- içeren argümanlarla kabul edilir.
+REMOTE_BRANCH="kontrol"
+REMOTE_ALLOWED=" stop update webview2 wine-surum test-hepsi test-gl test-wine doctor prefix-init logs-gonder oyna bekle "
+
+remote_repo_url() {
+    local repo="$LOG_REPO"
+    [ -n "$repo" ] || repo="$(git -C "$KIYAMET_SRC" remote get-url origin 2>/dev/null | sed -E 's#^https://github.com/##; s#\.git$##')"
+    echo "https://github.com/$repo"
+}
+
+# Tek bir komut satırını doğrulayıp çalıştırır.
+remote_run_line() {
+    local line="$1"
+    local -a w
+    read -r -a w <<<"$line"
+    [ ${#w[@]} -gt 0 ] || return 0
+    [ "${w[0]}" = "kiyamet" ] || { warn "Reddedildi (kiyamet ile başlamıyor): $line"; return 1; }
+    local sub="${w[1]:-}" t
+    case "$REMOTE_ALLOWED" in *" $sub "*) ;; *) warn "Reddedildi (izinli değil): $sub"; return 1 ;; esac
+    for t in "${w[@]:1}"; do
+        [[ "$t" =~ ^[A-Za-z0-9._=-]+$ ]] || { warn "Reddedildi (geçersiz argüman): $t"; return 1; }
+    done
+    msg "UZAKTAN ▶ $line"
+    case "$sub" in
+        oyna)   # oyna <dakika>: launcher'ı başlat, süre dolunca kapat
+            local mins="${w[2]:-5}"; [[ "$mins" =~ ^[0-9]+$ ]] || mins=5
+            "$KIYAMET_SRC/bin/kiyamet" play </dev/null &
+            local pid=$!
+            local i; for i in $(seq 1 $((mins * 6))); do kill -0 "$pid" 2>/dev/null || break; sleep 10; done
+            "$KIYAMET_SRC/bin/kiyamet" stop </dev/null
+            wait "$pid" 2>/dev/null ;;
+        bekle)  sleep "$(( ${w[2]:-1} * 60 ))" ;;
+        update) (cd "$KIYAMET_SRC" && git pull --ff-only && bash ./install.sh </dev/null) ;;
+        *)      yes e | "$KIYAMET_SRC/bin/kiyamet" "${w[@]:1}" ;;
+    esac
+}
+
+cmd_remote() {
+    local url; url="$(remote_repo_url)"
+    local dir="$KIYAMET_HOME/kontrol" seen_file="$KIYAMET_HOME/uzaktan.son"
+    command -v termux-wake-lock >/dev/null 2>&1 && termux-wake-lock
+    msg "Uzaktan çalıştırma açık: $url ($REMOTE_BRANCH dalı). Durdurmak için Ctrl+C."
+    msg "Tablet şarjda kalsın, Termux açık dursun."
+    while true; do
+        rm -rf "$dir"
+        if git clone -q --depth 1 --branch "$REMOTE_BRANCH" "$url" "$dir" 2>/dev/null && [ -f "$dir/komut.txt" ]; then
+            local id; id="$(head -n 1 "$dir/komut.txt" | tr -dc 'A-Za-z0-9._-')"
+            if [ -n "$id" ] && [ "$id" != "$(cat "$seen_file" 2>/dev/null)" ]; then
+                echo "$id" > "$seen_file"
+                msg "Yeni komut paketi: $id"
+                local line
+                while IFS= read -r line; do
+                    remote_run_line "$line" || true
+                done < <(tail -n +2 "$dir/komut.txt" | tr -d '\r')
+                ( "$KIYAMET_SRC/bin/kiyamet" logs-gonder </dev/null ) || warn "Loglar gönderilemedi."
+                msg "Paket bitti: $id. Yeni komut bekleniyor…"
+                # Kod güncellendiyse yeni sürümle devam et
+                exec "$KIYAMET_SRC/bin/kiyamet" uzaktan
+            fi
+        fi
+        sleep 60
+    done
+}
+
 # --- Giriş -------------------------------------------------------------------
 require_termux
 load_config
@@ -787,6 +856,7 @@ case "$cmd" in
     update) cd "$KIYAMET_SRC" && git pull --ff-only && bash ./install.sh ;;
     logs)   cmd_logs ;;
     logs-gonder) cmd_logs_push ;;
+    uzaktan)    cmd_remote ;;
     wine-surum) start_log wine-surum; cmd_wine_version "$@" ;;
     webview2)   start_log webview2;   check_wine; start_x11; cmd_webview2 "$@" ;;
     stop)   start_log stop; stop_all ;;
