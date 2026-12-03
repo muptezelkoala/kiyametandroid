@@ -68,8 +68,13 @@ Elle yapmak isterseniz Termux:X11 → **Preferences** bölümünde:
 - **Show additional keyboard:** açık. Ekranda Esc, Tab ve F tuşları satırı görünür.
 
 ## Bilinen sorunlar
-- **WebView2:** Launcher Microsoft Edge WebView2 istiyor; WebView2'nin kurulumu Wine altında
-  takılıyor. Çözüm adımları sırayla deneniyor, henüz sonuç yok.
+- **WebView2 (durduruldu, 2026-12-03):** Launcher (Tauri) arayüzünü tamamen WebView2 ile çiziyor.
+  Tablette (Exynos 1580 / Xclipse 540, 7,6 GB RAM) Box64 + Proton 11 altında WebView2 başlıyor ama
+  sayfayı hiç göstermiyor; launcher penceresi açılmıyor. Denenenler: Fixed Version 158 ve 135
+  (x64), kayıt defteri (3c), WEBVIEW2_ADDITIONAL_BROWSER_ARGUMENTS ve ilke kaydı (launcher kendi
+  bayraklarını verdiği için yok sayılıyor), bayrak ekleyen aracı program (`tools/wv2wrap`:
+  `--no-sandbox`, tek süreç, JIT'siz, IPC zaman aşımı 600 sn, RendererCodeIntegrity kapalı,
+  yazılımsal GL kapalı). Bellek ve çökme sorunları çözüldü; sayfa çizimi çözülemedi.
 - **FPS limiti:** WineD3D/VirGL yolunda henüz uygulanmıyor, yalnızca DXVK'da çalışıyor.
 - **Mali için Vulkan/DXVK:** Mali'nin Vulkan sürücüsüne glibc ortamından erişim henüz yok.
   Bu yüzden varsayılan yol VirGL.
