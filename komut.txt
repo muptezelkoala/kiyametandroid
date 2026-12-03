@@ -1,4 +1,3 @@
-paket-005-rci-kapali
+paket-006-guncelle
 kiyamet stop
-kiyamet webview2 arguman tek
-kiyamet oyna 12
+kiyamet update
