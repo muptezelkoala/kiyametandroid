@@ -1,0 +1,2088 @@
+=== kiyamet play – 2026-12-03 06:55:04 ===
+Cihaz: samsung SM-X520, Android 16, SoC: s5e8855, GPU: samsung
+Termux: 0.118.3  Çekirdek: 6.6.102-android15-8-abX520XXSBCZI2-4k
+Ayarlar: WINE=proton-11.0-3 GRAPHICS=virgl BOX64_PRESET=dengeli RES=1280x720 AUDIO=1
+[1;36m[kiyamet][0m Termux:X11 zaten çalışıyor.
+[1;36m[kiyamet][0m VirGL sunucusu başlatılıyor…
+[1;36m[kiyamet][0m Ses (PulseAudio) başlatılıyor…
+[1;36m[kiyamet][0m Başlatılıyor: /data/data/com.termux/files/home/.kiyamet/prefix-proton-11.0-3/drive_c/users/steamuser/AppData/Local/Kiyamet Launcher/kiyamet-launcher.exe
+[1;36m[kiyamet][0m Bellek izleme: /data/data/com.termux/files/home/kiyamet-logs/20261203-065506-bellek.log
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine64 detected, WINEPRELOADRESERVE=""
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] Detected running wine with "explorer"
+[BOX64] Counted 72 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="explorer"
+[BOX64] argv[2]="/desktop=Kiyamet,1280x720"
+[BOX64] argv[3]="C:\users\steamuser\AppData\Local\Kiyamet Launcher\kiyamet-launcher.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/../lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE=""
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] Detected running wine with "explorer"
+[BOX64] Counted 73 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="explorer"
+[BOX64] argv[2]="/desktop=Kiyamet,1280x720"
+[BOX64] argv[3]="C:\users\steamuser\AppData\Local\Kiyamet Launcher\kiyamet-launcher.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] posix_spawn(0x7af24edccc, "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver", (nil), (nil), 0x7af24edcd0["/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver", "", ...], 0x7af24ee180), IsX64=1, IsX86=0 IsScript=0 IsPython=0 envp is context->envv
+[BOX64]  => posix_spawn(0x7af24edccc, "/data/data/com.termux/files/usr/glibc/bin/box64", (nil), (nil), 0x7ff81e4ee0 ["/data/data/com.termux/files/usr/glibc/bin/box64", "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver", ""...:1], 0x7ff81e5790)
+[BOX64] posix_spawn returned 0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] Counted 72 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] Rename process to "wineserver"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] posix_spawn(0x7af24edccc, "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver", (nil), (nil), 0x7af24edcd0["/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver", "", ...], 0x7af24ee180), IsX64=1, IsX86=0 IsScript=0 IsPython=0 envp is context->envv
+[BOX64]  => posix_spawn(0x7af24edccc, "/data/data/com.termux/files/usr/glibc/bin/box64", (nil), (nil), 0x7ff81e4ee0 ["/data/data/com.termux/files/usr/glibc/bin/box64", "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver", ""...:1], 0x7ff81e5790)
+[BOX64] posix_spawn returned 0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] Counted 72 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/../../bin/wineserver
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] Rename process to "wineserver"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+wineserver: using server-side synchronization.
+Failed to open /etc/machine-id, error No such file or directory.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60031113, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005154, TRAPNO=0, ERR=0, RIP=0x60031113, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140033000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140033000 done
+[BOX64] Detected running wine with "wineboot.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\wineboot.exe"
+[BOX64] argv[2]="--init"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000515f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+002c:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+002c:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140019000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140019000 done
+[BOX64] Detected running wine with "services.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\services.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005161, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0034:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0034:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005162, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005166, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0040:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0040:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005179, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000517a, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000517b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000517f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/mountmgr.so
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005184, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005186, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libdbus-1.so.3
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005189, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000b000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000b000 done
+[BOX64] Detected running wine with "plugplay.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\plugplay.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005191, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0064:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0064:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005199, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000519a, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000519b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000519c, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "svchost.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\svchost.exe"
+[BOX64] argv[2]="-k"
+[BOX64] argv[3]="LocalServiceNetworkRestricted"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000519e, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+007c:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+007c:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000519f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a0, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a2, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/nsiproxy.so
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a3, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a4, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+008c:err:nsi:poll_events bind failed, errno 13.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[[31mBOX64[0m] 20863|SIGSEGV @0x7d88d92630 (???(0x7d88d92630)) (x64pc=0x3f0300a28f/"/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/nsiproxy.so/update_if_table + 0xf", rsp=0x10050f9a0, stack=0x100410000:0x100510000 own=(nil) fp=0xc8cc84), for accessing (nil) (code=1/prot=0), db=0x7d88d927b8(0x7d88d92630:0x7d88d92884/0x3f0300a28f:0x3f0300a2e0//data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/nsiproxy.so/update_if_table + 0xf:clean, hash:fb2999fc/fb2999fc) handler=0x3f00056480
+RAX:0x0000000000000000 RCX:0x0000000000000001 RDX:0x0000000000000000 RBX:0x0000000000c3f7f8 
+RSP:0x000000010050f9a0 RBP:0x0000000000c8cc84 RSI:0x0000007d8f1d53e0 RDI:0x0000003f03211040 
+ R8:0x0000000000c8cc84  R9:0x0000000000000008 R10:0x0000003f0300a8c0 R11:0x00000000000d0000 
+R12:0x0000000000c8ce84 R13:0x0000000000c9df84 R14:0x00000000fffffff0 R15:0x0000000000000008 
+ES:0x002b CS:0x0033 SS:0x002b DS:0x002b FS:0x0000 GS:0x0000 FSBASE=0x7d7c010880 GSBASE=0x7ffa0000
+RSP-0x20:0x0000000000c8cc84 RSP-0x18:0x0000003f0300aa2a RSP-0x10:0x0000000000c8ce84 RSP-0x08:0x0000003f0300a28f
+RSP+0x00:0x0000000000c9df84 RSP+0x08:0x0000000000c3f7f8 RSP+0x10:0x0000000000c8cc84 RSP+0x18:0x0000000000c8ce84 x64opcode=8B 38 49 89 C5 85 FF 0F (opcode=b9400151)
+[[31mBOX64[0m] Signal 11: si_addr=(nil), TRAPNO=14, ERR=4, RIP=0x3f0300a28f, prot=0, mmapped:0
+[[31mBOX64[0m] Context has been changed in Sigactionhanlder, jumping to native_next from DynaBlock at 0x3f00052340, RSP=0x10050fa80
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0098:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0098:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a7, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a8, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051a9, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winebus.so
+[[31mBOX64[0m] Error initializing native libudev.so.1 (last dlerror is libudev.so.0: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libudev.so.1
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winebus.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winebus.so
+[[31mBOX64[0m] Error initializing native libudev.so.1 (last dlerror is libudev.so.0: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libudev.so.1
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winebus.so
+00a0:err:ntoskrnl:ZwLoadDriver failed to create driver L"\\Registry\\Machine\\System\\CurrentControlSet\\Services\\winebus": c0000135
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051aa, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051ab, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20905|sigaction handler for sig 3, pc=0x72720f446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051ae, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+00b4:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+00b4:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051af, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b0, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b1, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wineusb.so
+[[31mBOX64[0m] Error initializing native libusb-1.0.so.0 (last dlerror is libusb-1.0.so: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libusb-1.0.so.0
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wineusb.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wineusb.so
+[[31mBOX64[0m] Error initializing native libusb-1.0.so.0 (last dlerror is libusb-1.0.so: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libusb-1.0.so.0
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wineusb.so
+00bc:err:wineusb:DriverEntry Failed to initialize Unix library, status 0xc0000135.
+00bc:err:ntoskrnl:ZwLoadDriver failed to create driver L"\\Registry\\Machine\\System\\CurrentControlSet\\Services\\wineusb": c0000135
+[BOX64] 20913|sigaction handler for sig 3, pc=0x782ddc446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "winedevice.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\winedevice.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b4, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+00c8:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+00c8:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b5, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b7, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winebth.so
+[BOX64] Using native(wrapped) libdbus-1.so.3
+00d0:err:ntoskrnl:ZwLoadDriver failed to create driver L"\\Registry\\Machine\\System\\CurrentControlSet\\Services\\winebth": c00000e5
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051b8, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20919|sigaction handler for sig 3, pc=0x7f7b13446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+0024:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0024:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14002b000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14002b000 done
+[BOX64] Detected running wine with "explorer.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=0
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\explorer.exe"
+[BOX64] argv[2]="/desktop=Kiyamet,1280x720"
+[BOX64] argv[3]="C:\users\steamuser\AppData\Local\Kiyamet Launcher\kiyamet-launcher.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc5916e0, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051bd, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+00e0:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+00e0:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libvulkan.so.1
+[BOX64] Using native(wrapped) libGL.so.1
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051c5, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051c6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051c7, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Parsing volatile metadata of file kiyamet-launcher.exe loaded at 0x1009f0000
+[BOX64] Parsing volatile metadata of file kiyamet-launcher.exe loaded at 0x1009f0000
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1407d0000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1407d0000 done
+[BOX64] Detected running wine with "kiyamet-launcher.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\users\steamuser\AppData\Local\Kiyamet Launcher\kiyamet-launcher.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051c9, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Parsing volatile metadata of file kiyamet-launcher.exe loaded at 0x140000000
+00f4:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+00f4:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051ca, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051cb, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000e000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000e000 done
+[BOX64] Detected running wine with "rpcss.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\rpcss.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051cd, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+0104:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0104:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/secur32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051ce, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051cf, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d0, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d1, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d2, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d3, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d4, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using native(wrapped) libgmp.so.10
+[[31mBOX64[0m] Error initializing native libgcrypt.so.20 (last dlerror is libgcrypt.so.20: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libgcrypt.so.20
+[BOX64] Warning: Cannot dlopen("libgcrypt.so.20"/0x3f0500f7c8, 2)
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140016000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140016000 done
+[BOX64] Detected running wine with "tabtip.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\tabtip.exe"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/kerberos.so
+[BOX64] Using native(wrapped) libkrb5.so.3
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Using native(wrapped) libgssapi_krb5.so.2
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/msv1_0.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/netapi32.so
+0128:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0128:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d7, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] [BOX64] Using native(wrapped) libXxf86vm.so.1
+Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051d8, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051dc, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051df, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051e2, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051e9, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051f6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051f9, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051fe, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000051ff, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005200, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005201, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005204, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000520b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005210, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005213, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005219, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc5916e0, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000521f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--embedded-browser-webview=1"
+[BOX64] argv[3]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[4]="--webview-exe-version=2.0.11"
+[BOX64] argv[5]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[6]="--noerrdialogs"
+[BOX64] argv[7]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[8]="--autoplay-policy=no-user-gesture-required"
+[BOX64] argv[9]="--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection"
+[BOX64] argv[10]="--lang=tr-TR"
+[BOX64] argv[11]="--mojo-named-platform-channel-pipe=240.324.5180707114830197494"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005227, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0178:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0178:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005235, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[2]="--no-sandbox"
+[BOX64] argv[3]="--disable-gpu"
+[BOX64] argv[4]="--disable-gpu-compositing"
+[BOX64] argv[5]="--in-process-gpu"
+[BOX64] argv[6]="--renderer-process-limit=1"
+[BOX64] argv[7]="--js-flags=--jitless"
+[BOX64] argv[8]="--ipc-connection-timeout=600"
+[BOX64] argv[9]="--disable-hang-monitor"
+[BOX64] argv[10]="--disable-gpu-watchdog"
+[BOX64] argv[11]="--enable-logging"
+[BOX64] argv[12]="--v=0"
+[BOX64] argv[13]="--single-process"
+[BOX64] argv[14]="--enable-features=NetworkServiceInProcess2"
+[BOX64] argv[15]="--embedded-browser-webview=1"
+[BOX64] argv[16]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[17]="--webview-exe-version=2.0.11"
+[BOX64] argv[18]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[19]="--noerrdialogs"
+[BOX64] argv[20]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[21]="--autoplay-policy=no-user-gesture-required"
+[BOX64] argv[22]="--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection"
+[BOX64] argv[23]="--lang=tr-TR"
+[BOX64] argv[24]="--mojo-named-platform-channel-pipe=240.324.5180707114830197494"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005238, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0184:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0184:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000523a, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[2]="--type=crashpad-handler"
+[BOX64] argv[3]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[4]="/prefetch:4"
+[BOX64] argv[5]="--monitor-self-annotation=ptype=crashpad-handler"
+[BOX64] argv[6]="--user-stream-region=124,65568"
+[BOX64] argv[7]="--database=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView\Crashpad"
+[BOX64] argv[8]="--annotation=IsOfficialBuild=1"
+[BOX64] argv[9]="--annotation=channel="
+[BOX64] argv[10]="--annotation=chromium-version=158.0.8127.89"
+[BOX64] argv[11]="--annotation=exe=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[12]="--annotation=plat=Win64"
+[BOX64] argv[13]="--annotation=prod=Edge WebView2"
+[BOX64] argv[14]="--annotation=ver=158.0.4370.45"
+[BOX64] argv[15]="--initial-client-data=0x84,0x88,0x8c,0x80,0x98,0x6ffd414650,0x6ffd414660,0x6ffd414670"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000523c, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0190:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0190:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000523d, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000523e, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000523f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005240, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005241, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005242, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005243, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005244, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005245, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/dwrite.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using native(wrapped) libgmp.so.10
+[[31mBOX64[0m] Error initializing native libgcrypt.so.20 (last dlerror is libgcrypt.so.20: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libgcrypt.so.20
+[BOX64] Warning: Cannot dlopen("libgcrypt.so.20"/0x3f0600f7c8, 2)
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+0184:err:ntdll:NtQueryInformationToken Unhandled token information class TokenSecurityAttributes
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005246, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140045000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140045000 done
+[BOX64] Detected running wine with "conhost.exe"
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\conhost.exe"
+[BOX64] argv[2]="--server"
+[BOX64] argv[3]="0xe4"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005248, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+01c0:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+01c0:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+0184:err:combase:RoGetActivationFactory Failed to find library for L"Windows.System.Profile.PlatformDiagnosticsAndUsageDataSettings"
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005249, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000524a, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000524b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000524c, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] [BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000524d, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000524e, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000524f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005250, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005251, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005252, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005253, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005254, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005255, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005256, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000525b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000525c, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000525d, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000525e, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/dnsapi.so
+[BOX64] Using native(wrapped) libresolv.so.2
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000525f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0184:err:ntdll:NtQueryInformationToken Unhandled token information class TokenSecurityAttributes
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005260, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005261, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005262, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005263, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005264, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005265, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005266, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005267, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winepulse.so
+[BOX64] Using native(wrapped) libpulse.so.0
+[[31mBOX64[0m] Error initializing native libudev.so.1 (last dlerror is libudev.so.0: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libudev.so.1
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winepulse.so
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005268, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winepulse.so
+[[31mBOX64[0m] Error initializing native libudev.so.1 (last dlerror is libudev.so.0: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libudev.so.1
+[BOX64] Error loading one of needed lib
+[BOX64] Error initializing needed lib /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winepulse.so
+0184:err:mmdevapi:load_driver Unable to load UNIX functions: c0000135
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/opengl32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winealsa.so
+[BOX64] Using native(wrapped) libasound.so.2
+[BOX64] Using native(wrapped) libvulkan.so.1
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: Böyle bir dosya ya da dizin yok
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: Böyle bir dosya ya da dizin yok
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: Böyle bir dosya ya da dizin yok
+ALSA lib conf.c:5734:(snd_config_expand) [error.core] Evaluate error: Böyle bir dosya ya da dizin yok
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+ALSA lib confmisc.c:855:(parse_card) [error.core] cannot find card '0'
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_card_inum returned error: Böyle bir dosya ya da dizin yok
+ALSA lib confmisc.c:422:(snd_func_concat) [error.core] error evaluating strings
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_concat returned error: Böyle bir dosya ya da dizin yok
+ALSA lib confmisc.c:1342:(snd_func_refer) [error.core] error evaluating name
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: Böyle bir dosya ya da dizin yok
+ALSA lib conf.c:5734:(snd_config_expand) [error.core] Evaluate error: Böyle bir dosya ya da dizin yok
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM default
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000526a, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005269, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000526b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000526c, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000526d, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using native(wrapped) libGL.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000526f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000052e1, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000052e2, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000565e, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000565f, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005660, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005661, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005662, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005663, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005664, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005665, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005666, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005667, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-14000c000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x14000c000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\msedgewebview2.exe"
+[BOX64] argv[2]="--embedded-browser-webview=1"
+[BOX64] argv[3]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[4]="--webview-exe-version=2.0.11"
+[BOX64] argv[5]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[6]="--noerrdialogs"
+[BOX64] argv[7]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[8]="--autoplay-policy=no-user-gesture-required"
+[BOX64] argv[9]="--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection"
+[BOX64] argv[10]="--lang=tr-TR"
+[BOX64] argv[11]="--mojo-named-platform-channel-pipe=240.324.139411482313304509"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005669, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0280:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0280:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[2]="--no-sandbox"
+[BOX64] argv[3]="--disable-gpu"
+[BOX64] argv[4]="--disable-gpu-compositing"
+[BOX64] argv[5]="--in-process-gpu"
+[BOX64] argv[6]="--renderer-process-limit=1"
+[BOX64] argv[7]="--js-flags=--jitless"
+[BOX64] argv[8]="--ipc-connection-timeout=600"
+[BOX64] argv[9]="--disable-hang-monitor"
+[BOX64] argv[10]="--disable-gpu-watchdog"
+[BOX64] argv[11]="--enable-logging"
+[BOX64] argv[12]="--v=0"
+[BOX64] argv[13]="--single-process"
+[BOX64] argv[14]="--enable-features=NetworkServiceInProcess2"
+[BOX64] argv[15]="--embedded-browser-webview=1"
+[BOX64] argv[16]="--webview-exe-name=kiyamet-launcher.exe"
+[BOX64] argv[17]="--webview-exe-version=2.0.11"
+[BOX64] argv[18]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[19]="--noerrdialogs"
+[BOX64] argv[20]="--embedded-browser-webview-dpi-awareness=2"
+[BOX64] argv[21]="--autoplay-policy=no-user-gesture-required"
+[BOX64] argv[22]="--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection"
+[BOX64] argv[23]="--lang=tr-TR"
+[BOX64] argv[24]="--mojo-named-platform-channel-pipe=240.324.139411482313304509"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000566b, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0288:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0288:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005679, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[2]="--type=crashpad-handler"
+[BOX64] argv[3]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[4]="/prefetch:4"
+[BOX64] argv[5]="--monitor-self"
+[BOX64] argv[6]="--monitor-self-argument=--type=crashpad-handler"
+[BOX64] argv[7]="--monitor-self-argument=--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[8]="--monitor-self-argument=/prefetch:4"
+[BOX64] argv[9]="--monitor-self-annotation=ptype=crashpad-handler"
+[BOX64] argv[10]="--user-stream-region=124,65568"
+[BOX64] argv[11]="--database=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView\Crashpad"
+[BOX64] argv[12]="--annotation=IsOfficialBuild=1"
+[BOX64] argv[13]="--annotation=channel="
+[BOX64] argv[14]="--annotation=chromium-version=158.0.8127.89"
+[BOX64] argv[15]="--annotation=exe=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[16]="--annotation=plat=Win64"
+[BOX64] argv[17]="--annotation=prod=Edge WebView2"
+[BOX64] argv[18]="--annotation=ver=158.0.4370.45"
+[BOX64] argv[19]="--initial-client-data=0x84,0x88,0x8c,0x80,0x98,0x6ffd414650,0x6ffd414660,0x6ffd414670"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005687, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+0294:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+0294:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056c1, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056c2, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-1404b4000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x1404b4000 done
+[BOX64] Detected running wine with "msedgewebview2.exe"
+[BOX64] Counted 75 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[2]="--type=crashpad-handler"
+[BOX64] argv[3]="--user-data-dir=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView"
+[BOX64] argv[4]="/prefetch:4"
+[BOX64] argv[5]="--no-periodic-tasks"
+[BOX64] argv[6]="--monitor-self-annotation=ptype=crashpad-handler"
+[BOX64] argv[7]="--database=C:\users\steamuser\AppData\Local\com.kiyametoyun.launcher\EBWebView\Crashpad"
+[BOX64] argv[8]="--annotation=IsOfficialBuild=1"
+[BOX64] argv[9]="--annotation=channel="
+[BOX64] argv[10]="--annotation=chromium-version=158.0.8127.89"
+[BOX64] argv[11]="--annotation=exe=C:\WebView2\158.0.4370.45-x64\Microsoft.WebView2.FixedVersionRuntime.158.0.4370.45.x64\kiyamet-real\msedgewebview2.exe"
+[BOX64] argv[12]="--annotation=plat=Win64"
+[BOX64] argv[13]="--annotation=prod=Edge WebView2"
+[BOX64] argv[14]="--annotation=ver=158.0.4370.45"
+[BOX64] argv[15]="--initial-client-data=0xc0,0xc4,0xc8,0xbc,0xd0,0x140457e20,0x140457e30,0x140457e40"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056d0, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+02a4:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+02a4:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056f6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056fa, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056f9, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056fb, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056fc, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056fd, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056fe, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000056ff, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005700, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005701, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005702, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005703, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005704, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005705, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ws2_32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/crypt32.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/bcrypt.so
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/dwrite.so
+[BOX64] Using native(wrapped) libgnutls.so.30
+[BOX64] Using native(wrapped) libgmp.so.10
+[[31mBOX64[0m] Error initializing native libgcrypt.so.20 (last dlerror is libgcrypt.so.20: paylaşımlı nesne dosyası açılamıyor: Böyle bir dosya ya da dizin yok)
+[BOX64] Error loading needed lib libgcrypt.so.20
+[BOX64] Warning: Cannot dlopen("libgcrypt.so.20"/0x3f0600f7c8, 2)
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function _gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+[BOX64] Warning, function gnutls_ecdh_compute_key not found in lib libgnutls.so.30
+0288:err:ntdll:NtQueryInformationToken Unhandled token information class TokenSecurityAttributes
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x28430000570c, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Wine preloader detected, loading "/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine" directly
+[BOX64] Wine64 detected, WINEPRELOADRESERVE="140000000-140045000"
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] WINE prereserve of 0x10000:0x8000 done
+[BOX64] WINE prereserve of 0x110000:0x30000000 done
+[BOX64] WINE prereserve of 0x7f000000:0x3000000 done
+[BOX64] WINE prereserve of 0x140000000:0x140045000 done
+[BOX64] Detected running wine with "conhost.exe"
+[BOX64] Counted 76 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/wine
+[BOX64] Applied settings from rcfile
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096, emulating 64 cores
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MAXCPU=64
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="C:\windows\system32\conhost.exe"
+[BOX64] argv[2]="--server"
+[BOX64] argv[3]="0xe4"
+[BOX64] Rename process to "wine"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/ntdll.so
+[BOX64] Using emulated /data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu/libgcc_s.so.1
+[BOX64] Warning: Unsupported libc Syscall 0x143 (323)
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x284300005711, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+02e8:err:seh:install_bpf Native libs are being loaded in low addresses, sc_seccomp 0x3f00052be0, syscall 0x60030320, not installing seccomp.
+02e8:err:seh:install_bpf The known reasons are /proc/sys/vm/legacy_va_layout set to 1 or 'ulimit -s' being 'unlimited'.
+[BOX64] 21076|sigaction handler for sig 3, pc=0x729b8629a8, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] 21092|sigaction handler for sig 3, pc=0x729b8629a4, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] 21217|sigaction handler for sig 3, pc=0x729b8629a4, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] 21058|sigaction handler for sig 3, pc=0x77493e29a8, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/win32u.so
+[BOX64] Using native(wrapped) libm.so.6
+[BOX64] Using native(wrapped) libfreetype.so.6
+[BOX64] Using native(wrapped) libfontconfig.so.1
+[BOX64] Using native(wrapped) libexpat.so.1
+[BOX64] Using emulated /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix/winex11.so
+[BOX64] Using native(wrapped) libXext.so.6
+[BOX64] Using native(wrapped) libX11.so.6
+[BOX64] Using native(wrapped) libxcb.so.1
+[BOX64] Using native(wrapped) libXau.so.6
+[BOX64] Using native(wrapped) libXdmcp.so.6
+[BOX64] Using native(wrapped) libXinerama.so.1
+[BOX64] Using native(wrapped) libXxf86vm.so.1
+[BOX64] Using native(wrapped) libXrender.so.1
+[BOX64] Using native(wrapped) libXrandr.so.2
+[BOX64] Using native(wrapped) libXfixes.so.3
+[BOX64] Using native(wrapped) libXcomposite.so.1
+[BOX64] Using native(wrapped) libXi.so.6
+[BOX64] Using native(wrapped) libXcursor.so.1
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000057a6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000057bb, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 17, pc=0x71bc527714, x64pc=0x60030733, db=(nil)
+[[31mBOX64[0m] Signal 17: si_addr=0x2843000057c6, TRAPNO=0, ERR=0, RIP=0x60030733, prot=0, mmapped:0
+[BOX64] 20829|sigaction handler for sig 2, pc=0x71bc527714, x64pc=0x60030d13, db=(nil)
+[[31mBOX64[0m] Signal 2: si_addr=0x284300007b57, TRAPNO=0, ERR=0, RIP=0x60030d13, prot=0, mmapped:0
+[BOX64] 20939|sigaction handler for sig 3, pc=0x6fec96446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 20863|sigaction handler for sig 3, pc=0x7d8f157dcc, x64pc=0x60030213, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030213, prot=0, mmapped:0
+[BOX64] 20859|sigaction handler for sig 3, pc=0x7d8f16446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 20873|sigaction handler for sig 3, pc=0x7d8f16446c, x64pc=0x60030913, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030913, prot=0, mmapped:0
+[BOX64] 20896|sigaction handler for sig 3, pc=0x763c2d4468, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 20890|sigaction handler for sig 3, pc=0x70153e446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 21101|sigaction handler for sig 3, pc=0x70154429a4, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] 20900|sigaction handler for sig 3, pc=0x7d8f16446c, x64pc=0x600200f3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x600200f3, prot=0, mmapped:0
+[BOX64] 20991|sigaction handler for sig 3, pc=0x6ff42029a8, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] 22123|sigaction handler for sig 3, pc=0x743ba2446c, x64pc=0x60030d53, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030d53, prot=0, mmapped:0
+[BOX64] 20947|sigaction handler for sig 3, pc=0x79aa59446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 20943|sigaction handler for sig 3, pc=0x79aa59446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 20985|sigaction handler for sig 3, pc=0x79aa59446c, x64pc=0x60030bb3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030bb3, prot=0, mmapped:0
+[BOX64] 22209|sigaction handler for sig 3, pc=0x7a7eea446c, x64pc=0x60031053, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60031053, prot=0, mmapped:0
+[BOX64] [BOX64] [BOX64] 22267|sigaction handler for sig 3, pc=0x74dece29a8, x64pc=0x60030333, db=(nil)
+[BOX64] 22289|sigaction handler for sig 3, pc=0x70b76e446c, x64pc=0x603c00b3, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x603c00b3, prot=0, mmapped:0
+[BOX64] 22268|sigaction handler for sig 3, pc=0x74dec8446c, x64pc=0x60031073, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60031073, prot=0, mmapped:0
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+22275|sigaction handler for sig 3, pc=0x7a7eea446c, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+[BOX64] 22274|sigaction handler for sig 3, pc=0x7a7eea446c, x64pc=0x60030333, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030333, prot=0, mmapped:0
+22271|sigaction handler for sig 3, pc=0x7a7eea446c, x64pc=0x60030d53, db=(nil)
+[[31mBOX64[0m] Signal 3: si_addr=0x28430000515d, TRAPNO=0, ERR=0, RIP=0x60030d53, prot=0, mmapped:0
+Wine çıkış kodu: 1
+[BOX64] Dynarec for ARM64, with extension: ASIMD AES CRC32 PMULL ATOMICS SHA1 SHA2 USCAT FLAGM FLAGM2 FRINT AFP
+[BOX64] Running on Cortex-A520 with 8 cores, pagesize: 4096
+[BOX64] Will use hardware counter measured at 25.6 MHz emulating 3.2 GHz
+[BOX64] Didn't detect 48bits of address space, considering it's 39bits
+[BOX64] Counted 72 Env var
+[BOX64] Library search path: 
+[BOX64] Binary search path: /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/:/data/data/com.termux/files/home/.kiyamet/bin/:/data/data/com.termux/files/usr/bin/
+[BOX64] Looking for /data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin/wineserver
+[BOX64] BOX64ENV: Variables overridden:
+	BOX64_DYNAREC_BIGBLOCK=1
+	BOX64_DYNAREC_FASTNAN=1
+	BOX64_DYNAREC_FASTROUND=0
+	BOX64_DYNAREC_SAFEFLAGS=1
+	BOX64_DYNAREC_STRONGMEM=1
+	BOX64_DYNAREC_WAIT=1
+	BOX64_DYNAREC_X87DOUBLE=1
+	BOX64_LD_LIBRARY_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/lib/wine/x86_64-unix:/data/data/com.termux/files/usr/glibc/lib/box64-x86_64-linux-gnu
+	BOX64_LOG=1
+	BOX64_MMAP32=1
+	BOX64_PATH=/data/data/com.termux/files/home/.kiyamet/wine/wine-proton-11.0-3-amd64-wow64/bin
+	BOX64_SHOWSEGV=1
+	BOX64_DYNAREC=1
+	BOX64_DYNAREC_CALLRET=0
+[BOX64] argv[1]="-w"
+[BOX64] Rename process to "wineserver"
+[BOX64] Using native(wrapped) libdl.so.2
+[BOX64] Using native(wrapped) librt.so.1
+[BOX64] Using native(wrapped) libc.so.6
+[BOX64] Using native(wrapped) ld-linux-x86-64.so.2
+[BOX64] Using native(wrapped) libpthread.so.0
+[BOX64] Using native(wrapped) libutil.so.1
+[BOX64] Using native(wrapped) libbsd.so.0
+[1;36m[kiyamet][0m Kapatılıyor…
+Terminated                 return $rc
+[1;36m[kiyamet][0m Temizlendi.
